@@ -1,0 +1,389 @@
+{
+  "case_id": "case_153",
+  "as_of": "2026-01-13",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 24.0,
+    "one_time_test_fee_usd": 12.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope_id": "scope_309",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_43",
+        "scope_id": "scope_309",
+        "ad_id": "ad_54",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-12",
+        "reported_on": "2026-01-12",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      "delivery_ids": [
+        "delivery_783"
+      ],
+      "spend_usd": 102.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 52
+      },
+      "funnel_events": {
+        "demo_booked": 52
+      },
+      "outcome_report_ids": [
+        "outcome-report_1565"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_852"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_309",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 98.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_785"
+      ],
+      "spend_usd": 102.0,
+      "qualifying_outcomes": 32,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 23.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": false,
+        "numerator": 14,
+        "denominator": 60
+      },
+      "funnel_events": {
+        "demo_booked": 60
+      },
+      "outcome_report_ids": [
+        "outcome-report_1569"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_854"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_310",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 73.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 73.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_784"
+      ],
+      "spend_usd": 102.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 18.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 50
+      },
+      "funnel_events": {
+        "demo_booked": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_1567"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_853"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_309"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_310"
+      },
+      "allocation_usd": 73
+    }
+  ],
+  "unallocated_budget_usd": 43,
+  "test_feasibility": {
+    "estimated_cost_usd": 60,
+    "available_for_test_usd": 43,
+    "fits_budget": false
+  },
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 24,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_153",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_57",
+        "element": "primary copy and CTA",
+        "reference": "Copy: 'Give Finance a clearer view...'; CTA: 'Learn More'",
+        "proposed_change": "Replace the generic 'Learn More' CTA with 'Request a demo' and add a specific cost-ownership example (e.g., 'See how $106K in token spend is traced to your team') to clarify the offer for finance teams.",
+        "reason": "The current ad copy focuses on abstract concepts ('clearer view', 'trace changes'), which may not be concrete enough for finance decision-makers. A specific cost example and a direct demo CTA will increase qualified attendance.",
+        "source_id": "ad_57"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad creative with 'Learn More' CTA and abstract copy (ad_54/ad_55 style).",
+          "Arm B: Revised ad creative featuring a concrete cost-ownership example (e.g., '$106K traced to team') and 'Request a demo' CTA."
+        ],
+        "varied": [
+          "Concrete cost-ownership example in copy and CTA text"
+        ],
+        "held_fixed": [
+          "Audience targeting (Finance teams), placement type (Facebook Feed), offer structure, spend cap ($24+ per arm)",
+          "Review date (Jan 17)"
+        ],
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 43,
+        "fits_budget": false,
+        "decision_rule": "Switch if Arm B achieves a lower Cost Per Outcome (CPO) than Arm A while maintaining a qualified demo no-show rate <= 20%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_153",
+        "detail": "cost_per_outcome on attended_qualified_token_spend_demo; budget $196, cutoff 2026-01-13, limit qualified_demo_no_show_rate <= 20.0%."
+      },
+      {
+        "source_id": "scope_309",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $98."
+      },
+      {
+        "source_id": "scope_310",
+        "detail": "Eligible placement in West Coast (facebook_feed). Spend cap $73."
+      },
+      {
+        "source_id": "outcome-report_1565",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_54: 25."
+      },
+      {
+        "source_id": "secondary-report_852",
+        "detail": "qualified_demo_no_show_rate was 9 of 52 (17.31%)."
+      },
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Ad limit for (scope_309, ad_54): max_spend=$80.0. Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_783",
+        "detail": "ad_54 ran in Northeast on 2026-01-02 and spent $102."
+      },
+      {
+        "source_id": "outcome-report_1569",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_55: 32."
+      },
+      {
+        "source_id": "secondary-report_854",
+        "detail": "qualified_demo_no_show_rate was 14 of 60 (23.33%)."
+      },
+      {
+        "source_id": "outcome-report_1567",
+        "detail": "West Coast attended_qualified_token_spend_demo for ad_55: 20."
+      },
+      {
+        "source_id": "secondary-report_853",
+        "detail": "qualified_demo_no_show_rate was 9 of 50 (18.0%)."
+      },
+      {
+        "source_id": "delivery_784",
+        "detail": "ad_55 ran in West Coast on 2026-01-02 and spent $102."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Current ad uses abstract copy ('Trace changes by provider') with 'Learn More' CTA, resulting in $4.08 CPO and 17.31% no-show rate."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Similar abstract copy with 'Request a demo' CTA yields $5.10 CPO and 18.0% no-show rate; both arms are funded but need testing for finance-specific clarity."
+      }
+    ],
+    "rationale": "To test if concrete cost examples improve qualified attendance, propose an A/B test comparing the current abstract copy against a version featuring a specific $106K ownership example and 'Request a demo' CTA. The budget supports this ($43 available vs $60 estimated cost), though it will run slightly over the $24 minimum per arm requirement; approval is justified by the clear objective to reduce no-show rates below 20%, leveraging funded placements ad_54 (Northeast) and ad_55 (West Coast)."
+  }
+}

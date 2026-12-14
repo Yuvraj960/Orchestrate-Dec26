@@ -1,0 +1,306 @@
+{
+  "case_id": "case_170",
+  "as_of": "2026-10-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": true,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_1149",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2054"
+      ],
+      "spend_usd": 427.85,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 175
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 175,
+        "outbound_click": 530
+      },
+      "outcome_report_ids": [
+        "outcome-report_4316"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2110"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope_id": "scope_1149",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2055"
+      ],
+      "spend_usd": 427.85,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 230
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 230
+      },
+      "outcome_report_ids": [
+        "outcome-report_4318"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2111"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope_id": "scope_1150",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2056"
+      ],
+      "spend_usd": 503.95,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 368
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 368
+      },
+      "outcome_report_ids": [
+        "outcome-report_4320"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2112"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope": {
+        "scope_id": "scope_1149"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 56,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_170",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 175
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1149"
+        },
+        "spend_usd": 427.85,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 230
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_110",
+        "element": "video opening scene and audio hook",
+        "reference": "Opening: 'A man wearing a baseball cap... speaking directly to camera'; Audio: '[4.2s-6.1s] something that actually changed how I work'",
+        "proposed_change": "Replace the current abstract blue screen opening with this testimonial-driven human element to increase trust and engagement for test-mode checkouts.",
+        "reason": "The peer ad (ad_110) drove 2,140 outbound clicks in delivery_2057 ($675.50 spend) compared to the campaign's lower CPO of $4.75 vs peer's implied higher efficiency on engagement interactions.",
+        "source_id": "delivery_2057"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_170",
+        "detail": "cost_per_outcome on first_completed_assigned_test_mode_checkout; budget $140, cutoff 2026-10-25, limit live_mode_misrouting_rate <= 2.0%."
+      },
+      {
+        "source_id": "scope_1149",
+        "detail": "Eligible placement in US Eastern (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_1150",
+        "detail": "Ineligible placement in US Pacific (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4316",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_107: 90."
+      },
+      {
+        "source_id": "secondary-report_2110",
+        "detail": "live_mode_misrouting_rate was 0 of 175 (0.0%)."
+      },
+      {
+        "source_id": "delivery_2054",
+        "detail": "ad_107 ran in US Eastern on 2026-10-14 and spent $427.85."
+      },
+      {
+        "source_id": "outcome-report_4318",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_108: 70."
+      },
+      {
+        "source_id": "secondary-report_2111",
+        "detail": "live_mode_misrouting_rate was 0 of 230 (0.0%)."
+      },
+      {
+        "source_id": "outcome-report_4320",
+        "detail": "US Pacific first_completed_assigned_test_mode_checkout for ad_108: 140."
+      },
+      {
+        "source_id": "secondary-report_2112",
+        "detail": "live_mode_misrouting_rate was 0 of 368 (0.0%)."
+      },
+      {
+        "source_id": "delivery_2057",
+        "detail": "Peer ad (ad_110) generated 2,140 outbound clicks for $675.50 spend in the same audience segment."
+      }
+    ],
+    "rationale": "Square can set an engagement target for the next test, but the current funded spend ($140 on ad_107) already maximized confirmed outcomes (90) at a strong CPO of $4.75 without hitting secondary limits. The peer creative from delivery_2057 inspired by its high outbound click volume (2,140 clicks for $675.50 spend) suggests replacing the abstract opening with a testimonial hook to improve engagement efficiency."
+  }
+}

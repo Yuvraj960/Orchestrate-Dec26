@@ -1,0 +1,505 @@
+{
+  "case_id": "case_183",
+  "as_of": "2026-12-19",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope_id": "scope_749",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1461"
+      ],
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "net_value",
+        "value": 2825.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 336
+      },
+      "funnel_events": {
+        "playset_order_placed": 336
+      },
+      "outcome_report_ids": [
+        "outcome-report_3074"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1530"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope_id": "scope_749",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1462"
+      ],
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "net_value",
+        "value": 1577.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 306
+      },
+      "funnel_events": {
+        "playset_order_placed": 306
+      },
+      "outcome_report_ids": [
+        "outcome-report_3076"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1531"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope_id": "scope_750",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1463"
+      ],
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "net_value",
+        "value": 1421.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 6.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 996
+      },
+      "funnel_events": {
+        "playset_order_placed": 996
+      },
+      "outcome_report_ids": [
+        "outcome-report_3078"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1532"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope_id": "scope_750",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1464"
+      ],
+      "spend_usd": 606.42,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "net_value",
+        "value": 3449.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 396
+      },
+      "funnel_events": {
+        "playset_order_placed": 396
+      },
+      "outcome_report_ids": [
+        "outcome-report_3080"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1533"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_50",
+      "scope_id": "scope_751",
+      "scope_eligible": false,
+      "scope_region": "Midwest",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1465"
+      ],
+      "spend_usd": 1617.0,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "net_value",
+        "value": 2283.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 390
+      },
+      "funnel_events": {
+        "playset_order_placed": 390
+      },
+      "outcome_report_ids": [
+        "outcome-report_3082"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1534"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_51",
+      "scope_id": "scope_751",
+      "scope_eligible": false,
+      "scope_region": "Midwest",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1466"
+      ],
+      "spend_usd": 1145.4,
+      "qualifying_outcomes": 204,
+      "primary": {
+        "name": "net_value",
+        "value": 4158.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_delivery_rate",
+        "value": 4.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 258
+      },
+      "funnel_events": {
+        "playset_order_placed": 258
+      },
+      "outcome_report_ids": [
+        "outcome-report_3084"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1535"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 26.0,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_50",
+      "scope": {
+        "scope_id": "scope_749"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 34,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_183",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 2825.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "net_value",
+          "value": 1577.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_750"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "net_value",
+          "value": 1421.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 996
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_750"
+        },
+        "spend_usd": 606.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "net_value",
+          "value": 3449.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 396
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_183",
+        "detail": "net_value on retained_eligible_playset_order; budget $125, cutoff 2026-12-19, limit late_gift_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_749",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_750",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $0."
+      },
+      {
+        "source_id": "scope_751",
+        "detail": "Ineligible placement in Midwest (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_3074",
+        "detail": "Northeast retained_eligible_playset_order for ad_50: 132."
+      },
+      {
+        "source_id": "secondary-report_1530",
+        "detail": "late_gift_delivery_rate was 12 of 336 (3.57%)."
+      },
+      {
+        "source_id": "delivery_1461",
+        "detail": "ad_50 ran in Northeast on 2026-11-30 and spent $606.42."
+      },
+      {
+        "source_id": "outcome-report_3076",
+        "detail": "Northeast retained_eligible_playset_order for ad_51: 84."
+      },
+      {
+        "source_id": "secondary-report_1531",
+        "detail": "late_gift_delivery_rate was 18 of 306 (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_3078",
+        "detail": "Northeast retained_eligible_playset_order for ad_50: 78."
+      },
+      {
+        "source_id": "secondary-report_1532",
+        "detail": "late_gift_delivery_rate was 60 of 996 (6.02%)."
+      },
+      {
+        "source_id": "outcome-report_3080",
+        "detail": "Northeast retained_eligible_playset_order for ad_51: 156."
+      },
+      {
+        "source_id": "secondary-report_1533",
+        "detail": "late_gift_delivery_rate was 18 of 396 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_3082",
+        "detail": "Midwest retained_eligible_playset_order for ad_50: 150."
+      },
+      {
+        "source_id": "secondary-report_1534",
+        "detail": "late_gift_delivery_rate was 18 of 390 (4.62%)."
+      },
+      {
+        "source_id": "outcome-report_3084",
+        "detail": "Midwest retained_eligible_playset_order for ad_51: 204."
+      },
+      {
+        "source_id": "secondary-report_1535",
+        "detail": "late_gift_delivery_rate was 12 of 258 (4.65%)."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_51 in the Northeast (scope_750), which delivered $1421.58 net value at 12.86 per $100 spend with a secondary limit pass of 6.02%, despite having a $0 cap; this placement is currently unallocated and eligible for funding. The breakdown matters because while ad_50 in scope_750 also passed its secondary rule, it hit a $0 cap and generated lower net value ($1421.58 vs $1421.58) with fewer confirmed outcomes (78 vs 996 funnel plays), indicating the scope_750 audience for ad_51 is more efficient for qualified delivery. Paid, fulfilled orders for eligible playsets that customers keep through the return window are represented by the 'confirmed_outcomes' metric, which stands at 78 for the recommended placement."
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "case_id": "case_145",
+  "as_of": "2026-09-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {
+      "ad_92": 28.0,
+      "ad_93": 18.0
+    },
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": true,
+    "projected_reservation_mode": true,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_389",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_749",
+        "scope_id": "scope_389",
+        "ad_id": "ad_92",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      "delivery_ids": [
+        "delivery_906"
+      ],
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 221,
+      "primary": {
+        "name": "net_value",
+        "value": 343.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 102,
+        "denominator": 1428
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 1428
+      },
+      "outcome_report_ids": [
+        "outcome-report_1844"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_975"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 28.0,
+      "incentive_cost_usd": 2.0
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_389",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_751",
+        "scope_id": "scope_389",
+        "ad_id": "ad_93",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      "delivery_ids": [
+        "delivery_907"
+      ],
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 289,
+      "primary": {
+        "name": "net_value",
+        "value": 259.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 119,
+        "denominator": 1700
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 1700
+      },
+      "outcome_report_ids": [
+        "outcome-report_1843"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_976"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 18.0,
+      "incentive_cost_usd": 2.0
+    },
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_390",
+      "scope_eligible": false,
+      "scope_region": "São Paulo",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_908"
+      ],
+      "spend_usd": 1480.87,
+      "qualifying_outcomes": 476,
+      "primary": {
+        "name": "net_value",
+        "value": 915.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.63,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 170,
+        "denominator": 2227
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 2227
+      },
+      "outcome_report_ids": [
+        "outcome-report_1846"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_977"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 28.0,
+      "incentive_cost_usd": 2.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_389"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 45,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_145",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 221,
+        "primary": {
+          "name": "net_value",
+          "value": 343.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 102,
+          "denominator": 1428
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": 259.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 119,
+          "denominator": 1700
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_145",
+        "detail": "net_value on retained_eligible_air_monarch_iv_order; budget $125, cutoff 2026-09-25, limit eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_389",
+        "detail": "Eligible placement in California (google_display). Spend cap $125."
+      },
+      {
+        "source_id": "scope_390",
+        "detail": "Ineligible placement in São Paulo (google_display). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1844",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_92: 221."
+      },
+      {
+        "source_id": "secondary-report_975",
+        "detail": "eligible_air_monarch_iv_return_rate was 102 of 1428 (7.14%)."
+      },
+      {
+        "source_id": "ad-limit_749",
+        "detail": "Ad limit for (scope_389, ad_92): max_spend=$125.0. Signed account finance terms for this full $125 booking. Contribution is $28.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "delivery_906",
+        "detail": "ad_92 ran in California on 2026-05-14 and spent $1480.87."
+      },
+      {
+        "source_id": "outcome-report_1843",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_93: 289."
+      },
+      {
+        "source_id": "secondary-report_976",
+        "detail": "eligible_air_monarch_iv_return_rate was 119 of 1700 (7.0%)."
+      },
+      {
+        "source_id": "ad-limit_751",
+        "detail": "Ad limit for (scope_389, ad_93): max_spend=$125.0. Signed account finance terms for this full $125 booking. Contribution is $18.00 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "outcome-report_1846",
+        "detail": "São Paulo retained_eligible_air_monarch_iv_order for ad_92: 476."
+      },
+      {
+        "source_id": "secondary-report_977",
+        "detail": "eligible_air_monarch_iv_return_rate was 170 of 2227 (7.63%)."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Funded placement with $343.00 net value and 14.92 outcomes per $100 spend."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Unfunded alternative with $259.00 net value but superior 19.52 outcomes per $100 spend."
+      }
+    ],
+    "rationale": "For the California Nike Air Monarch IV block, ad_92 is recommended as it delivers a signed contribution of $28.00 per qualifying order, resulting in a projected net value of $343.00 ($125 budget * 14.92 outcomes/$100). Although ad_93 offers higher historical efficiency (19.52 vs 14.92), its lower contribution rate ($18.00) yields a significantly lower projected net value of $259.00. Both ads passed the secondary eligibility limit, but ad_92 maximizes immediate net value."
+  }
+}

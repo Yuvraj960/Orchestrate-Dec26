@@ -1,0 +1,248 @@
+{
+  "case_id": "case_118",
+  "as_of": "2026-11-04",
+  "question_spec": {
+    "min_confirmed_outcomes": 8,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_37",
+      "scope_id": "scope_376",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_885"
+      ],
+      "spend_usd": 103.95,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 97
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 97
+      },
+      "outcome_report_ids": [
+        "outcome-report_1793"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_954"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-09",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope_id": "scope_376",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 77.0,
+      "effective_cap_usd": 77.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_81",
+        "scope_id": "scope_376",
+        "ad_id": "ad_38",
+        "max_spend_usd": 77.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-03",
+        "reported_on": "2026-11-03",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_886"
+      ],
+      "spend_usd": 103.95,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.39,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 5.49,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 5,
+        "denominator": 91
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 91
+      },
+      "outcome_report_ids": [
+        "outcome-report_1792"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_955"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_376"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 20,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_118",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_376"
+        },
+        "spend_usd": 103.95,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 91
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_118",
+        "detail": "cost_per_outcome on first_completed_eligible_trade_in_estimate; budget $155, cutoff 2026-11-04, limit invalid_estimate_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_376",
+        "detail": "Eligible placement in California (google_display). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1793",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_37: pending."
+      },
+      {
+        "source_id": "secondary-report_954",
+        "detail": "invalid_estimate_rate was 6 of 97 (6.19%)."
+      },
+      {
+        "source_id": "outcome-report_1792",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_38: 10."
+      },
+      {
+        "source_id": "secondary-report_955",
+        "detail": "invalid_estimate_rate was 5 of 91 (5.49%)."
+      },
+      {
+        "source_id": "ad-limit_81",
+        "detail": "Ad limit for (scope_376, ad_38): max_spend=$77.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_886",
+        "detail": "ad_38 ran in California on 2026-10-24 and spent $103.95."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $78 today because ad_38 is already at its $77 cap and has only generated 10 confirmed outcomes, falling short of the required 8-outcome threshold for funding unproven options. The single completed trade-in estimate for a supported device belongs to ad_38 (California), which currently holds 9 funded placements but lacks sufficient outcome volume to justify expanding spend on this delivery line before the November 8th deadline."
+  }
+}

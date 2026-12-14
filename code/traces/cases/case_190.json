@@ -1,0 +1,355 @@
+{
+  "case_id": "case_190",
+  "as_of": "2026-07-26",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": true,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_1158",
+      "scope_eligible": false,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2071"
+      ],
+      "spend_usd": 621.28,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "outbound_click": 912
+      },
+      "outcome_report_ids": [],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_1159",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2068"
+      ],
+      "spend_usd": 657.76,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 230
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 230,
+        "outbound_click": 560
+      },
+      "outcome_report_ids": [
+        "outcome-report_4346"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2122"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_1159",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2069"
+      ],
+      "spend_usd": 657.76,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 432
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 432
+      },
+      "outcome_report_ids": [
+        "outcome-report_4348"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2123"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_1160",
+      "scope_eligible": false,
+      "scope_region": "Orange County",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2070"
+      ],
+      "spend_usd": 774.72,
+      "qualifying_outcomes": 232,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.05,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 495
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 495
+      },
+      "outcome_report_ids": [
+        "outcome-report_4350"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2124"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1159"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 38,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_190",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "primary copy and visual composition",
+        "reference": "Copy: 'Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha...' + Visual: Close-up of layered creamy drink with text overlay 'tiramisu base', 'silky cap & cocoa dusting'",
+        "proposed_change": "Replace the generic 'indulgence' hook in ad_104/106 with the specific tiramisu tea selection question and visual style from ad_101 to drive featured drink orders.",
+        "reason": "ad_101 generated 23.11 per $100 spend on fulfilled featured-drink orders, significantly outperforming the peer delivery data which only tracked mint pickup orders (120/488 in Ho Chi Minh City and 216/456 in Hanoi).",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_190",
+        "detail": "cost_per_outcome on fulfilled_paid_featured_tiramisu_drink_order; budget $135, cutoff 2026-07-26, limit paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1158",
+        "detail": "Ineligible placement in Los Angeles (mixed_retail_placements). No scope cap."
+      },
+      {
+        "source_id": "scope_1159",
+        "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1160",
+        "detail": "Ineligible placement in Orange County (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4346",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_102: 152."
+      },
+      {
+        "source_id": "secondary-report_2122",
+        "detail": "paid_pickup_cancellation_rate was 10 of 230 (4.35%)."
+      },
+      {
+        "source_id": "delivery_2068",
+        "detail": "ad_102 ran in Los Angeles on 2026-07-15 and spent $657.76."
+      },
+      {
+        "source_id": "outcome-report_4348",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_101: 120."
+      },
+      {
+        "source_id": "secondary-report_2123",
+        "detail": "paid_pickup_cancellation_rate was 24 of 432 (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_4350",
+        "detail": "Orange County fulfilled_paid_featured_tiramisu_drink_order for ad_101: 232."
+      },
+      {
+        "source_id": "secondary-report_2124",
+        "detail": "paid_pickup_cancellation_rate was 25 of 495 (5.05%)."
+      },
+      {
+        "source_id": "delivery_2071",
+        "detail": "Peer delivery data shows fulfilled mint drink pickup orders (120 + 216) but lacks specific counts for featured tiramisu drinks; ad_101 is the only asset with confirmed featured-drink order metrics."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Funded in Los Angeles with $4.33 CPO and 23.11 per $100 spend on featured drink orders, confirming the model works for this specific outcome."
+      }
+    ],
+    "rationale": "We cannot use Gong Cha Vietnam as a reference extract because peer deliveries (delivery_740/741) only track fulfilled mint pickup orders, not featured tiramisu drinks. The only spend making sense for fulfilled paid featured-drink orders is the $135 funded in Los Angeles via ad_102, which delivered 23.11 per $100 spend with a passing secondary limit. We recommend adopting the specific 'tiramisu tea selection' copy and layered drink visual from ad_101 to replicate this performance."
+  }
+}

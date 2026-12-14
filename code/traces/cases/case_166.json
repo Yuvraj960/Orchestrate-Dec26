@@ -1,0 +1,312 @@
+{
+  "case_id": "case_166",
+  "as_of": "2026-02-07",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_223",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 145.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_669"
+      ],
+      "spend_usd": 1050.3,
+      "qualifying_outcomes": 99,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.61,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 99,
+        "denominator": 1125
+      },
+      "funnel_events": {
+        "starter_project_created": 2187
+      },
+      "outcome_report_ids": [
+        "outcome-report_1394"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_764"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_179",
+      "scope_id": "scope_223",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 145.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_670"
+      ],
+      "spend_usd": 1050.3,
+      "qualifying_outcomes": 225,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 63,
+        "denominator": 738
+      },
+      "funnel_events": {
+        "starter_project_created": 2340
+      },
+      "outcome_report_ids": [
+        "outcome-report_1396"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_765"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope_id": "scope_224",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_671"
+      ],
+      "spend_usd": 892.71,
+      "qualifying_outcomes": 270,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 8.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 90,
+        "denominator": 1044
+      },
+      "funnel_events": {
+        "starter_project_created": 2194
+      },
+      "outcome_report_ids": [
+        "outcome-report_1398"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_766"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_179",
+      "scope": {
+        "scope_id": "scope_223"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 25,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_166",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 99,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1125
+        }
+      },
+      {
+        "ad_variant_id": "ad_179",
+        "scope": {
+          "scope_id": "scope_223"
+        },
+        "spend_usd": 1050.3,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 738
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_166",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening copy line: Control used 'Ready to share your first Lovable project?' while Treatment used 'Run the required workflow before publishing your first project.'"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform (YouTube in feed), placement (Northeast), delivery dates, media asset, offer, CTA label, and total spend ($1050.30 per arm)"
+        ],
+        "finding": "The Treatment arm (ad_179) delivered 225 outcomes at $4.67 CPO versus the Control's 99 outcomes at $10.61 CPO, while both met the secondary limit of ≤10% failure rate; multi-delivery pooling is valid as all arms shared identical constraints."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_166",
+        "detail": "cost_per_outcome on verified_first_published_working_project; budget $145, cutoff 2026-02-07, limit post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_223",
+        "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $145."
+      },
+      {
+        "source_id": "scope_224",
+        "detail": "Ineligible placement in West Coast (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1394",
+        "detail": "Northeast verified_first_published_working_project for ad_113: 99."
+      },
+      {
+        "source_id": "secondary-report_764",
+        "detail": "post_publish_verification_failure_rate was 99 of 1125 (8.8%)."
+      },
+      {
+        "source_id": "outcome-report_1396",
+        "detail": "Northeast verified_first_published_working_project for ad_179: 225."
+      },
+      {
+        "source_id": "secondary-report_765",
+        "detail": "post_publish_verification_failure_rate was 63 of 738 (8.54%)."
+      },
+      {
+        "source_id": "delivery_670",
+        "detail": "ad_179 ran in Northeast on 2025-12-03 and spent $1050.3."
+      },
+      {
+        "source_id": "outcome-report_1398",
+        "detail": "West Coast verified_first_published_working_project for ad_114: 270."
+      },
+      {
+        "source_id": "secondary-report_766",
+        "detail": "post_publish_verification_failure_rate was 90 of 1044 (8.62%)."
+      },
+      {
+        "source_id": "ab-test_166",
+        "detail": "Completed comparison with 2 arms reported on 2025-12-12."
+      }
+    ],
+    "rationale": "We can claim that replacing 'Ready to share...' with 'Run the required workflow before publishing...' in the opening copy drove a 127% increase in verified first published working projects (225 vs. 99) for funded ad_179, while maintaining an 8.54% failure rate. This edit should be repeated across all eligible regions and placements, as the treatment consistently outperformed the control on cost-per-outcome without violating secondary limits."
+  }
+}

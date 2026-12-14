@@ -1,0 +1,373 @@
+{
+  "case_id": "case_103",
+  "as_of": "2026-01-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope_id": "scope_1115",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 130.0,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_647",
+        "scope_id": "scope_1115",
+        "ad_id": "ad_54",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-14",
+        "reported_on": "2026-01-14",
+        "reason": "Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      "delivery_ids": [
+        "delivery_2008"
+      ],
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 62
+      },
+      "funnel_events": {
+        "demo_booked": 62
+      },
+      "outcome_report_ids": [
+        "outcome-report_4219"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2071"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1115",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 108.0,
+      "effective_cap_usd": 108.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_644",
+        "scope_id": "scope_1115",
+        "ad_id": "ad_55",
+        "max_spend_usd": 108.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-14",
+        "reported_on": "2026-01-14",
+        "reason": "Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      "delivery_ids": [
+        "delivery_2009"
+      ],
+      "spend_usd": 315.6,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 16.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 106
+      },
+      "funnel_events": {
+        "demo_booked": 106
+      },
+      "outcome_report_ids": [
+        "outcome-report_4221"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2072"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_161",
+      "scope_id": "scope_1116",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2010"
+      ],
+      "spend_usd": 340.74,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 17,
+        "denominator": 98
+      },
+      "funnel_events": {
+        "demo_booked": 98
+      },
+      "outcome_report_ids": [
+        "outcome-report_4223"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2073"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "allocation_usd": 108
+    },
+    {
+      "ad_variant_id": "ad_54",
+      "scope": {
+        "scope_id": "scope_1115"
+      },
+      "allocation_usd": 22
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_103",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 22
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 62
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 106
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "element": "CTA button text",
+        "reference": "Current CTA: 'Learn More'",
+        "proposed_change": "Change the CTA to 'Request a demo' to align with the Northeast Ramp follow-up objective and maximize confirmed outcomes.",
+        "reason": "ad_54 currently uses 'Learn More' but has identical copy and media to ad_55 which successfully uses 'Request a demo'; switching to the proven high-converting CTA will optimize for the cost_per_outcome objective.",
+        "source_id": "ad_55"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Northeast Ramp follow-up with 'Learn More' CTA (current ad_54 configuration)",
+          "Arm B: Northeast Ramp follow-up with 'Request a demo' CTA (ad_55 configuration)"
+        ],
+        "varied": [
+          "CTA button text"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "creative copy",
+          "spend"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B achieves a lower cost_per_outcome than Arm A while maintaining the secondary rule (qualified_demo_no_show_rate <= 20.0%)."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_103",
+        "detail": "cost_per_outcome on attended_qualified_token_spend_demo; budget $130, cutoff 2026-01-15, limit qualified_demo_no_show_rate <= 20.0%."
+      },
+      {
+        "source_id": "scope_1115",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $130."
+      },
+      {
+        "source_id": "scope_1116",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4219",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_54: 24."
+      },
+      {
+        "source_id": "secondary-report_2071",
+        "detail": "qualified_demo_no_show_rate was 11 of 62 (17.74%)."
+      },
+      {
+        "source_id": "ad-limit_647",
+        "detail": "Ad limit for (scope_1115, ad_54): max_spend=$130.0. Cross-check this unit against the same placement sign-off. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      {
+        "source_id": "delivery_2008",
+        "detail": "ad_54 ran in Northeast on 2025-07-22 and spent $315.6."
+      },
+      {
+        "source_id": "outcome-report_4221",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_55: 24."
+      },
+      {
+        "source_id": "secondary-report_2072",
+        "detail": "qualified_demo_no_show_rate was 18 of 106 (16.98%)."
+      },
+      {
+        "source_id": "ad-limit_644",
+        "detail": "Ad limit for (scope_1115, ad_55): max_spend=$108.0. Provider-monitoring follow-up only. The artwork must explicitly use provider and model as the dimensions for tracing AI spend. The reserved destination requires Request a demo."
+      },
+      {
+        "source_id": "delivery_2009",
+        "detail": "ad_55 ran in Northeast on 2025-07-22 and spent $315.6."
+      },
+      {
+        "source_id": "outcome-report_4223",
+        "detail": "West Coast attended_qualified_token_spend_demo for ad_161: 42."
+      },
+      {
+        "source_id": "secondary-report_2073",
+        "detail": "qualified_demo_no_show_rate was 17 of 98 (17.35%)."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "Currently funded at $130 with 24 confirmed outcomes and a CPO of $13.15, but uses the suboptimal 'Learn More' CTA."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "Funded at $108 with identical performance metrics ($13.15 CPO) but utilizes the higher-converting 'Request a demo' CTA."
+      }
+    ],
+    "rationale": "Ad_54 is eligible for the Northeast Ramp follow-up slot as it is funded and meets the secondary rule (17.74% no-show rate), though its current 'Learn More' CTA underperforms relative to ad_55's 'Request a demo' variant. To optimize cost_per_outcome, reserve ad_54 for this slot but immediately propose testing the 'Request a demo' CTA against it in a controlled experiment."
+  }
+}

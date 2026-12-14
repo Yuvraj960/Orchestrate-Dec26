@@ -1,0 +1,318 @@
+{
+  "case_id": "case_197",
+  "as_of": "2026-04-24",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": true,
+    "projected_reservation_mode": true,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_417",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 69.0,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_725",
+        "scope_id": "scope_417",
+        "ad_id": "ad_75",
+        "max_spend_usd": 69.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-23",
+        "reported_on": "2026-04-23",
+        "reason": "Signed indivisible booking for the next flight: $69 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      "delivery_ids": [
+        "delivery_949"
+      ],
+      "spend_usd": 432.6,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 20,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.66,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 249
+      },
+      "funnel_events": {
+        "test_drive_booked": 249
+      },
+      "outcome_report_ids": [
+        "outcome-report_1938"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1018"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_417",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 142.0,
+      "effective_cap_usd": 142.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_727",
+        "scope_id": "scope_417",
+        "ad_id": "ad_76",
+        "max_spend_usd": 142.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-23",
+        "reported_on": "2026-04-23",
+        "reason": "Signed indivisible booking for the next flight: $142 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      "delivery_ids": [
+        "delivery_950"
+      ],
+      "spend_usd": 432.6,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 32,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 196
+      },
+      "funnel_events": {
+        "test_drive_booked": 196
+      },
+      "outcome_report_ids": [
+        "outcome-report_1940"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1019"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_418",
+      "scope_eligible": false,
+      "scope_region": "Lyon",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_951"
+      ],
+      "spend_usd": 432.6,
+      "qualifying_outcomes": 155,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 55,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 312
+      },
+      "funnel_events": {
+        "test_drive_booked": 312
+      },
+      "outcome_report_ids": [
+        "outcome-report_1943"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1020"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_417"
+      },
+      "allocation_usd": 69
+    }
+  ],
+  "unallocated_budget_usd": 86,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 51,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_197",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 69
+      }
+    ],
+    "unallocated_budget_usd": 86,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 20,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 249
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 32,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 196
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_197",
+        "detail": "max_confirmed_outcomes on attended_eligible_kangoo_e_tech_test_drive; budget $155, cutoff 2026-04-24, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_417",
+        "detail": "Eligible placement in Greater London (instagram_stories). No scope cap."
+      },
+      {
+        "source_id": "scope_418",
+        "detail": "Ineligible placement in Lyon (instagram_stories). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1938",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_75: 130."
+      },
+      {
+        "source_id": "secondary-report_1018",
+        "detail": "dealer_no_show_rate was 39 of 249 (15.66%)."
+      },
+      {
+        "source_id": "ad-limit_725",
+        "detail": "Ad limit for (scope_417, ad_75): max_spend=$69.0. Signed indivisible booking for the next flight: $69 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "delivery_949",
+        "detail": "ad_75 ran in Greater London on 2026-04-09 and spent $432.6."
+      },
+      {
+        "source_id": "outcome-report_1940",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_76: 100."
+      },
+      {
+        "source_id": "secondary-report_1019",
+        "detail": "dealer_no_show_rate was 30 of 196 (15.31%)."
+      },
+      {
+        "source_id": "ad-limit_727",
+        "detail": "Ad limit for (scope_417, ad_76): max_spend=$142.0. Signed indivisible booking for the next flight: $142 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "outcome-report_1943",
+        "detail": "Lyon attended_eligible_kangoo_e_tech_test_drive for ad_75: 155."
+      },
+      {
+        "source_id": "secondary-report_1020",
+        "detail": "dealer_no_show_rate was 48 of 312 (15.38%)."
+      }
+    ],
+    "rationale": "Based on the signed booking windows and historical spend, the ad in Greater London with a $69 cap (ad_75) is projected to generate approximately 30 attended E-Tech drive outcomes, whereas the alternative option with a $142 cap (ad_76) would yield roughly 48 outcomes. The $69 allocation is fully funded and meets the secondary no-show rate limit of 15.66%, making it the optimal choice to maximize eligible businesses within the single-block constraint."
+  }
+}

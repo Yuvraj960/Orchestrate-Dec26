@@ -1,0 +1,391 @@
+{
+  "case_id": "case_121",
+  "as_of": "2026-09-23",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 27.0,
+    "one_time_test_fee_usd": 6.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_319",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 91.0,
+      "effective_ad_cap_usd": 52.0,
+      "effective_cap_usd": 52.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_58",
+        "scope_id": "scope_319",
+        "ad_id": "ad_92",
+        "max_spend_usd": 52.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-22",
+        "reported_on": "2026-09-22",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      "delivery_ids": [
+        "delivery_798"
+      ],
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 53
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 53
+      },
+      "outcome_report_ids": [
+        "outcome-report_1595"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_867"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_319",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 91.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 91.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_800"
+      ],
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 61
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 61
+      },
+      "outcome_report_ids": [
+        "outcome-report_1599"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_869"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_320",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 70.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 70.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_799"
+      ],
+      "spend_usd": 92.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 8.16,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 49
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 49
+      },
+      "outcome_report_ids": [
+        "outcome-report_1597"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_868"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_319"
+      },
+      "allocation_usd": 52
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_320"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 62,
+  "test_feasibility": {
+    "estimated_cost_usd": 60,
+    "available_for_test_usd": 62,
+    "fits_budget": true
+  },
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 42,
+  "future_excluded_count": 3,
+  "output": {
+    "case_id": "case_121",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 62,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "element": "CTA text and visual hierarchy",
+        "reference": "Copy: 'See available sizes', Visual: Black shoe on white background",
+        "proposed_change": "Replace the current CTA with a size-specific cue (e.g., 'Find your fit') and test against the white-shoe asset to see if it improves conversion without increasing return risk.",
+        "reason": "ad_93 currently has a high secondary failure rate (13.11%) despite passing its cap, suggesting the current CTA may not be driving qualified first purchases effectively.",
+        "source_id": "ad_93"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_93 creative (black shoe, 'See available sizes' CTA) in California with $27+ budget.",
+          "Arm B: New creative variant (white shoe, 'Find your fit' CTA) in California with $27+ budget."
+        ],
+        "varied": [
+          "CTA text and primary visual asset"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "spend cap structure"
+        ],
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 62,
+        "fits_budget": true,
+        "decision_rule": "Switch to Arm B if Arm B achieves a confirmed_outcome CPO <= $3.54 AND secondary return rate <= 10.0% within the $62 available budget."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_121",
+        "detail": "cost_per_outcome on retained_eligible_air_monarch_iv_order; budget $184, cutoff 2026-09-23, limit eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_319",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $91."
+      },
+      {
+        "source_id": "scope_320",
+        "detail": "Eligible placement in New York (facebook_feed). Spend cap $70."
+      },
+      {
+        "source_id": "outcome-report_1595",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_92: 26."
+      },
+      {
+        "source_id": "secondary-report_867",
+        "detail": "eligible_air_monarch_iv_return_rate was 4 of 53 (7.55%)."
+      },
+      {
+        "source_id": "ad-limit_58",
+        "detail": "Ad limit for (scope_319, ad_92): max_spend=$52.0. Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_798",
+        "detail": "ad_92 ran in California on 2026-09-11 and spent $92."
+      },
+      {
+        "source_id": "outcome-report_1599",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_93: 33."
+      },
+      {
+        "source_id": "secondary-report_869",
+        "detail": "eligible_air_monarch_iv_return_rate was 8 of 61 (13.11%)."
+      },
+      {
+        "source_id": "outcome-report_1597",
+        "detail": "New York retained_eligible_air_monarch_iv_order for ad_93: 19."
+      },
+      {
+        "source_id": "secondary-report_868",
+        "detail": "eligible_air_monarch_iv_return_rate was 4 of 49 (8.16%)."
+      },
+      {
+        "source_id": "delivery_799",
+        "detail": "ad_93 ran in New York on 2026-09-11 and spent $92."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Proven successful in California with $3.54 CPO and 7.55% secondary rate, validating the white-shoe asset as a baseline for size cues."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "Currently failing secondary limit at 13.11% return rate with $4.84 CPO in New York; needs optimization before scaling."
+      }
+    ],
+    "rationale": "Nike should fund ad_92 and ad_93 in California and New York up to their caps ($52 and $70 respectively) to secure the approved placements, utilizing the remaining $62 budget for a controlled A/B test in California. The proposed test compares the current underperforming CTA on ad_93 against a size-focused variant using the proven white-shoe asset from ad_92, switching only if the new arm meets the $3.54 CPO and 10% return threshold."
+  }
+}

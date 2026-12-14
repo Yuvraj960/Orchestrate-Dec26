@@ -1,0 +1,303 @@
+{
+  "case_id": "case_189",
+  "as_of": "2026-11-13",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_415",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_946"
+      ],
+      "spend_usd": 559.38,
+      "qualifying_outcomes": 84,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": 83.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": true,
+        "numerator": 50,
+        "denominator": 60
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 618
+      },
+      "outcome_report_ids": [
+        "outcome-report_1934"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2516"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_415",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_947"
+      ],
+      "spend_usd": 559.38,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 98
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 450
+      },
+      "outcome_report_ids": [
+        "outcome-report_1933"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2517"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-18",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_416",
+      "scope_eligible": false,
+      "scope_region": "Warsaw",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_948"
+      ],
+      "spend_usd": 559.38,
+      "qualifying_outcomes": 174,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "correct_practice_org_share_of_workflow_starts",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": ">=",
+        "limit": 82.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 792
+      },
+      "outcome_report_ids": [
+        "outcome-report_1936"
+      ],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_415"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 27,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_189",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "spend_usd": 559.38,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "correct_practice_org_share_of_workflow_starts",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 82.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 98
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "element": "video opening scene",
+        "reference": "00:03-00:15, 'A single change, scaled across the stack'",
+        "proposed_change": "Replace the current title card with a dynamic, colorful background featuring the tagline 'A single change, scaled across the stack' to align with the higher-performing segment.",
+        "reason": "The highest CTA per 100 spend segment (00:03-00:04) in ad_140 uses a dynamic background and this specific tagline, which drives better engagement than the current title card opening.",
+        "source_id": "ad_140"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_189",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $130, cutoff 2026-11-13, limit correct_practice_org_share_of_workflow_starts >= 82.0%."
+      },
+      {
+        "source_id": "scope_415",
+        "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $130."
+      },
+      {
+        "source_id": "scope_416",
+        "detail": "Ineligible placement in Warsaw (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1934",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: 84."
+      },
+      {
+        "source_id": "secondary-report_2516",
+        "detail": "correct_practice_org_share_of_workflow_starts was 50 of 60 (83.33%)."
+      },
+      {
+        "source_id": "delivery_946",
+        "detail": "ad_139 ran in Northeast on 2026-10-30 and spent $559.38."
+      },
+      {
+        "source_id": "outcome-report_1933",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_140: 108."
+      },
+      {
+        "source_id": "secondary-report_2517",
+        "detail": "correct_practice_org_share_of_workflow_starts is pending. Expected 2026-11-18."
+      },
+      {
+        "source_id": "outcome-report_1936",
+        "detail": "Warsaw first_verified_assigned_workflow_after_install for ad_139: 174."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Funded in Northeast with 83.33% correct practice org share (50/60), meeting the >=82% secondary rule."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "Pending settlement until 2026-11-18; currently unallocated due to pending status."
+      }
+    ],
+    "rationale": "GitHub funded ad_139 in the Northeast for $130, achieving an 83.33% correct practice organization share (50 verified starts out of 60 total), which meets the required >=82% threshold. The pending ad_140 was deferred as its settlement date is 2026-11-18, leaving no unallocated budget to reallocate. Creative analysis suggests editing ad_140's opening scene to match the high-performing segment from ad_139 (00:03-00:15) featuring the tagline 'A single change, scaled across the stack'."
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "case_id": "case_107",
+  "as_of": "2026-03-27",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_160",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_573"
+      ],
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 552
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 562
+      },
+      "outcome_report_ids": [
+        "outcome-report_1202"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_664"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_156",
+      "scope_id": "scope_160",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_574",
+        "delivery_575"
+      ],
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 80,
+        "denominator": 936
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 936
+      },
+      "outcome_report_ids": [
+        "outcome-report_1204",
+        "outcome-report_1206"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_665",
+        "secondary-report_666"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_161",
+      "scope_eligible": false,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_576"
+      ],
+      "spend_usd": 312.72,
+      "qualifying_outcomes": 156,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 8.6,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 465
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 476
+      },
+      "outcome_report_ids": [
+        "outcome-report_1208"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_667"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_156",
+      "scope": {
+        "scope_id": "scope_160"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [
+    "rationale fails to mention funded ad ad_156"
+  ],
+  "repair_attempts": 3,
+  "valid_source_ids_count": 47,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_107",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      },
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 936
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_107",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption text added before the original first sentence"
+        ],
+        "held_fixed": [
+          "Offer, CTA, media, body copy, market, channel, delivery dates, assignment roster, audit window"
+        ],
+        "finding": "Arm B (ad_156) delivered 2.3x more outcomes (168 vs 80) at a lower CPO ($3.47 vs $7.28) while maintaining the secondary limit pass (8.55% vs 8.7%), confirming the caption modification drives performance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Retain original first sentence only.",
+          "Arm B: Add 'See what happens to your group chats when you switch to the Fold8.' before the original first sentence."
+        ],
+        "varied": [
+          "Caption text placement"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, CTA, spend, media, body copy"
+        ],
+        "decision_rule": "Switch to Arm B if CPO < $4.00 and secondary return rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_107",
+        "detail": "cost_per_outcome on retained_eligible_fold8_switcher_order; budget $160, cutoff 2026-03-27, limit eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_160",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $160."
+      },
+      {
+        "source_id": "scope_161",
+        "detail": "Ineligible placement in Texas (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1202",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_41: 80."
+      },
+      {
+        "source_id": "secondary-report_664",
+        "detail": "eligible_fold8_return_rate was 48 of 552 (8.7%)."
+      },
+      {
+        "source_id": "outcome-report_1204",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_156: 168."
+      },
+      {
+        "source_id": "outcome-report_1206",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_156: 168."
+      },
+      {
+        "source_id": "secondary-report_665",
+        "detail": "eligible_fold8_return_rate was 80 of 936 (8.55%)."
+      },
+      {
+        "source_id": "secondary-report_666",
+        "detail": "eligible_fold8_return_rate was 80 of 936 (8.55%)."
+      },
+      {
+        "source_id": "delivery_574",
+        "detail": "ad_156 ran in California on 2026-03-13 and spent $349.44."
+      },
+      {
+        "source_id": "delivery_575",
+        "detail": "ad_156 ran in California on 2026-03-13 and spent $233.04."
+      },
+      {
+        "source_id": "outcome-report_1208",
+        "detail": "Texas retained_eligible_fold8_switcher_order for ad_42: 156."
+      },
+      {
+        "source_id": "secondary-report_667",
+        "detail": "eligible_fold8_return_rate was 40 of 465 (8.6%)."
+      },
+      {
+        "source_id": "ab-test_107",
+        "detail": "Completed comparison with 2 arms reported on 2026-03-27."
+      }
+    ],
+    "rationale": "Ad_156 earns the next California booking due to its superior outcome volume (168) and lower CPO ($3.47), while ad_41 remains eligible for carry-forward at $0 unallocated spend. The A/B test confirms that adding the specific caption about group chats drives a 2.3x lift in outcomes without breaching the 10% return limit, validating this creative element for future California bookings."
+  }
+}

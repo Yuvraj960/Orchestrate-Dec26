@@ -1,0 +1,248 @@
+{
+  "case_id": "case_139",
+  "as_of": "2026-03-24",
+  "question_spec": {
+    "min_confirmed_outcomes": 9,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_386",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_901"
+      ],
+      "spend_usd": 72.82,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 28
+      },
+      "outcome_report_ids": [
+        "outcome-report_1832"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_970"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-03-28",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_386",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_85",
+        "scope_id": "scope_386",
+        "ad_id": "ad_42",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-23",
+        "reported_on": "2026-03-23",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_902"
+      ],
+      "spend_usd": 72.82,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 27
+      },
+      "outcome_report_ids": [
+        "outcome-report_1831"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_971"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_386"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "unallocated_budget_usd": 80,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 38,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_139",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_386"
+        },
+        "spend_usd": 72.82,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 27
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_139",
+        "detail": "cost_per_outcome on retained_eligible_fold8_switcher_order; budget $160, cutoff 2026-03-24, limit eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_386",
+        "detail": "Eligible placement in California (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_1832",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_41: pending."
+      },
+      {
+        "source_id": "secondary-report_970",
+        "detail": "eligible_fold8_return_rate was 2 of 28 (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_1831",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_42: 11."
+      },
+      {
+        "source_id": "secondary-report_971",
+        "detail": "eligible_fold8_return_rate was 2 of 27 (7.41%)."
+      },
+      {
+        "source_id": "ad-limit_85",
+        "detail": "Ad limit for (scope_386, ad_42): max_spend=$80.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_902",
+        "detail": "ad_42 ran in California on 2026-03-13 and spent $72.82."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $80 today because ad_41 has not yet generated confirmed outcomes despite passing its secondary limit of 7.14% in California; the client requires at least 9 confirmed Fold8 switcher orders before funding unproven options. The only funded placement, ad_42, delivered 11 outcomes with a $6.62 CPO and 7.41% return rate, but no other ads meet the outcome threshold for immediate allocation."
+  }
+}
