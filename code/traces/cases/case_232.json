@@ -1,0 +1,335 @@
+{
+  "case_id": "case_232",
+  "as_of": "2026-07-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_440",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_983"
+      ],
+      "spend_usd": 404.64,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 198
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 198,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_2018"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1052"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-07-25",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_440",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 67.0,
+      "effective_cap_usd": 67.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_93",
+        "scope_id": "scope_440",
+        "ad_id": "ad_101",
+        "max_spend_usd": 67.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-21",
+        "reported_on": "2026-07-21",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_984"
+      ],
+      "spend_usd": 480.52,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 202
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 202
+      },
+      "outcome_report_ids": [
+        "outcome-report_2017"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1053"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_441",
+      "scope_eligible": false,
+      "scope_region": "Orange County",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_985"
+      ],
+      "spend_usd": 202.32,
+      "qualifying_outcomes": 8,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 25.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 230
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 230
+      },
+      "outcome_report_ids": [
+        "outcome-report_2021"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1054"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_101",
+      "scope": {
+        "scope_id": "scope_440"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "unallocated_budget_usd": 68,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 36,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_232",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 404.64,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 198
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 480.52,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 202
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_102 (Tiramisu Tea) in Los Angeles with $68 unallocated budget",
+          "Arm B: ad_102 (Tiramisu Tea) in Los Angeles with $68 additional budget"
+        ],
+        "varied": [
+          "budget allocation"
+        ],
+        "held_fixed": [
+          "ad_variant",
+          "region",
+          "placement",
+          "offer",
+          "CTA",
+          "creative elements"
+        ],
+        "decision_rule": "Switch to Arm B if confirmed_outcomes >= 50 and secondary <= 8.0%"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_232",
+        "detail": "cost_per_outcome on fulfilled_paid_featured_tiramisu_drink_order; budget $135, cutoff 2026-07-22, limit paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_440",
+        "detail": "Eligible placement in Los Angeles (google_display). Spend cap $135."
+      },
+      {
+        "source_id": "scope_441",
+        "detail": "Ineligible placement in Orange County (google_display). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2018",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_102: pending."
+      },
+      {
+        "source_id": "secondary-report_1052",
+        "detail": "paid_pickup_cancellation_rate was 11 of 198 (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_2017",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_101: 48."
+      },
+      {
+        "source_id": "secondary-report_1053",
+        "detail": "paid_pickup_cancellation_rate was 12 of 202 (5.94%)."
+      },
+      {
+        "source_id": "ad-limit_93",
+        "detail": "Ad limit for (scope_440, ad_101): max_spend=$67.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_984",
+        "detail": "ad_101 ran in Los Angeles on 2026-07-11 and spent $480.52."
+      },
+      {
+        "source_id": "outcome-report_2021",
+        "detail": "Orange County fulfilled_paid_featured_tiramisu_drink_order for ad_102: 8."
+      },
+      {
+        "source_id": "secondary-report_1054",
+        "detail": "paid_pickup_cancellation_rate was 10 of 230 (4.35%)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Current cohort has zero settled paid featured drink orders (funnel_only count=0), preventing commitment to revised creative."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Funded ad_101 in Los Angeles achieved 48 confirmed outcomes with a secondary rate of 5.94% and passed the limit, serving as the successful baseline for this campaign."
+      }
+    ],
+    "rationale": "We cannot commit to a revised creative for ad_102 because its current cohort has zero settled paid featured drink orders, which is required before testing. In contrast, funded ad_101 in Los Angeles successfully delivered 48 confirmed outcomes with a secondary rate of 5.94% while passing the limit. The $68 unallocated budget remains unused due to the lack of outcome data for ad_102. We propose a follow-up test for ad_102 only in Los Angeles with doubled spend ($68) to generate sufficient outcomes; if confirmed_outcomes reach 50 while maintaining a secondary rate <= 8.0%, we will approve the creative."
+  }
+}

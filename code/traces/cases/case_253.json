@@ -1,0 +1,248 @@
+{
+  "case_id": "case_253",
+  "as_of": "2026-12-16",
+  "question_spec": {
+    "min_confirmed_outcomes": 11,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope_id": "scope_453",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 145.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1003"
+      ],
+      "spend_usd": 104.45,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 96
+      },
+      "funnel_events": {
+        "retailer_order_started": 96
+      },
+      "outcome_report_ids": [
+        "outcome-report_2066"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1072"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope_id": "scope_453",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": 72.0,
+      "effective_cap_usd": 72.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_96",
+        "scope_id": "scope_453",
+        "ad_id": "ad_68",
+        "max_spend_usd": 72.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-15",
+        "reported_on": "2026-12-15",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1004"
+      ],
+      "spend_usd": 104.45,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.03,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 74
+      },
+      "funnel_events": {
+        "retailer_order_started": 74
+      },
+      "outcome_report_ids": [
+        "outcome-report_2064"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1073"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_453"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 18,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_253",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 96
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_453"
+        },
+        "spend_usd": 104.45,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 74
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_253",
+        "detail": "cost_per_outcome on fulfilled_featured_multipack_order; budget $145, cutoff 2026-12-16, limit stock_related_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_453",
+        "detail": "Eligible placement in Greater London (facebook_stories). Spend cap $145."
+      },
+      {
+        "source_id": "outcome-report_2066",
+        "detail": "Greater London fulfilled_featured_multipack_order for ad_67: 22."
+      },
+      {
+        "source_id": "secondary-report_1072",
+        "detail": "stock_related_cancellation_rate was 6 of 96 (6.25%)."
+      },
+      {
+        "source_id": "delivery_1003",
+        "detail": "ad_67 ran in Greater London on 2026-12-05 and spent $104.45."
+      },
+      {
+        "source_id": "outcome-report_2064",
+        "detail": "Greater London fulfilled_featured_multipack_order for ad_68: 13."
+      },
+      {
+        "source_id": "secondary-report_1073",
+        "detail": "stock_related_cancellation_rate was 4 of 74 (5.41%)."
+      },
+      {
+        "source_id": "ad-limit_96",
+        "detail": "Ad limit for (scope_453, ad_68): max_spend=$72.0. Current approved ceiling for this delivery line."
+      }
+    ],
+    "rationale": "Yes, we can commit the full $145 today because ad_67 in Greater London has already delivered 22 confirmed outcomes with a secondary cancellation rate of 6.25%, which passes the <=8.0% threshold and exceeds the required minimum of 11 fulfilled orders. With zero unallocated budget remaining, this placement is fully funded and meets all client criteria for cost-per-outcome optimization before the December 19th deadline."
+  }
+}

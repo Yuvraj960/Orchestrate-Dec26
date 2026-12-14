@@ -1,0 +1,304 @@
+{
+  "case_id": "case_267",
+  "as_of": "2026-08-21",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": "cost and capacity sizing guide message",
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope_id": "scope_1194",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2119"
+      ],
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 180
+      },
+      "funnel_events": {
+        "guide_form_submitted": 180
+      },
+      "outcome_report_ids": [
+        "outcome-report_4451"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2167"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope_id": "scope_1194",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2120"
+      ],
+      "spend_usd": 174.39,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 147
+      },
+      "funnel_events": {
+        "guide_form_submitted": 147
+      },
+      "outcome_report_ids": [
+        "outcome-report_4453"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2168"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_49",
+      "scope_id": "scope_1195",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2121"
+      ],
+      "spend_usd": 197.22,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 13,
+        "denominator": 221
+      },
+      "funnel_events": {
+        "guide_form_submitted": 221
+      },
+      "outcome_report_ids": [
+        "outcome-report_4455"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2169"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_1194"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_267",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_267",
+        "detail": "cost_per_outcome on unique_confirmed_ai_factory_guide_download; budget $120, cutoff 2026-08-21, limit failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1194",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $120."
+      },
+      {
+        "source_id": "scope_1195",
+        "detail": "Ineligible placement in West Coast (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4451",
+        "detail": "Northeast unique_confirmed_ai_factory_guide_download for ad_46: 45."
+      },
+      {
+        "source_id": "secondary-report_2167",
+        "detail": "failed_guide_delivery_rate was 9 of 180 (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_4453",
+        "detail": "Northeast unique_confirmed_ai_factory_guide_download for ad_47: 45."
+      },
+      {
+        "source_id": "secondary-report_2168",
+        "detail": "failed_guide_delivery_rate was 9 of 147 (6.12%)."
+      },
+      {
+        "source_id": "delivery_2120",
+        "detail": "ad_47 ran in Northeast on 2026-03-25 and spent $174.39."
+      },
+      {
+        "source_id": "outcome-report_4455",
+        "detail": "West Coast unique_confirmed_ai_factory_guide_download for ad_49: 63."
+      },
+      {
+        "source_id": "secondary-report_2169",
+        "detail": "failed_guide_delivery_rate was 13 of 221 (5.88%)."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "This ad is the only one funded ($120) with a confirmed secondary pass (6.12% failure rate) and no unallocated budget."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Rejected due to missing 'cost and capacity sizing guide message' despite passing secondary limits."
+      },
+      {
+        "source_id": "ad_49",
+        "detail": "Rejected due to missing 'cost and capacity sizing guide message' despite passing secondary limits."
+      }
+    ],
+    "rationale": "We can fund ad_47 in the Northeast region, which successfully delivered 45 confirmed outcomes at a $3.88 CPO with a 6.12% failure rate under its $120 cap. The creative must explicitly include the 'cost and capacity sizing guide message' to satisfy placement approval requirements, as seen in the rejected assets ad_46 and ad_49. While the current funded ad lacks visible text on the image, the copy clearly references the guide; however, future revisions should ensure the visual composition directly displays the sizing guide context to meet vision check criteria."
+  }
+}

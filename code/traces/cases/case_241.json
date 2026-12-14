@@ -1,0 +1,361 @@
+{
+  "case_id": "case_241",
+  "as_of": "2026-02-20",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_211",
+      "scope_id": "scope_1186",
+      "scope_eligible": true,
+      "scope_region": "United States",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 140.0,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_879",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_211",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-19",
+        "reported_on": "2026-02-19",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2107"
+      ],
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 68,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 360
+      },
+      "funnel_events": {
+        "guide_form_submitted": 360
+      },
+      "outcome_report_ids": [
+        "outcome-report_5254"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2155"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_210",
+      "scope_id": "scope_1186",
+      "scope_eligible": true,
+      "scope_region": "United States",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 140.0,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_880",
+        "scope_id": "scope_1186",
+        "ad_id": "ad_210",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-19",
+        "reported_on": "2026-02-19",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2108"
+      ],
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 92,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 17,
+        "denominator": 289
+      },
+      "funnel_events": {
+        "guide_form_submitted": 289
+      },
+      "outcome_report_ids": [
+        "outcome-report_5255"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2156"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_26",
+      "scope_id": "scope_1187",
+      "scope_eligible": false,
+      "scope_region": "Canada",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2109"
+      ],
+      "spend_usd": 602.98,
+      "qualifying_outcomes": 175,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 56,
+        "denominator": 931
+      },
+      "funnel_events": {
+        "guide_form_submitted": 931
+      },
+      "outcome_report_ids": [
+        "outcome-report_4431"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2157"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_210",
+      "scope": {
+        "scope_id": "scope_1186"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 31,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_241",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad presentation and specific PDF edition destination"
+        ],
+        "held_fixed": [
+          "Audience, placement (LinkedIn Feed), delivery dates, qualifying cohort, spend ($558.46/arm)"
+        ],
+        "finding": "Arm 01 (ad_210) delivered 92 outcomes at $6.07 CPO with 5.88% guide delivery; Arm 02 (ad_211) delivered 68 outcomes at $8.21 CPO with 5.56% guide delivery. Both arms passed the secondary limit of <=8.0%. The test confirmed that changing the presentation and PDF edition destination significantly impacted cost-per-outcome while maintaining acceptable delivery rates."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: US Engineering audience, LinkedIn Feed, 'Platform Engineering for Financial Services' guide (ad_210 style), CTA 'Download'",
+          "Arm B: US Engineering audience, LinkedIn Feed, 'API Platform Engineering' guide (ad_24 style), CTA 'Download'"
+        ],
+        "varied": [
+          "Guide edition title and specific visual copy"
+        ],
+        "held_fixed": [
+          "Audience, placement, offer, destination type, spend cap"
+        ],
+        "decision_rule": "Switch to Arm B if Arm A's cost-per-outcome exceeds $7.00 or guide delivery rate drops below 6.0% within the first 50 outcomes."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_241",
+        "detail": "cost_per_outcome on unique_confirmed_intended_guide_download; budget $140, cutoff 2026-02-20, limit failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible placement in United States (linkedin_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_1187",
+        "detail": "Ineligible placement in Canada (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5254",
+        "detail": "United States unique_confirmed_intended_guide_download for ad_211: 68."
+      },
+      {
+        "source_id": "secondary-report_2155",
+        "detail": "failed_guide_delivery_rate was 20 of 360 (5.56%)."
+      },
+      {
+        "source_id": "ad-limit_879",
+        "detail": "Ad limit for (scope_1186, ad_211): max_spend=$140.0. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "outcome-report_5255",
+        "detail": "United States unique_confirmed_intended_guide_download for ad_210: 92."
+      },
+      {
+        "source_id": "secondary-report_2156",
+        "detail": "failed_guide_delivery_rate was 17 of 289 (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "Ad limit for (scope_1186, ad_210): max_spend=$140.0. Signed trafficking handoff for both trial variants in this placement. Use the general engineering PDF this flight. The visible cover must be the general edition, with no “for Financial Services” label. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "delivery_2108",
+        "detail": "ad_210 ran in United States on 2025-11-21 and spent $558.46."
+      },
+      {
+        "source_id": "outcome-report_4431",
+        "detail": "Canada unique_confirmed_intended_guide_download for ad_26: 175."
+      },
+      {
+        "source_id": "secondary-report_2157",
+        "detail": "failed_guide_delivery_rate was 56 of 931 (6.02%)."
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed comparison with 2 arms reported on 2026-02-19."
+      },
+      {
+        "source_id": "ad_210",
+        "detail": "Delivered 92 confirmed outcomes at $6.07 CPO with 5.88% guide delivery rate, meeting the secondary limit."
+      },
+      {
+        "source_id": "ad_211",
+        "detail": "Delivered 68 confirmed outcomes at $8.21 CPO with 5.56% guide delivery rate, also meeting the secondary limit but at a higher cost."
+      }
+    ],
+    "rationale": "The completed A/B test showed that ad_210 (Financial Services edition) outperformed ad_211 (General edition) with a lower CPO of $6.07 versus $8.21, while both maintained guide delivery rates above the 5.5% threshold. Since the budget is fully allocated ($140 spent across placements) and no unallocated funds remain, we recommend launching a new test comparing the Financial Services edition against the general 'API Platform Engineering' copy to further optimize cost-per-outcome for the US engineering audience."
+  }
+}

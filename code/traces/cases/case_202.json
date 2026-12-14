@@ -1,0 +1,296 @@
+{
+  "case_id": "case_202",
+  "as_of": "2026-12-18",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_421",
+      "scope_eligible": true,
+      "scope_region": "Twin Cities",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_955"
+      ],
+      "spend_usd": 590.05,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 105,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 520
+      },
+      "funnel_events": {
+        "featured_units_ordered": 520
+      },
+      "outcome_report_ids": [
+        "outcome-report_1952"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1024"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope_id": "scope_421",
+      "scope_eligible": true,
+      "scope_region": "Twin Cities",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_956"
+      ],
+      "spend_usd": 590.05,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 75,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 360
+      },
+      "funnel_events": {
+        "featured_units_ordered": 360
+      },
+      "outcome_report_ids": [
+        "outcome-report_1954"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1025"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_422",
+      "scope_eligible": false,
+      "scope_region": "Monterrey",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_957"
+      ],
+      "spend_usd": 590.05,
+      "qualifying_outcomes": 130,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 130,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.79,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 660
+      },
+      "funnel_events": {
+        "featured_units_ordered": 660
+      },
+      "outcome_report_ids": [
+        "outcome-report_1957"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1026"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope": {
+        "scope_id": "scope_421"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 41,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_202",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 105,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 520
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_421"
+        },
+        "spend_usd": 590.05,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 75,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 360
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_202",
+        "detail": "max_confirmed_outcomes on net_fulfilled_featured_apple_unit; budget $125, cutoff 2026-12-18, limit late_gift_fulfillment_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_421",
+        "detail": "Eligible placement in Twin Cities (instagram_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_422",
+        "detail": "Ineligible placement in Monterrey (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1952",
+        "detail": "Twin Cities net_fulfilled_featured_apple_unit for ad_09: 105."
+      },
+      {
+        "source_id": "secondary-report_1024",
+        "detail": "late_gift_fulfillment_rate was 20 of 520 (3.85%)."
+      },
+      {
+        "source_id": "delivery_955",
+        "detail": "ad_09 ran in Twin Cities on 2026-12-05 and spent $590.05."
+      },
+      {
+        "source_id": "outcome-report_1954",
+        "detail": "Twin Cities net_fulfilled_featured_apple_unit for ad_11: 75."
+      },
+      {
+        "source_id": "secondary-report_1025",
+        "detail": "late_gift_fulfillment_rate was 15 of 360 (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_1957",
+        "detail": "Monterrey net_fulfilled_featured_apple_unit for ad_09: 130."
+      },
+      {
+        "source_id": "secondary-report_1026",
+        "detail": "late_gift_fulfillment_rate was 25 of 660 (3.79%)."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Funded placements show 105 confirmed outcomes with $590.05 spend, while the secondary rule tracks late gift fulfillment rate at 3.85% (20/520)."
+      }
+    ],
+    "rationale": "Checkout starts (520 featured units ordered) and gross orders (105 confirmed outcomes) disagree because the latter deducts cancellations and returns; the secondary rule tracks late fulfillment rate based on the same 520 denominator. The next $125 should be allocated to ad_09 in Twin Cities, which is already funded at its $125 cap with a passing secondary rate of 3.85%."
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "case_id": "case_299",
+  "as_of": "2026-10-10",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_478",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1042"
+      ],
+      "spend_usd": 688.24,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 12.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 54,
+        "denominator": 450
+      },
+      "funnel_events": {
+        "starter_review_opened": 455
+      },
+      "outcome_report_ids": [
+        "outcome-report_2155"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1111"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_478",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1043"
+      ],
+      "spend_usd": 688.24,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.78,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 49,
+        "denominator": 490
+      },
+      "funnel_events": {
+        "starter_review_opened": 490
+      },
+      "outcome_report_ids": [
+        "outcome-report_2157"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1112"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_479",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1044"
+      ],
+      "spend_usd": 860.3,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.39,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 77,
+        "denominator": 700
+      },
+      "funnel_events": {
+        "starter_review_opened": 769
+      },
+      "outcome_report_ids": [
+        "outcome-report_2159"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1113"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_478"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 24,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_299",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_478"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_478"
+        },
+        "spend_usd": 688.24,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 12.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_478"
+        },
+        "spend_usd": 688.24,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_299",
+        "detail": "cost_per_outcome on first_submitted_review_of_passing_agent_change; budget $125, cutoff 2026-10-10, limit first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_478",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_479",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2155",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_135: 154."
+      },
+      {
+        "source_id": "secondary-report_1111",
+        "detail": "first_exercise_test_failure_rate was 54 of 450 (12.0%)."
+      },
+      {
+        "source_id": "delivery_1042",
+        "detail": "ad_135 ran in Northeast on 2026-09-23 and spent $688.24."
+      },
+      {
+        "source_id": "outcome-report_2157",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_136: 119."
+      },
+      {
+        "source_id": "secondary-report_1112",
+        "detail": "first_exercise_test_failure_rate was 49 of 490 (10.0%)."
+      },
+      {
+        "source_id": "outcome-report_2159",
+        "detail": "West Coast first_submitted_review_of_passing_agent_change for ad_135: 196."
+      },
+      {
+        "source_id": "secondary-report_1113",
+        "detail": "first_exercise_test_failure_rate was 77 of 700 (11.0%)."
+      }
+    ],
+    "rationale": "The client's budget of $125 is fully allocated to ad_135 in the Northeast region, which has already achieved its secondary limit cap (12.0% failure rate) and generated 154 confirmed outcomes at a CPO of $4.47. Since no unallocated budget remains and the current placement meets all constraints, there are no funds available to credit another creative for this specific request."
+  }
+}

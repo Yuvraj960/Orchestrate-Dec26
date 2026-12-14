@@ -1,0 +1,318 @@
+{
+  "case_id": "case_237",
+  "as_of": "2026-12-11",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_1181",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_677",
+        "scope_id": "scope_1181",
+        "ad_id": "ad_21",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-10",
+        "reported_on": "2026-12-10",
+        "reason": "Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      "delivery_ids": [
+        "delivery_2100"
+      ],
+      "spend_usd": 554.64,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 360
+      },
+      "funnel_events": {
+        "gift_claim_started": 360
+      },
+      "outcome_report_ids": [
+        "outcome-report_4412"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2149"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_1181",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_674",
+        "scope_id": "scope_1181",
+        "ad_id": "ad_23",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-10",
+        "reported_on": "2026-12-10",
+        "reason": "Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      "delivery_ids": [
+        "delivery_2101"
+      ],
+      "spend_usd": 554.64,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 264
+      },
+      "funnel_events": {
+        "gift_claim_started": 264
+      },
+      "outcome_report_ids": [
+        "outcome-report_4414"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2150"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_18",
+      "scope_id": "scope_1182",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2102"
+      ],
+      "spend_usd": 612.72,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 816
+      },
+      "funnel_events": {
+        "gift_claim_started": 816
+      },
+      "outcome_report_ids": [
+        "outcome-report_4416"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2151"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1181"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 53,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_237",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_237",
+        "detail": "cost_per_outcome on confirmed_eligible_gift_claim; budget $135, cutoff 2026-12-11, limit rejected_eligible_area_claim_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1181",
+        "detail": "Eligible placement in Greater London (instagram_reels). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1182",
+        "detail": "Ineligible placement in West Midlands (instagram_reels). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4412",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: 108."
+      },
+      {
+        "source_id": "secondary-report_2149",
+        "detail": "rejected_eligible_area_claim_rate was 18 of 360 (5.0%)."
+      },
+      {
+        "source_id": "ad-limit_677",
+        "detail": "Ad limit for (scope_1181, ad_21): max_spend=$135.0. Cross-check this unit against the same placement sign-off. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "source_id": "outcome-report_4414",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 108."
+      },
+      {
+        "source_id": "secondary-report_2150",
+        "detail": "rejected_eligible_area_claim_rate was 12 of 264 (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_674",
+        "detail": "Ad limit for (scope_1181, ad_23): max_spend=$135.0. Use the silent graphic cut. During the first second, show the gift promise and the Cadbury Secret Santa search line. A live performer opening is outside this booking."
+      },
+      {
+        "source_id": "delivery_2101",
+        "detail": "ad_23 ran in Greater London on 2026-11-29 and spent $554.64."
+      },
+      {
+        "source_id": "outcome-report_4416",
+        "detail": "West Midlands confirmed_eligible_gift_claim for ad_18: 144."
+      },
+      {
+        "source_id": "secondary-report_2151",
+        "detail": "rejected_eligible_area_claim_rate was 48 of 816 (5.88%)."
+      }
+    ],
+    "rationale": "The signed production note for the London Cadbury Secret Santa placement requires a silent graphic cut with specific on-screen wording ('Send a free gift secretly to someone special') visible in the first second; ad_23 meets this requirement and is bookable, whereas ad_21 includes audio narration that violates the silent constraint. Both funded placements achieved their secondary limit of 8.0% eligible area claim rate (4.55% for ad_23 and 5.0% for ad_21), confirming the campaign's cost-per-outcome efficiency without exceeding failure caps."
+  }
+}

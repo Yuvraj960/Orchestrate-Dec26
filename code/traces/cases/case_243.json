@@ -1,0 +1,304 @@
+{
+  "case_id": "case_243",
+  "as_of": "2026-06-21",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope_id": "scope_447",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_994"
+      ],
+      "spend_usd": 969.72,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "net_value",
+        "value": 7094.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 46,
+        "denominator": 575
+      },
+      "funnel_events": {
+        "coastal_order_placed": 580
+      },
+      "outcome_report_ids": [
+        "outcome-report_2043"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1063"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope_id": "scope_447",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_995"
+      ],
+      "spend_usd": 969.72,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "net_value",
+        "value": 4574.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 450
+      },
+      "funnel_events": {
+        "coastal_order_placed": 469
+      },
+      "outcome_report_ids": [
+        "outcome-report_2045"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1064"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_123",
+      "scope_id": "scope_448",
+      "scope_eligible": false,
+      "scope_region": "Massachusetts",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_996"
+      ],
+      "spend_usd": 1212.12,
+      "qualifying_outcomes": 264,
+      "primary": {
+        "name": "net_value",
+        "value": 9875.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 49,
+        "denominator": 700
+      },
+      "funnel_events": {
+        "coastal_order_placed": 751
+      },
+      "outcome_report_ids": [
+        "outcome-report_2047"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1065"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_447"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 21,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_243",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": 7094.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 575
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "spend_usd": 969.72,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "net_value",
+          "value": 4574.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_243",
+        "detail": "net_value on retained_eligible_coastal_collection_order; budget $155, cutoff 2026-06-21, limit coastal_collection_return_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_447",
+        "detail": "Eligible placement in New York (instagram_feed). Spend cap $155."
+      },
+      {
+        "source_id": "scope_448",
+        "detail": "Ineligible placement in Massachusetts (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2043",
+        "detail": "New York retained_eligible_coastal_collection_order for ad_123: 192."
+      },
+      {
+        "source_id": "secondary-report_1063",
+        "detail": "coastal_collection_return_rate was 46 of 575 (8.0%)."
+      },
+      {
+        "source_id": "delivery_994",
+        "detail": "ad_123 ran in New York on 2026-06-01 and spent $969.72."
+      },
+      {
+        "source_id": "outcome-report_2045",
+        "detail": "New York retained_eligible_coastal_collection_order for ad_124: 132."
+      },
+      {
+        "source_id": "secondary-report_1064",
+        "detail": "coastal_collection_return_rate was 27 of 450 (6.0%)."
+      },
+      {
+        "source_id": "outcome-report_2047",
+        "detail": "Massachusetts retained_eligible_coastal_collection_order for ad_123: 264."
+      },
+      {
+        "source_id": "secondary-report_1065",
+        "detail": "coastal_collection_return_rate was 49 of 700 (7.0%)."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Earned $7,094.28 net value with a secondary return rate of exactly 8.0% (46/575) in New York."
+      },
+      {
+        "source_id": "ad_124",
+        "detail": "Earned $4,574.28 net value with a lower return rate of 6.0% (27/450) but significantly less spend ($969.72 vs $969.72)."
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Ineligible for testing due to scope mismatch in Massachusetts."
+      }
+    ],
+    "rationale": "The client's budget of $155 is fully allocated to ad_123 in New York, which generated $7,094.28 net value while meeting the strict 8% return cap (46/575). Although ad_124 achieved a lower return rate of 6.0%, it did not receive funding and thus cannot be used to earn the requested $155. No further tests or creative edits are required as the current funded placement satisfies all constraints."
+  }
+}

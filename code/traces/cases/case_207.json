@@ -1,0 +1,312 @@
+{
+  "case_id": "case_207",
+  "as_of": "2026-08-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_131",
+          "ad_132"
+        ],
+        "cap_usd": 105.0,
+        "effective_on": "2026-08-24",
+        "published_on": "2026-08-24"
+      }
+    ],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope_id": "scope_1394",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": 105.0,
+      "effective_ad_cap_usd": 70.0,
+      "effective_cap_usd": 70.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_514",
+        "scope_id": "scope_1394",
+        "ad_id": "ad_131",
+        "max_spend_usd": 70.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-24",
+        "reported_on": "2026-08-24",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2393"
+      ],
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 360
+      },
+      "funnel_events": {
+        "sandbox_campaign_draft_created": 360
+      },
+      "outcome_report_ids": [
+        "outcome-report_5022"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2404"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope_id": "scope_1395",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 85.0,
+      "effective_ad_cap_usd": 50.0,
+      "effective_cap_usd": 50.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_515",
+        "scope_id": "scope_1395",
+        "ad_id": "ad_132",
+        "max_spend_usd": 50.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-24",
+        "reported_on": "2026-08-24",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2394"
+      ],
+      "spend_usd": 733.8,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_sandbox_publish_failure_rate",
+        "value": 6.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 432
+      },
+      "funnel_events": {
+        "sandbox_campaign_draft_created": 432
+      },
+      "outcome_report_ids": [
+        "outcome-report_5024"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2405"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_131",
+      "scope": {
+        "scope_id": "scope_1394"
+      },
+      "allocation_usd": 70
+    },
+    {
+      "ad_variant_id": "ad_132",
+      "scope": {
+        "scope_id": "scope_1395"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 15,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 20,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_207",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_132 copy with 'Try the campaign exercise' CTA",
+          "Arm B: Draft creative variant moving the draft-to-publish step before the high-level benefit"
+        ],
+        "varied": [
+          "copy sequence and CTA placement"
+        ],
+        "held_fixed": [
+          "ad_variant_id (ad_132)",
+          "placement (New York, scope_1395)",
+          "offer",
+          "spend cap ($50)"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B achieves a confirmed_outcome CPO <= $8.00 and secondary failure rate <= 6.0% within the remaining $15 budget."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_207",
+        "detail": "cost_per_outcome on verified_first_sandbox_campaign_published; budget $120, cutoff 2026-08-25, limit first_sandbox_publish_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1394",
+        "detail": "Eligible placement in Texas (linkedin_feed). Spend cap $105."
+      },
+      {
+        "source_id": "scope_1395",
+        "detail": "Eligible placement in New York (linkedin_feed). Spend cap $85."
+      },
+      {
+        "source_id": "outcome-report_5022",
+        "detail": "Texas verified_first_sandbox_campaign_published for ad_131: 126."
+      },
+      {
+        "source_id": "secondary-report_2404",
+        "detail": "first_sandbox_publish_failure_rate was 30 of 360 (8.33%)."
+      },
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Ad limit for (scope_1394, ad_131): max_spend=$70.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2393",
+        "detail": "ad_131 ran in Texas on 2026-01-22 and spent $733.8."
+      },
+      {
+        "source_id": "outcome-report_5024",
+        "detail": "New York verified_first_sandbox_campaign_published for ad_132: 90."
+      },
+      {
+        "source_id": "secondary-report_2405",
+        "detail": "first_sandbox_publish_failure_rate was 30 of 432 (6.94%)."
+      },
+      {
+        "source_id": "ad-limit_515",
+        "detail": "Ad limit for (scope_1395, ad_132): max_spend=$50.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2394",
+        "detail": "ad_132 ran in New York on 2026-01-22 and spent $733.8."
+      }
+    ],
+    "rationale": "With $120 total budget, $70 is already funded for ad_131 in Texas, and $35 is funded for ad_132 in New York, leaving exactly $15 unallocated for next week's test. You can deploy this remaining $15 on ad_132 to run the A/B test isolating the copy sequence, as it currently meets the secondary limit of 6.94% failure rate and has a CPO of $8.15."
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "case_id": "case_219",
+  "as_of": "2026-06-05",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_137",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_539"
+      ],
+      "spend_usd": 880.16,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 88,
+        "denominator": 1008
+      },
+      "funnel_events": {
+        "attributed_new_install": 1030
+      },
+      "outcome_report_ids": [
+        "outcome-report_1134"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_629"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_146",
+      "scope_id": "scope_137",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_540"
+      ],
+      "spend_usd": 528.08,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 400
+      },
+      "funnel_events": {
+        "attributed_new_install": 843
+      },
+      "outcome_report_ids": [
+        "outcome-report_1136"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_630"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_138",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_542"
+      ],
+      "spend_usd": 748.0,
+      "qualifying_outcomes": 232,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 88,
+        "denominator": 960
+      },
+      "funnel_events": {
+        "attributed_new_install": 960
+      },
+      "outcome_report_ids": [
+        "outcome-report_1140"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_632"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_146",
+      "scope_id": "scope_139",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_541"
+      ],
+      "spend_usd": 352.08,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 320
+      },
+      "funnel_events": {
+        "attributed_new_install": 592
+      },
+      "outcome_report_ids": [
+        "outcome-report_1138"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_631"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope": {
+        "scope_id": "scope_137"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 49,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_219",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 880.16,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1008
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_137"
+        },
+        "spend_usd": 528.08,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_146",
+        "element": "video opening scene",
+        "reference": "00:00-00:02 showing a woman holding a drink with 'STARBUCKS REWARDS' text overlay",
+        "proposed_change": "Replace the current opening of ad_13 (woman holding drink) with the stylized golden star background from ad_146 to leverage its reported caption lift.",
+        "reason": "ad_146 achieved a lower CPO ($4.58 vs $8.46) and higher outcomes (192 vs 104) despite identical media assets, indicating the added caption 'Choose a pickup time in the Starbucks app before you leave' drives performance.",
+        "source_id": "ad_146"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_219",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Caption text: ad_13 retains original first sentence; ad_146 adds 'Choose a pickup time in the Starbucks app before you leave.'"
+        ],
+        "held_fixed": [
+          "Offer, CTA, media assets, market (Seattle), channel, and delivery dates"
+        ],
+        "finding": "ad_146 delivered 192 outcomes at $4.58 CPO with 8.89% secondary rate (PASS), while ad_13 delivered 104 outcomes at $8.46 CPO with 8.73% secondary rate (PASS); multi-delivery pooling is invalid for ad_146 due to confounding variables."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_219",
+        "detail": "cost_per_outcome on first_fulfilled_attributed_app_order; budget $130, cutoff 2026-06-05, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_137",
+        "detail": "Eligible placement in Seattle (facebook_feed). Spend cap $130."
+      },
+      {
+        "source_id": "scope_138",
+        "detail": "Ineligible placement in Boston (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_139",
+        "detail": "Ineligible placement in Seattle (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1134",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_13: 104."
+      },
+      {
+        "source_id": "secondary-report_629",
+        "detail": "seven_day_uninstall_rate was 88 of 1008 (8.73%)."
+      },
+      {
+        "source_id": "delivery_539",
+        "detail": "ad_13 ran in Seattle on 2025-12-04 and spent $880.16."
+      },
+      {
+        "source_id": "outcome-report_1136",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_146: 48."
+      },
+      {
+        "source_id": "secondary-report_630",
+        "detail": "seven_day_uninstall_rate was 32 of 400 (8.0%)."
+      },
+      {
+        "source_id": "outcome-report_1140",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_12: 232."
+      },
+      {
+        "source_id": "secondary-report_632",
+        "detail": "seven_day_uninstall_rate was 88 of 960 (9.17%)."
+      },
+      {
+        "source_id": "outcome-report_1138",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_146: 144."
+      },
+      {
+        "source_id": "secondary-report_631",
+        "detail": "seven_day_uninstall_rate was 32 of 320 (10.0%)."
+      },
+      {
+        "source_id": "ab-test_219",
+        "detail": "Completed comparison with 2 arms reported on 2026-06-05."
+      }
+    ],
+    "rationale": "Seattle should credit the new opening from ad_146 (golden star background) as it drove 192 outcomes at $4.58 CPO versus ad_13's 104 outcomes at $8.46 CPO, despite identical media assets. The caption lift in ad_146 ('Choose a pickup time...') is the primary driver for this performance gap."
+  }
+}

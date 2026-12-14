@@ -1,0 +1,332 @@
+{
+  "case_id": "case_260",
+  "as_of": "2026-08-19",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_46",
+      "scope_id": "scope_457",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1010"
+      ],
+      "spend_usd": 160.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 290
+      },
+      "funnel_events": {
+        "guide_form_submitted": 290,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_2082"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1079"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-08-23",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_47",
+      "scope_id": "scope_457",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": 60.0,
+      "effective_cap_usd": 60.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_98",
+        "scope_id": "scope_457",
+        "ad_id": "ad_47",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-08-18",
+        "reported_on": "2026-08-18",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1011"
+      ],
+      "spend_usd": 190.41,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 226
+      },
+      "funnel_events": {
+        "guide_form_submitted": 226
+      },
+      "outcome_report_ids": [
+        "outcome-report_2081"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1080"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_46",
+      "scope_id": "scope_458",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1012"
+      ],
+      "spend_usd": 80.16,
+      "qualifying_outcomes": 6,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 174
+      },
+      "funnel_events": {
+        "guide_form_submitted": 174
+      },
+      "outcome_report_ids": [
+        "outcome-report_2085"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1081"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_47",
+      "scope": {
+        "scope_id": "scope_457"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 24,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_260",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 160.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 290
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "spend_usd": 190.41,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 226
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_47 (Server room imagery) with 'Download' CTA",
+          "Arm B: ad_46 (Refrigerator imagery) with 'Learn more' CTA"
+        ],
+        "varied": [
+          "creative asset composition and CTA text"
+        ],
+        "held_fixed": [
+          "audience segment (Northeast)",
+          "offer (AI factory guide)",
+          "spend cap ($60)"
+        ],
+        "decision_rule": "Switch to Arm B if confirmed_outcomes < 15 or secondary_delivery_rate > 7.0% within the $60 cap."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_260",
+        "detail": "cost_per_outcome on unique_confirmed_ai_factory_guide_download; budget $120, cutoff 2026-08-19, limit failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_457",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $120."
+      },
+      {
+        "source_id": "scope_458",
+        "detail": "Ineligible placement in West Coast (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2082",
+        "detail": "Northeast unique_confirmed_ai_factory_guide_download for ad_46: pending."
+      },
+      {
+        "source_id": "secondary-report_1079",
+        "detail": "failed_guide_delivery_rate was 16 of 290 (5.52%)."
+      },
+      {
+        "source_id": "outcome-report_2081",
+        "detail": "Northeast unique_confirmed_ai_factory_guide_download for ad_47: 36."
+      },
+      {
+        "source_id": "secondary-report_1080",
+        "detail": "failed_guide_delivery_rate was 12 of 226 (5.31%)."
+      },
+      {
+        "source_id": "ad-limit_98",
+        "detail": "Ad limit for (scope_457, ad_47): max_spend=$60.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1011",
+        "detail": "ad_47 ran in Northeast on 2026-08-06 and spent $190.41."
+      },
+      {
+        "source_id": "outcome-report_2085",
+        "detail": "West Coast unique_confirmed_ai_factory_guide_download for ad_46: 6."
+      },
+      {
+        "source_id": "secondary-report_1081",
+        "detail": "failed_guide_delivery_rate was 9 of 174 (5.17%)."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Delivered 36 confirmed outcomes at $5.29 CPO with a 5.31% secondary delivery rate, proving the server room imagery drives higher conversion."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Currently ineligible for testing due to West Coast scope mismatch; confirmed outcomes remain at 6 despite passing secondary limits in other regions."
+      }
+    ],
+    "rationale": "We can commit $60 to retest ad_47 in the Northeast, as it already delivered 36 confirmed outcomes with a strong 5.31% delivery rate, whereas ad_46 remains ineligible for testing due to its West Coast scope and zero settled count. The proposed test isolates the creative asset (server room vs. refrigerator imagery) and CTA text ('Download' vs. 'Learn more') while holding audience, offer, and spend constant to determine if the current underperforming variant can be improved before reallocating the remaining $60 unallocated budget."
+  }
+}

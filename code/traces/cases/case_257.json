@@ -1,0 +1,292 @@
+{
+  "case_id": "case_257",
+  "as_of": "2026-09-17",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": "battle royale first-session explainer",
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope_id": "scope_1192",
+      "scope_eligible": true,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2116"
+      ],
+      "spend_usd": 604.38,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 360
+      },
+      "funnel_events": {
+        "eligible_app_install": 360
+      },
+      "outcome_report_ids": [
+        "outcome-report_4445"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2164"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope_id": "scope_1192",
+      "scope_eligible": true,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2117"
+      ],
+      "spend_usd": 604.38,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 264
+      },
+      "funnel_events": {
+        "eligible_app_install": 264
+      },
+      "outcome_report_ids": [
+        "outcome-report_4447"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2165"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_164",
+      "scope_id": "scope_1193",
+      "scope_eligible": false,
+      "scope_region": "designated area B",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2118"
+      ],
+      "spend_usd": 736.08,
+      "qualifying_outcomes": 114,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 804
+      },
+      "funnel_events": {
+        "eligible_app_install": 804
+      },
+      "outcome_report_ids": [
+        "outcome-report_4449"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2166"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1192"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_257",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1192"
+        },
+        "spend_usd": 604.38,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 264
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_257",
+        "detail": "cost_per_outcome on eligible_attributed_first_app_open; budget $140, cutoff 2026-09-17, limit install_eligibility_rejection_rate <= 5.0%."
+      },
+      {
+        "source_id": "scope_1192",
+        "detail": "Eligible placement in designated area A (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_1193",
+        "detail": "Ineligible placement in designated area B (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4445",
+        "detail": "designated area A eligible_attributed_first_app_open for ad_63: 78."
+      },
+      {
+        "source_id": "secondary-report_2164",
+        "detail": "install_eligibility_rejection_rate was 6 of 360 (1.67%)."
+      },
+      {
+        "source_id": "delivery_2116",
+        "detail": "ad_63 ran in designated area A on 2026-08-11 and spent $604.38."
+      },
+      {
+        "source_id": "outcome-report_4447",
+        "detail": "designated area A eligible_attributed_first_app_open for ad_64: 78."
+      },
+      {
+        "source_id": "secondary-report_2165",
+        "detail": "install_eligibility_rejection_rate was 6 of 264 (2.27%)."
+      },
+      {
+        "source_id": "outcome-report_4449",
+        "detail": "designated area B eligible_attributed_first_app_open for ad_164: 114."
+      },
+      {
+        "source_id": "secondary-report_2166",
+        "detail": "install_eligibility_rejection_rate was 18 of 804 (2.24%)."
+      }
+    ],
+    "rationale": "We can fund ad_63 under the placement review with $140 allocated across one placement (Facebook Feed), achieving a confirmed outcome rate of 12.91 per $100 spend and passing the secondary limit at 1.67% install eligibility rejection. While ad_64 meets performance metrics, it is blocked by vision checks requiring a 'Battle Royale first-session explainer' that is not currently visible in its static image assets. Explaining the first session more plainly via copy alone does not satisfy the mandatory visual requirement for approval; therefore, no creative edit or new brief is proposed at this time."
+  }
+}

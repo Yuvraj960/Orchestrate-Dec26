@@ -1,0 +1,265 @@
+{
+  "case_id": "case_290",
+  "as_of": "2026-05-06",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope_id": "scope_824",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_253",
+        "scope_id": "scope_824",
+        "ad_id": "ad_127",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": 0,
+        "effective_on": "2026-05-05",
+        "reported_on": "2026-05-05",
+        "reason": "Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1582"
+      ],
+      "spend_usd": 1167.48,
+      "qualifying_outcomes": 216,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 423
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 423
+      },
+      "outcome_report_ids": [
+        "outcome-report_3329"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1651"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope_id": "scope_825",
+      "scope_eligible": true,
+      "scope_region": "Midwest",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_255",
+        "scope_id": "scope_825",
+        "ad_id": "ad_128",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-05",
+        "reported_on": "2026-05-05",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1583"
+      ],
+      "spend_usd": 1167.48,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.59,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 88,
+        "denominator": 1160
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 1160
+      },
+      "outcome_report_ids": [
+        "outcome-report_3331"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1652"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_128",
+      "scope": {
+        "scope_id": "scope_825"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "unallocated_budget_usd": 80,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_290",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_824"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 423
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_825"
+        },
+        "spend_usd": 1167.48,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 88,
+          "denominator": 1160
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_290",
+        "detail": "cost_per_outcome on retained_order_with_featured_creme_bar; budget $160, cutoff 2026-05-06, limit featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_824",
+        "detail": "Eligible placement in Northeast (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "scope_825",
+        "detail": "Eligible placement in Midwest (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_3329",
+        "detail": "Northeast retained_order_with_featured_creme_bar for ad_127: 216."
+      },
+      {
+        "source_id": "secondary-report_1651",
+        "detail": "featured_bar_substitution_rate was 27 of 423 (6.38%)."
+      },
+      {
+        "source_id": "ad-limit_253",
+        "detail": "Ad limit for (scope_824, ad_127): max_spend=$0.0. Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "outcome-report_3331",
+        "detail": "Midwest retained_order_with_featured_creme_bar for ad_128: 162."
+      },
+      {
+        "source_id": "secondary-report_1652",
+        "detail": "featured_bar_substitution_rate was 88 of 1160 (7.59%)."
+      },
+      {
+        "source_id": "ad-limit_255",
+        "detail": "Ad limit for (scope_825, ad_128): max_spend=$80.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1583",
+        "detail": "ad_128 ran in Midwest on 2026-04-20 and spent $1167.48."
+      }
+    ],
+    "rationale": "We can utilize an additional $80 in unallocated budget for retained orders containing a featured Creme Bar before the next operating cutoff on May 10. Currently, $80 is funded across one placement (Midwest via ad_128), leaving the remaining $80 of the $160 total budget unused and available for deployment."
+  }
+}

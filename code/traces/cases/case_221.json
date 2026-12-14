@@ -1,0 +1,329 @@
+{
+  "case_id": "case_221",
+  "as_of": "2026-11-11",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_139",
+          "ad_140"
+        ],
+        "cap_usd": 115.0,
+        "effective_on": "2026-11-10",
+        "published_on": "2026-11-10"
+      }
+    ],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_1396",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 90.0,
+      "effective_ad_cap_usd": 75.0,
+      "effective_cap_usd": 75.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_518",
+        "scope_id": "scope_1396",
+        "ad_id": "ad_139",
+        "max_spend_usd": 75.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-10",
+        "reported_on": "2026-11-10",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2395"
+      ],
+      "spend_usd": 717.0,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.15,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 70,
+        "denominator": 765
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 765
+      },
+      "outcome_report_ids": [
+        "outcome-report_5026"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2406"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_1397",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 75.0,
+      "effective_ad_cap_usd": 55.0,
+      "effective_cap_usd": 55.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_519",
+        "scope_id": "scope_1397",
+        "ad_id": "ad_140",
+        "max_spend_usd": 55.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-10",
+        "reported_on": "2026-11-10",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2396"
+      ],
+      "spend_usd": 717.0,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 8.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 280
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 280
+      },
+      "outcome_report_ids": [
+        "outcome-report_5028"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2407"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_1396"
+      },
+      "allocation_usd": 75
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_1397"
+      },
+      "allocation_usd": 40
+    }
+  ],
+  "unallocated_budget_usd": 15,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 2,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_221",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "allocation_usd": 40
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 280
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_141",
+        "element": "video opening scene",
+        "reference": "00:03-00:15, 'A single change, scaled across the stack'",
+        "proposed_change": "Replace the current opening with a result verification cue to test if it improves completed practice runs.",
+        "reason": "The client's draft question asks if a result verification cue can improve outcomes; ad_141 contains the specific product demo segment (00:03-00:15) that demonstrates this concept, whereas other ads lack this explicit visual evidence.",
+        "source_id": "ad_141"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_139 copy with standard opening ('Put repetitive work on auto-repeat')",
+          "Arm B: Modified ad_139 copy with result verification cue opening ('A single change, scaled across the stack' at 00:03-00:15)"
+        ],
+        "varied": [
+          "video opening scene content"
+        ],
+        "held_fixed": [
+          "copy body",
+          "CTA",
+          "placement (Northeast)",
+          "spend cap ($75)"
+        ],
+        "decision_rule": "Switch to Arm B if confirmed_outcomes per $100 spend increases by >5% while maintaining secondary failure rate <= 12.0%"
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_221",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $130, cutoff 2026-11-11, limit workflow_verification_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1396",
+        "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $90."
+      },
+      {
+        "source_id": "scope_1397",
+        "detail": "Eligible placement in West Coast (youtube_in_feed). Spend cap $75."
+      },
+      {
+        "source_id": "outcome-report_5026",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: 120."
+      },
+      {
+        "source_id": "secondary-report_2406",
+        "detail": "workflow_verification_failure_rate was 70 of 765 (9.15%)."
+      },
+      {
+        "source_id": "ad-limit_518",
+        "detail": "Ad limit for (scope_1396, ad_139): max_spend=$75.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2395",
+        "detail": "ad_139 ran in Northeast on 2026-10-26 and spent $717."
+      },
+      {
+        "source_id": "outcome-report_5028",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_140: 90."
+      },
+      {
+        "source_id": "secondary-report_2407",
+        "detail": "workflow_verification_failure_rate was 25 of 280 (8.93%)."
+      },
+      {
+        "source_id": "ad-limit_519",
+        "detail": "Ad limit for (scope_1397, ad_140): max_spend=$55.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2396",
+        "detail": "ad_140 ran in West Coast on 2026-10-26 and spent $717."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Currently achieving 16.74 confirmed_outcomes per $100 spend with a 9.15% secondary failure rate."
+      },
+      {
+        "source_id": "ad_140",
+        "detail": "West Coast placement is also funded at $40 with 12.55 confirmed_outcomes per $100 spend and an 8.93% secondary failure rate, confirming both placements are active under the shared cap."
+      }
+    ],
+    "rationale": "With $15 unallocated budget remaining against a shared cap of $115, you can fund approximately $10-$12 for the next week to support verified workflows while staying under the $138 effective cap. Both funded ads, ad_139 in the Northeast and ad_140 in the West Coast, are performing well with secondary failure rates below 12%. To test the hypothesis that a result verification cue improves outcomes, propose an A/B test comparing ad_139's current opening against the high-performing segment from ad_141 (00:03-00:15), holding all other variables constant."
+  }
+}
