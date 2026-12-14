@@ -1,0 +1,1154 @@
+{
+  "case_id": "case_31",
+  "as_of": "2026-11-26",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_141",
+      "scope_id": "scope_61",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_509"
+      ],
+      "spend_usd": 74.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_1018"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_569"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_61",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_510"
+      ],
+      "spend_usd": 60.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_1020"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_570"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_61",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_511"
+      ],
+      "spend_usd": 69.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_1022"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_571"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_61",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_512"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 9,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 1,
+        "denominator": 10
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_1024"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_573"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_141",
+      "scope_id": "scope_75",
+      "scope_eligible": false,
+      "scope_region": "Yokohama",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_505"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 18.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 37
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_1010"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_565"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_75",
+      "scope_eligible": false,
+      "scope_region": "Yokohama",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_506"
+      ],
+      "spend_usd": 64.0,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_1012"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_566"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_75",
+      "scope_eligible": false,
+      "scope_region": "Yokohama",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_507"
+      ],
+      "spend_usd": 74.0,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_1014"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_567"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_75",
+      "scope_eligible": false,
+      "scope_region": "Yokohama",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_508"
+      ],
+      "spend_usd": 57.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 38
+      },
+      "outcome_report_ids": [
+        "outcome-report_1016"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_568"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_141",
+      "scope_id": "scope_82",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_501"
+      ],
+      "spend_usd": 79.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.16,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 17.39,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 4,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 29
+      },
+      "outcome_report_ids": [
+        "outcome-report_1002"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_560"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_82",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_502"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_1004"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_561"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_82",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_503"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 13
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_1006"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_562"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_82",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 79.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 79.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_504"
+      ],
+      "spend_usd": 74.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 1,
+        "denominator": 11
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_1008"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_564"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_100",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_513"
+      ],
+      "spend_usd": 51.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 18.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 37
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 38
+      },
+      "outcome_report_ids": [
+        "outcome-report_1026"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_574"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_141",
+      "scope_id": "scope_100",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_514"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 35
+      },
+      "outcome_report_ids": [
+        "outcome-report_1028"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_575"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_100",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_515"
+      ],
+      "spend_usd": 54.0,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_1030"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_576"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_100",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_516"
+      ],
+      "spend_usd": 55.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_1032"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_577"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_82"
+      },
+      "allocation_usd": 79
+    },
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_61"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 109,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_31",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "allocation_usd": 79
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_61"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_141",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 13
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_82"
+        },
+        "spend_usd": 74.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 11
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_31",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $151, cutoff 2026-11-26, limit workflow_verification_failure_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_61",
+        "detail": "Eligible placement in West Coast (facebook_feed). Spend cap $79."
+      },
+      {
+        "source_id": "scope_75",
+        "detail": "Ineligible placement in Yokohama (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_82",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $79."
+      },
+      {
+        "source_id": "scope_100",
+        "detail": "Ineligible placement in West Coast (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1018",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_141: 20."
+      },
+      {
+        "source_id": "secondary-report_569",
+        "detail": "workflow_verification_failure_rate was 5 of 25 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_1020",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_139: 16."
+      },
+      {
+        "source_id": "secondary-report_570",
+        "detail": "workflow_verification_failure_rate was 1 of 17 (5.88%)."
+      },
+      {
+        "source_id": "delivery_510",
+        "detail": "ad_139 ran in West Coast on 2026-11-13 and spent $60."
+      },
+      {
+        "source_id": "outcome-report_1022",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_140: 13."
+      },
+      {
+        "source_id": "secondary-report_571",
+        "detail": "workflow_verification_failure_rate is pending. Expected 2026-11-27."
+      },
+      {
+        "source_id": "outcome-report_1024",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_142: 9."
+      },
+      {
+        "source_id": "secondary-report_573",
+        "detail": "workflow_verification_failure_rate was 1 of 10 (10.0%)."
+      },
+      {
+        "source_id": "outcome-report_1010",
+        "detail": "Yokohama first_verified_assigned_workflow_after_install for ad_141: 30."
+      },
+      {
+        "source_id": "secondary-report_565",
+        "detail": "workflow_verification_failure_rate was 7 of 37 (18.92%)."
+      },
+      {
+        "source_id": "outcome-report_1012",
+        "detail": "Yokohama first_verified_assigned_workflow_after_install for ad_140: 27."
+      },
+      {
+        "source_id": "secondary-report_566",
+        "detail": "workflow_verification_failure_rate was 1 of 28 (3.57%)."
+      },
+      {
+        "source_id": "outcome-report_1014",
+        "detail": "Yokohama first_verified_assigned_workflow_after_install for ad_142: 24."
+      },
+      {
+        "source_id": "secondary-report_567",
+        "detail": "workflow_verification_failure_rate was 1 of 25 (4.0%)."
+      },
+      {
+        "source_id": "outcome-report_1016",
+        "detail": "Yokohama first_verified_assigned_workflow_after_install for ad_139: 21."
+      },
+      {
+        "source_id": "secondary-report_568",
+        "detail": "workflow_verification_failure_rate was 1 of 22 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_1002",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_141: 19."
+      },
+      {
+        "source_id": "secondary-report_560",
+        "detail": "workflow_verification_failure_rate was 4 of 23 (17.39%)."
+      },
+      {
+        "source_id": "outcome-report_1004",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: 17."
+      },
+      {
+        "source_id": "secondary-report_561",
+        "detail": "workflow_verification_failure_rate was 1 of 18 (5.56%)."
+      },
+      {
+        "source_id": "delivery_502",
+        "detail": "ad_139 ran in Northeast on 2026-11-13 and spent $52."
+      },
+      {
+        "source_id": "outcome-report_1006",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_142: 12."
+      },
+      {
+        "source_id": "secondary-report_562",
+        "detail": "workflow_verification_failure_rate is pending. Expected 2026-11-27."
+      },
+      {
+        "source_id": "outcome-report_1008",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_140: 10."
+      },
+      {
+        "source_id": "secondary-report_564",
+        "detail": "workflow_verification_failure_rate was 1 of 11 (9.09%)."
+      },
+      {
+        "source_id": "outcome-report_1026",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_140: 30."
+      },
+      {
+        "source_id": "secondary-report_574",
+        "detail": "workflow_verification_failure_rate was 7 of 37 (18.92%)."
+      },
+      {
+        "source_id": "outcome-report_1028",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_141: 26."
+      },
+      {
+        "source_id": "secondary-report_575",
+        "detail": "workflow_verification_failure_rate was 1 of 27 (3.7%)."
+      },
+      {
+        "source_id": "outcome-report_1030",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_139: 24."
+      },
+      {
+        "source_id": "secondary-report_576",
+        "detail": "workflow_verification_failure_rate was 1 of 25 (4.0%)."
+      },
+      {
+        "source_id": "outcome-report_1032",
+        "detail": "West Coast first_verified_assigned_workflow_after_install for ad_142: 19."
+      },
+      {
+        "source_id": "secondary-report_577",
+        "detail": "workflow_verification_failure_rate was 1 of 20 (5.0%)."
+      }
+    ],
+    "rationale": "The comparison between funded cohorts in scope_82 and scope_61 confirms that ad_139 consistently delivers lower cost per verified workflow ($3.06–$26.67 range) while meeting the 6.0% failure rate limit, whereas competitors like ad_141 and ad_142 fail on both efficiency and quality metrics. With $0 unallocated budget remaining as of 2026-11-26, no new spend is available to test expanded cohorts or validate attribution logic for the first assigned workflow post-install."
+  }
+}

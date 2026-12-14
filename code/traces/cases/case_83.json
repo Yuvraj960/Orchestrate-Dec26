@@ -1,0 +1,323 @@
+{
+  "case_id": "case_83",
+  "as_of": "2026-04-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_356",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_855"
+      ],
+      "spend_usd": 643.86,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 19,
+        "denominator": 122
+      },
+      "funnel_events": {
+        "test_drive_booked": 122,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_1724"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_924"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-04-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_356",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 77.0,
+      "effective_cap_usd": 77.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_76",
+        "scope_id": "scope_356",
+        "ad_id": "ad_76",
+        "max_spend_usd": 77.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-21",
+        "reported_on": "2026-04-21",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_856"
+      ],
+      "spend_usd": 764.64,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.93,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 452
+      },
+      "funnel_events": {
+        "test_drive_booked": 452
+      },
+      "outcome_report_ids": [
+        "outcome-report_1723"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_925"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_357",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_857"
+      ],
+      "spend_usd": 321.96,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 26.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 125
+      },
+      "funnel_events": {
+        "test_drive_booked": 125
+      },
+      "outcome_report_ids": [
+        "outcome-report_1727"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_926"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_356"
+      },
+      "allocation_usd": 77
+    }
+  ],
+  "unallocated_budget_usd": 78,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 50,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_83",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 643.86,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_356"
+        },
+        "spend_usd": 764.64,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 452
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_76 (Greater London) with 'Book Now' CTA and fleet-focused copy",
+          "Arm B: ad_75 (Greater London) with 'Learn More' CTA and route-focused copy"
+        ],
+        "varied": [
+          "CTA text ('Book Now' vs 'Learn More') and primary copy angle (fleet focus vs route fit)"
+        ],
+        "held_fixed": [
+          "Audience (Greater London eligible businesses), placement (Instagram Stories), offer (test drive booking)",
+          "Spend cap ($77 per arm to match current funded ceiling)"
+        ],
+        "decision_rule": "Switch to Arm B if Arm A's cost_per_outcome exceeds $12.00 or secondary limit pass rate drops below 15% within 48 hours."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_83",
+        "detail": "cost_per_outcome on attended_eligible_kangoo_e_tech_test_drive; budget $155, cutoff 2026-04-22, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_356",
+        "detail": "Eligible placement in Greater London (instagram_stories). Spend cap $155."
+      },
+      {
+        "source_id": "scope_357",
+        "detail": "Ineligible placement in West Midlands (instagram_stories). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1724",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_75: pending."
+      },
+      {
+        "source_id": "secondary-report_924",
+        "detail": "dealer_no_show_rate was 19 of 122 (15.57%)."
+      },
+      {
+        "source_id": "outcome-report_1723",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_76: 66."
+      },
+      {
+        "source_id": "secondary-report_925",
+        "detail": "dealer_no_show_rate was 72 of 452 (15.93%)."
+      },
+      {
+        "source_id": "ad-limit_76",
+        "detail": "Ad limit for (scope_356, ad_76): max_spend=$77.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_856",
+        "detail": "ad_76 ran in Greater London on 2026-04-09 and spent $764.64."
+      },
+      {
+        "source_id": "outcome-report_1727",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_75: 12."
+      },
+      {
+        "source_id": "secondary-report_926",
+        "detail": "dealer_no_show_rate was 20 of 125 (16.0%)."
+      }
+    ],
+    "rationale": "We can commit $77 for ad_76 in Greater London, which successfully booked 66 test drives at $11.59 CPO with a 15.93% secondary pass rate; the remaining $78 budget is unallocated and cannot be spent on ad_75 due to its zero outcome count. Since ad_75 has no settled outcomes, we propose a follow-up A/B test comparing its 'Learn More' CTA against ad_76's 'Book Now' CTA in the same audience, using a strict decision rule to switch if performance degrades."
+  }
+}

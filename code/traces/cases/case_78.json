@@ -1,0 +1,366 @@
+{
+  "case_id": "case_78",
+  "as_of": "2026-09-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope_id": "scope_1104",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_927",
+        "scope_id": "scope_1104",
+        "ad_id": "ad_219",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_1992"
+      ],
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.02,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 399
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 399
+      },
+      "outcome_report_ids": [
+        "outcome-report_5270"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2056"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_218",
+      "scope_id": "scope_1104",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_928",
+        "scope_id": "scope_1104",
+        "ad_id": "ad_218",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-24",
+        "reported_on": "2026-09-24",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_1993"
+      ],
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 23,
+        "denominator": 322
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 322
+      },
+      "outcome_report_ids": [
+        "outcome-report_5271"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2057"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_173",
+      "scope_id": "scope_1105",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1994"
+      ],
+      "spend_usd": 546.98,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 66,
+        "denominator": 864
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 864
+      },
+      "outcome_report_ids": [
+        "outcome-report_4190"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2058"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_219",
+      "scope": {
+        "scope_id": "scope_1104"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 49,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_78",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "video opening / primary visual",
+        "reference": "00:00-00:05, white Nike running shoe on plain white background",
+        "proposed_change": "Replace the current black shoe image in ad_218 with the white shoe image from ad_219 to preserve the approved SKU presentation.",
+        "reason": "ad_219 achieved a lower cost per outcome ($5.57 vs $7.51) while maintaining the required return rate (7.02% vs 7.14%), and the white shoe is the only approved present.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation (white vs black shoe image)"
+        ],
+        "held_fixed": [
+          "audience, placement (California), delivery dates, qualifying cohort, offer, destination, CTA"
+        ],
+        "finding": "Arm 219 outperformed Arm 218 with $5.57 CPO and 7.02% return rate (28/399) versus $7.51 CPO and 7.14% return rate (23/322); both arms passed the <=10.0% secondary limit, confirming the white shoe presentation is viable."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: White Nike Air Monarch IV shoe image with 'See available sizes' copy",
+          "Arm B: Black Nike Air Monarch IV shoe image with 'Shop Now' CTA"
+        ],
+        "varied": [
+          "CTA text and secondary visual element"
+        ],
+        "held_fixed": [
+          "audience, placement (California), offer, destination, shoe color"
+        ],
+        "decision_rule": "Switch to Arm A if CPO < $6.00 AND return rate <= 8.0% for 100 impressions."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_78",
+        "detail": "cost_per_outcome on retained_eligible_air_monarch_iv_order; budget $125, cutoff 2026-09-25, limit eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Eligible placement in California (google_display). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1105",
+        "detail": "Ineligible placement in New York (google_display). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_219: 93."
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "eligible_air_monarch_iv_return_rate was 28 of 399 (7.02%)."
+      },
+      {
+        "source_id": "ad-limit_927",
+        "detail": "Ad limit for (scope_1104, ad_219): max_spend=$125.0. Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "delivery_1992",
+        "detail": "ad_219 ran in California on 2026-07-26 and spent $518.14."
+      },
+      {
+        "source_id": "outcome-report_5271",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_218: 69."
+      },
+      {
+        "source_id": "secondary-report_2057",
+        "detail": "eligible_air_monarch_iv_return_rate was 23 of 322 (7.14%)."
+      },
+      {
+        "source_id": "ad-limit_928",
+        "detail": "Ad limit for (scope_1104, ad_218): max_spend=$125.0. Signed trafficking handoff for both trial variants in this placement. The white SKU display is the only approved presentation for this placement. The still must visibly show a light upper and contrasting Swoosh. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "outcome-report_4190",
+        "detail": "New York retained_eligible_air_monarch_iv_order for ad_173: 154."
+      },
+      {
+        "source_id": "secondary-report_2058",
+        "detail": "eligible_air_monarch_iv_return_rate was 66 of 864 (7.64%)."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed comparison with 2 arms reported on 2026-09-24."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Funded placement with $5.57 CPO and 7.02% return rate (28/399) passed the <=10.0% limit."
+      }
+    ],
+    "rationale": "The completed test in California shows ad_219 (white shoe) is the clear winner with a $5.57 CPO and 7.02% return rate, both meeting the secondary limit of <=10.0%. To preserve the approved white SKU presentation while testing copy variations, propose an A/B test comparing 'See available sizes' against 'Shop Now' using the same white shoe image."
+  }
+}

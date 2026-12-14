@@ -1,0 +1,1185 @@
+{
+  "case_id": "case_26",
+  "as_of": "2026-07-23",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_56",
+      "scope_eligible": false,
+      "scope_region": "Cape Town",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_433"
+      ],
+      "spend_usd": 76.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 35
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_866"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_484"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope_id": "scope_56",
+      "scope_eligible": false,
+      "scope_region": "Cape Town",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_434"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 32
+      },
+      "outcome_report_ids": [
+        "outcome-report_868"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_485"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope_id": "scope_56",
+      "scope_eligible": false,
+      "scope_region": "Cape Town",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_435"
+      ],
+      "spend_usd": 75.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_870"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_486"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope_id": "scope_56",
+      "scope_eligible": false,
+      "scope_region": "Cape Town",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_436"
+      ],
+      "spend_usd": 68.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 45
+      },
+      "outcome_report_ids": [
+        "outcome-report_872"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_487"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope_id": "scope_70",
+      "scope_eligible": true,
+      "scope_region": "Florida",
+      "scope_max_spend_usd": 105.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 105.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_429"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 17.39,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 4,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_858"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_479"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope_id": "scope_70",
+      "scope_eligible": true,
+      "scope_region": "Florida",
+      "scope_max_spend_usd": 105.0,
+      "effective_ad_cap_usd": 25.0,
+      "effective_cap_usd": 25.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_06",
+        "scope_id": "scope_70",
+        "ad_id": "ad_120",
+        "max_spend_usd": 25.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "The available stock supports only $25 of additional spend for this version in the scope."
+      },
+      "delivery_ids": [
+        "delivery_430"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 45
+      },
+      "outcome_report_ids": [
+        "outcome-report_860"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_480"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope_id": "scope_70",
+      "scope_eligible": true,
+      "scope_region": "Florida",
+      "scope_max_spend_usd": 105.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 105.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_431"
+      ],
+      "spend_usd": 60.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 15
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 45
+      },
+      "outcome_report_ids": [
+        "outcome-report_862"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_481"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-07-24",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_70",
+      "scope_eligible": true,
+      "scope_region": "Florida",
+      "scope_max_spend_usd": 105.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 105.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_432"
+      ],
+      "spend_usd": 64.0,
+      "qualifying_outcomes": 9,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 10
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 35
+      },
+      "outcome_report_ids": [
+        "outcome-report_864"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_483"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope_id": "scope_107",
+      "scope_eligible": false,
+      "scope_region": "Osaka",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_425"
+      ],
+      "spend_usd": 66.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.36,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 35
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_850"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_475"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope_id": "scope_107",
+      "scope_eligible": false,
+      "scope_region": "Osaka",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_426"
+      ],
+      "spend_usd": 76.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 26
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_852"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_476"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_107",
+      "scope_eligible": false,
+      "scope_region": "Osaka",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_427"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_854"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_477"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope_id": "scope_107",
+      "scope_eligible": false,
+      "scope_region": "Osaka",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_428"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_856"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_478"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_121",
+      "scope_id": "scope_113",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 87.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 87.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_421"
+      ],
+      "spend_usd": 57.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 18.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 4,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 52
+      },
+      "outcome_report_ids": [
+        "outcome-report_842"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_470"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope_id": "scope_113",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 87.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 87.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_422"
+      ],
+      "spend_usd": 82.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_844"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_471"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_113",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 87.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 87.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_423"
+      ],
+      "spend_usd": 82.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 15
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_846"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_472"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-07-24",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope_id": "scope_113",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 87.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 87.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_424"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.09,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "soundgear_clips_return_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 12
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_848"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_474"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "allocation_usd": 25
+    },
+    {
+      "ad_variant_id": "ad_120",
+      "scope": {
+        "scope_id": "scope_113"
+      },
+      "allocation_usd": 87
+    },
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_70"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 140,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_26",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "allocation_usd": 25
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 17.39,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_70"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "spend_usd": 57.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 18.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_120",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "spend_usd": 82.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_113"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 12
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_26",
+        "detail": "cost_per_outcome on retained_eligible_soundgear_clips_order; budget $162, cutoff 2026-07-23, limit soundgear_clips_return_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_56",
+        "detail": "Ineligible placement in Cape Town (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_70",
+        "detail": "Eligible placement in Florida (facebook_feed). Spend cap $105."
+      },
+      {
+        "source_id": "scope_107",
+        "detail": "Ineligible placement in Osaka (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_113",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $87."
+      },
+      {
+        "source_id": "outcome-report_866",
+        "detail": "Cape Town retained_eligible_soundgear_clips_order for ad_117: 28."
+      },
+      {
+        "source_id": "secondary-report_484",
+        "detail": "soundgear_clips_return_rate was 7 of 35 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_868",
+        "detail": "Cape Town retained_eligible_soundgear_clips_order for ad_121: 26."
+      },
+      {
+        "source_id": "secondary-report_485",
+        "detail": "soundgear_clips_return_rate was 1 of 27 (3.7%)."
+      },
+      {
+        "source_id": "outcome-report_870",
+        "detail": "Cape Town retained_eligible_soundgear_clips_order for ad_120: 22."
+      },
+      {
+        "source_id": "secondary-report_486",
+        "detail": "soundgear_clips_return_rate was 1 of 23 (4.35%)."
+      },
+      {
+        "source_id": "outcome-report_872",
+        "detail": "Cape Town retained_eligible_soundgear_clips_order for ad_118: 21."
+      },
+      {
+        "source_id": "secondary-report_487",
+        "detail": "soundgear_clips_return_rate was 1 of 22 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_858",
+        "detail": "Florida retained_eligible_soundgear_clips_order for ad_121: 19."
+      },
+      {
+        "source_id": "secondary-report_479",
+        "detail": "soundgear_clips_return_rate was 4 of 23 (17.39%)."
+      },
+      {
+        "source_id": "outcome-report_860",
+        "detail": "Florida retained_eligible_soundgear_clips_order for ad_120: 16."
+      },
+      {
+        "source_id": "secondary-report_480",
+        "detail": "soundgear_clips_return_rate was 1 of 17 (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_06",
+        "detail": "Ad limit for (scope_70, ad_120): max_spend=$25.0. The available stock supports only $25 of additional spend for this version in the scope."
+      },
+      {
+        "source_id": "delivery_430",
+        "detail": "ad_120 ran in Florida on 2026-07-12 and spent $72."
+      },
+      {
+        "source_id": "outcome-report_862",
+        "detail": "Florida retained_eligible_soundgear_clips_order for ad_118: 14."
+      },
+      {
+        "source_id": "secondary-report_481",
+        "detail": "soundgear_clips_return_rate is pending. Expected 2026-07-24."
+      },
+      {
+        "source_id": "outcome-report_864",
+        "detail": "Florida retained_eligible_soundgear_clips_order for ad_117: 9."
+      },
+      {
+        "source_id": "secondary-report_483",
+        "detail": "soundgear_clips_return_rate was 1 of 10 (10.0%)."
+      },
+      {
+        "source_id": "delivery_432",
+        "detail": "ad_117 ran in Florida on 2026-07-10 and spent $64."
+      },
+      {
+        "source_id": "outcome-report_850",
+        "detail": "Osaka retained_eligible_soundgear_clips_order for ad_121: 28."
+      },
+      {
+        "source_id": "secondary-report_475",
+        "detail": "soundgear_clips_return_rate was 7 of 35 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_852",
+        "detail": "Osaka retained_eligible_soundgear_clips_order for ad_118: 25."
+      },
+      {
+        "source_id": "secondary-report_476",
+        "detail": "soundgear_clips_return_rate was 1 of 26 (3.85%)."
+      },
+      {
+        "source_id": "outcome-report_854",
+        "detail": "Osaka retained_eligible_soundgear_clips_order for ad_117: 22."
+      },
+      {
+        "source_id": "secondary-report_477",
+        "detail": "soundgear_clips_return_rate was 1 of 23 (4.35%)."
+      },
+      {
+        "source_id": "outcome-report_856",
+        "detail": "Osaka retained_eligible_soundgear_clips_order for ad_120: 21."
+      },
+      {
+        "source_id": "secondary-report_478",
+        "detail": "soundgear_clips_return_rate was 1 of 22 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_842",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_121: 18."
+      },
+      {
+        "source_id": "secondary-report_470",
+        "detail": "soundgear_clips_return_rate was 4 of 22 (18.18%)."
+      },
+      {
+        "source_id": "outcome-report_844",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_120: 17."
+      },
+      {
+        "source_id": "secondary-report_471",
+        "detail": "soundgear_clips_return_rate was 1 of 18 (5.56%)."
+      },
+      {
+        "source_id": "delivery_422",
+        "detail": "ad_120 ran in California on 2026-07-11 and spent $82."
+      },
+      {
+        "source_id": "outcome-report_846",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_117: 14."
+      },
+      {
+        "source_id": "secondary-report_472",
+        "detail": "soundgear_clips_return_rate is pending. Expected 2026-07-24."
+      },
+      {
+        "source_id": "outcome-report_848",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_118: 11."
+      },
+      {
+        "source_id": "secondary-report_474",
+        "detail": "soundgear_clips_return_rate was 1 of 12 (8.33%)."
+      }
+    ],
+    "rationale": "To execute the requested spending order, allocate $25 to ad_120 in scope_70 (Florida) to hit its cap, then assign $87 to ad_121 in scope_113 (California) for the best available slot; the remaining $50 balance fits into ad_117 in scope_70 (Florida), which has a pending secondary check but confirmed primary performance. Regarding returns, 9 Soundgear Clips orders from the Florida cohort were confirmed as qualifying outcomes before the return window closes, resulting in a current return rate of 10% against the 12% limit."
+  }
+}

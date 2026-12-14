@@ -1,0 +1,1398 @@
+{
+  "case_id": "case_04",
+  "as_of": "2026-05-26",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_15",
+      "scope_id": "scope_04",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_60"
+      ],
+      "spend_usd": 71.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 17.95,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 39
+      },
+      "funnel_events": {
+        "attributed_new_install": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_120"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_67"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_16",
+      "scope_id": "scope_04",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_61"
+      ],
+      "spend_usd": 50.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 1.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 51
+      },
+      "funnel_events": {
+        "attributed_new_install": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_122"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_68"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_04",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_62"
+      ],
+      "spend_usd": 54.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 1.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 52
+      },
+      "funnel_events": {
+        "attributed_new_install": 52
+      },
+      "outcome_report_ids": [
+        "outcome-report_124"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_69"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_04",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_63"
+      ],
+      "spend_usd": 75.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 42
+      },
+      "funnel_events": {
+        "attributed_new_install": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_126"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_70"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_14",
+      "scope_id": "scope_04",
+      "scope_eligible": false,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_64"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 46
+      },
+      "funnel_events": {
+        "attributed_new_install": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_128"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_71"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_32",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_50"
+      ],
+      "spend_usd": 78.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 19.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 36
+      },
+      "funnel_events": {
+        "attributed_new_install": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_100"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_56"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_32",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_51"
+      ],
+      "spend_usd": 81.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 37
+      },
+      "funnel_events": {
+        "attributed_new_install": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_102"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_57"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_16",
+      "scope_id": "scope_32",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_52"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 37
+      },
+      "funnel_events": {
+        "attributed_new_install": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_104"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_58"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_14",
+      "scope_id": "scope_32",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_53"
+      ],
+      "spend_usd": 78.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 3.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 32
+      },
+      "funnel_events": {
+        "attributed_new_install": 32
+      },
+      "outcome_report_ids": [
+        "outcome-report_106"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_59"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_15",
+      "scope_id": "scope_32",
+      "scope_eligible": false,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_54"
+      ],
+      "spend_usd": 51.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.78,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 36
+      },
+      "funnel_events": {
+        "attributed_new_install": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_108"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_60"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_14",
+      "scope_id": "scope_69",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 81.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 81.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_45"
+      ],
+      "spend_usd": 64.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 18.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 38
+      },
+      "funnel_events": {
+        "attributed_new_install": 38
+      },
+      "outcome_report_ids": [
+        "outcome-report_90"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_50"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_16",
+      "scope_id": "scope_69",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 81.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 81.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_46"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 3.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 30
+      },
+      "funnel_events": {
+        "attributed_new_install": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_92"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_51"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_15",
+      "scope_id": "scope_69",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 81.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 81.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_47"
+      ],
+      "spend_usd": 76.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 48
+      },
+      "funnel_events": {
+        "attributed_new_install": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_94"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_52"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-05-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_69",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 81.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 81.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_48"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 39
+      },
+      "funnel_events": {
+        "attributed_new_install": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_96"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_54"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_69",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 81.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 81.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_49"
+      ],
+      "spend_usd": 68.0,
+      "qualifying_outcomes": 6,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 39
+      },
+      "funnel_events": {
+        "attributed_new_install": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_98"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_55"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_103",
+      "scope_eligible": true,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_55"
+      ],
+      "spend_usd": 80.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 17.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 29
+      },
+      "funnel_events": {
+        "attributed_new_install": 29
+      },
+      "outcome_report_ids": [
+        "outcome-report_110"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_61"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_103",
+      "scope_eligible": true,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_56"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 40
+      },
+      "funnel_events": {
+        "attributed_new_install": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_112"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_62"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_15",
+      "scope_id": "scope_103",
+      "scope_eligible": true,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_57"
+      ],
+      "spend_usd": 78.0,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 30
+      },
+      "funnel_events": {
+        "attributed_new_install": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_114"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_63"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-05-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_16",
+      "scope_id": "scope_103",
+      "scope_eligible": true,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_58"
+      ],
+      "spend_usd": 55.0,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.13,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 47
+      },
+      "funnel_events": {
+        "attributed_new_install": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_116"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_65"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_14",
+      "scope_id": "scope_103",
+      "scope_eligible": true,
+      "scope_region": "Boston",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_59"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 7,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 2.78,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 36
+      },
+      "funnel_events": {
+        "attributed_new_install": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_118"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_66"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_16",
+      "scope": {
+        "scope_id": "scope_69"
+      },
+      "allocation_usd": 81
+    }
+  ],
+  "unallocated_budget_usd": 84,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 135,
+  "future_excluded_count": 12,
+  "output": {
+    "case_id": "case_04",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_16",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "allocation_usd": 81
+      }
+    ],
+    "unallocated_budget_usd": 84,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_14",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 18.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 38
+        }
+      },
+      {
+        "ad_variant_id": "ad_16",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 76.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_69"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 6,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 39
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_103"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 17.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 29
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_103"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 40
+        }
+      },
+      {
+        "ad_variant_id": "ad_15",
+        "scope": {
+          "scope_id": "scope_103"
+        },
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 30
+        }
+      },
+      {
+        "ad_variant_id": "ad_16",
+        "scope": {
+          "scope_id": "scope_103"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 47
+        }
+      },
+      {
+        "ad_variant_id": "ad_14",
+        "scope": {
+          "scope_id": "scope_103"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 2.78,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 36
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_04",
+        "detail": "cost_per_outcome on first_fulfilled_attributed_app_order; budget $165, cutoff 2026-05-26, limit seven_day_uninstall_rate <= 14.0%."
+      },
+      {
+        "source_id": "scope_04",
+        "detail": "Ineligible placement in Boston (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_32",
+        "detail": "Ineligible placement in Seattle (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_69",
+        "detail": "Eligible placement in Seattle (facebook_feed). Spend cap $81."
+      },
+      {
+        "source_id": "scope_103",
+        "detail": "Eligible placement in Boston (facebook_feed). Spend cap $0."
+      },
+      {
+        "source_id": "outcome-report_120",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_15: 30."
+      },
+      {
+        "source_id": "secondary-report_67",
+        "detail": "seven_day_uninstall_rate was 7 of 39 (17.95%)."
+      },
+      {
+        "source_id": "outcome-report_122",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_16: 25."
+      },
+      {
+        "source_id": "secondary-report_68",
+        "detail": "seven_day_uninstall_rate was 1 of 51 (1.96%)."
+      },
+      {
+        "source_id": "outcome-report_124",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_13: 22."
+      },
+      {
+        "source_id": "secondary-report_69",
+        "detail": "seven_day_uninstall_rate was 1 of 52 (1.92%)."
+      },
+      {
+        "source_id": "outcome-report_126",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_12: 20."
+      },
+      {
+        "source_id": "secondary-report_70",
+        "detail": "seven_day_uninstall_rate was 1 of 42 (2.38%)."
+      },
+      {
+        "source_id": "outcome-report_128",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_14: 16."
+      },
+      {
+        "source_id": "secondary-report_71",
+        "detail": "seven_day_uninstall_rate was 1 of 46 (2.17%)."
+      },
+      {
+        "source_id": "outcome-report_100",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_13: 30."
+      },
+      {
+        "source_id": "secondary-report_56",
+        "detail": "seven_day_uninstall_rate was 7 of 36 (19.44%)."
+      },
+      {
+        "source_id": "outcome-report_102",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_12: 25."
+      },
+      {
+        "source_id": "secondary-report_57",
+        "detail": "seven_day_uninstall_rate was 1 of 37 (2.7%)."
+      },
+      {
+        "source_id": "outcome-report_104",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_16: 24."
+      },
+      {
+        "source_id": "secondary-report_58",
+        "detail": "seven_day_uninstall_rate was 1 of 37 (2.7%)."
+      },
+      {
+        "source_id": "outcome-report_106",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_14: 21."
+      },
+      {
+        "source_id": "secondary-report_59",
+        "detail": "seven_day_uninstall_rate was 1 of 32 (3.12%)."
+      },
+      {
+        "source_id": "outcome-report_108",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_15: 18."
+      },
+      {
+        "source_id": "secondary-report_60",
+        "detail": "seven_day_uninstall_rate was 1 of 36 (2.78%)."
+      },
+      {
+        "source_id": "outcome-report_90",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_14: 19."
+      },
+      {
+        "source_id": "secondary-report_50",
+        "detail": "seven_day_uninstall_rate was 7 of 38 (18.42%)."
+      },
+      {
+        "source_id": "outcome-report_92",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_16: 17."
+      },
+      {
+        "source_id": "secondary-report_51",
+        "detail": "seven_day_uninstall_rate was 1 of 30 (3.33%)."
+      },
+      {
+        "source_id": "delivery_46",
+        "detail": "ad_16 ran in Seattle on 2026-05-13 and spent $67."
+      },
+      {
+        "source_id": "outcome-report_94",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_15: 13."
+      },
+      {
+        "source_id": "secondary-report_52",
+        "detail": "seven_day_uninstall_rate is pending. Expected 2026-05-27."
+      },
+      {
+        "source_id": "outcome-report_96",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_13: 10."
+      },
+      {
+        "source_id": "secondary-report_54",
+        "detail": "seven_day_uninstall_rate was 1 of 39 (2.56%)."
+      },
+      {
+        "source_id": "outcome-report_98",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_12: 6."
+      },
+      {
+        "source_id": "secondary-report_55",
+        "detail": "seven_day_uninstall_rate was 1 of 39 (2.56%)."
+      },
+      {
+        "source_id": "outcome-report_110",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_13: 18."
+      },
+      {
+        "source_id": "secondary-report_61",
+        "detail": "seven_day_uninstall_rate was 5 of 29 (17.24%)."
+      },
+      {
+        "source_id": "outcome-report_112",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_12: 17."
+      },
+      {
+        "source_id": "secondary-report_62",
+        "detail": "seven_day_uninstall_rate was 1 of 40 (2.5%)."
+      },
+      {
+        "source_id": "outcome-report_114",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_15: 12."
+      },
+      {
+        "source_id": "secondary-report_63",
+        "detail": "seven_day_uninstall_rate is pending. Expected 2026-05-27."
+      },
+      {
+        "source_id": "outcome-report_116",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_16: 11."
+      },
+      {
+        "source_id": "secondary-report_65",
+        "detail": "seven_day_uninstall_rate was 1 of 47 (2.13%)."
+      },
+      {
+        "source_id": "outcome-report_118",
+        "detail": "Boston first_fulfilled_attributed_app_order for ad_14: 7."
+      },
+      {
+        "source_id": "secondary-report_66",
+        "detail": "seven_day_uninstall_rate was 1 of 36 (2.78%)."
+      }
+    ],
+    "rationale": "For the Seattle pickup buy today, ad_16 in scope_69 is the optimal choice with a cost per fulfilled order of $25.37 and a confirmed uninstall rate of 3.33%, well under the 14% limit. Although pending data for ad_15 shows a lower cost ($17.11), its secondary uninstall metric remains uncalculated until settlement on May 27, making it ineligible for immediate booking. Boston is excluded as requested, and no further testing or creative edits are required given the clear winner among eligible assets."
+  }
+}

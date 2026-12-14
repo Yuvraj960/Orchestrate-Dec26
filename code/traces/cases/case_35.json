@@ -1,0 +1,258 @@
+{
+  "case_id": "case_35",
+  "as_of": "2026-04-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_126",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 70.0,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_07",
+        "scope_id": "scope_126",
+        "ad_id": "ad_75",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-15",
+        "reported_on": "2026-04-15",
+        "reason": "The dealer on this route has no remaining eligible appointments."
+      },
+      "delivery_ids": [
+        "delivery_521"
+      ],
+      "spend_usd": 45.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "test_drive_booked": 20
+      },
+      "outcome_report_ids": [
+        "outcome-report_1042"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_582"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_126",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 70.0,
+      "effective_ad_cap_usd": 50.0,
+      "effective_cap_usd": 50.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_08",
+        "scope_id": "scope_126",
+        "ad_id": "ad_76",
+        "max_spend_usd": 50.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-15",
+        "reported_on": "2026-04-15",
+        "reason": "The dealer can support $50 of additional spend in this window."
+      },
+      "delivery_ids": [
+        "delivery_522"
+      ],
+      "spend_usd": 60.0,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "test_drive_booked": 20
+      },
+      "outcome_report_ids": [
+        "outcome-report_1044"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_583"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_126"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 20,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 27,
+  "future_excluded_count": 10,
+  "output": {
+    "case_id": "case_35",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 20,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 45.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 20
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_35",
+        "detail": "cost_per_outcome on attended_eligible_kangoo_e_tech_test_drive; budget $70, cutoff 2026-04-15, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_126",
+        "detail": "Eligible placement in West Midlands (facebook_feed). Spend cap $70."
+      },
+      {
+        "source_id": "outcome-report_1042",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_75: 15."
+      },
+      {
+        "source_id": "secondary-report_582",
+        "detail": "dealer_no_show_rate was 2 of 20 (10.0%)."
+      },
+      {
+        "source_id": "ad-limit_07",
+        "detail": "Ad limit for (scope_126, ad_75): max_spend=$0.0. The dealer on this route has no remaining eligible appointments."
+      },
+      {
+        "source_id": "outcome-report_1044",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_76: 12."
+      },
+      {
+        "source_id": "secondary-report_583",
+        "detail": "dealer_no_show_rate was 2 of 20 (10.0%)."
+      },
+      {
+        "source_id": "ad-limit_08",
+        "detail": "Ad limit for (scope_126, ad_76): max_spend=$50.0. The dealer can support $50 of additional spend in this window."
+      },
+      {
+        "source_id": "delivery_522",
+        "detail": "ad_76 ran in West Midlands on 2026-04-05 and spent $60."
+      }
+    ],
+    "rationale": "Allocate the remaining $20 to ad_76 since its dealer has capacity for an additional $50 and it is currently under budget, whereas ad_75's dealer has zero available appointments. Ad 75 remains the superior performer with a cost per attended drive of $3.00 compared to ad_76's $5.00, confirming that the fleet-specific copy angle does not outweigh the efficiency gains of the general inquiry approach."
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "case_id": "case_71",
+  "as_of": "2026-07-16",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_200",
+      "scope_id": "scope_1094",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_819",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_200",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-15",
+        "reported_on": "2026-07-15",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_1978"
+      ],
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 51,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.45,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 300
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 300
+      },
+      "outcome_report_ids": [
+        "outcome-report_5234"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2044"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_201",
+      "scope_id": "scope_1094",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_820",
+        "scope_id": "scope_1094",
+        "ad_id": "ad_201",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-15",
+        "reported_on": "2026-07-15",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_1979"
+      ],
+      "spend_usd": 685.71,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 315
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 315
+      },
+      "outcome_report_ids": [
+        "outcome-report_5235"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2045"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_181",
+      "scope_id": "scope_1095",
+      "scope_eligible": false,
+      "scope_region": "Florida",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1980"
+      ],
+      "spend_usd": 757.35,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 452
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 452
+      },
+      "outcome_report_ids": [
+        "outcome-report_4161"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2046"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_201",
+      "scope": {
+        "scope_id": "scope_1094"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 66,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_71",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1094"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "video opening",
+        "reference": "00:03.2–00:04.4 (visual: Woman walking in bright indoor space, smiling)",
+        "proposed_change": "Replace the current outdoor running opening with this indoor hallway scene to increase CTA engagement.",
+        "reason": "The highest-performing segment for driving CTA clicks per 100 starts is at 00:03.2–00:04.4 in ad_201, which recorded 66 clicks vs the current opening's lower performance.",
+        "source_id": "video-segment_557"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_71",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad creative presentation (ad_200 vs ad_201)"
+        ],
+        "held_fixed": [
+          "audience, placement (California/Instagram), offer, destination, CTA, spend ($685.71 each)"
+        ],
+        "finding": "Arm B (ad_201) outperformed Arm A (ad_200) with 69 confirmed outcomes vs 51 and a lower $9.94 CPO vs $13.45; both arms passed the secondary limit of <=10% return rate (6.35% vs 6.67%). Multi-delivery pooling is valid as all arms met eligibility criteria."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current live creative (ad_201) with outdoor running opening",
+          "Arm B: Edited creative replacing the opening scene with the high-performing indoor hallway segment from ad_201"
+        ],
+        "varied": [
+          "video opening scene"
+        ],
+        "held_fixed": [
+          "audience, placement, offer, destination, CTA, spend cap"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B's CPO is lower than Arm A's AND the secondary return rate remains <=10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_71",
+        "detail": "cost_per_outcome on retained_eligible_soundgear_clips_order; budget $150, cutoff 2026-07-16, limit eligible_soundgear_clips_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1094",
+        "detail": "Eligible placement in California (instagram_feed). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1095",
+        "detail": "Ineligible placement in Florida (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5234",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_200: 51."
+      },
+      {
+        "source_id": "secondary-report_2044",
+        "detail": "eligible_soundgear_clips_return_rate was 20 of 300 (6.67%)."
+      },
+      {
+        "source_id": "ad-limit_819",
+        "detail": "Ad limit for (scope_1094, ad_200): max_spend=$150.0. Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "outcome-report_5235",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_201: 69."
+      },
+      {
+        "source_id": "secondary-report_2045",
+        "detail": "eligible_soundgear_clips_return_rate was 20 of 315 (6.35%)."
+      },
+      {
+        "source_id": "ad-limit_820",
+        "detail": "Ad limit for (scope_1094, ad_201): max_spend=$150.0. Signed trafficking handoff for both trial variants in this placement. The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "delivery_1979",
+        "detail": "ad_201 ran in California on 2026-06-23 and spent $685.71."
+      },
+      {
+        "source_id": "outcome-report_4161",
+        "detail": "Florida retained_eligible_soundgear_clips_order for ad_181: 162."
+      },
+      {
+        "source_id": "secondary-report_2046",
+        "detail": "eligible_soundgear_clips_return_rate was 32 of 452 (7.08%)."
+      },
+      {
+        "source_id": "ab-test_71",
+        "detail": "Completed comparison with 2 arms reported on 2026-07-15."
+      },
+      {
+        "source_id": "ad_201",
+        "detail": "Funded in California with $685.71 spend, 69 outcomes, and 6.35% return rate (PASS)."
+      },
+      {
+        "source_id": "video-segment_557",
+        "detail": "Generated 66 CTA clicks per 100 starts, the highest among all tested segments."
+      }
+    ],
+    "rationale": "We can buy ad_201 in California today as it is funded with $685.71 spent and passed the secondary limit at 6.35%. The completed trial established that ad_201 drove 69 outcomes at a $9.94 CPO, outperforming ad_200's 51 outcomes at $13.45 CPO. To test a single creative edit, we propose swapping the current outdoor opening for the indoor hallway scene (00:03–00:04) from ad_201, which generated the highest CTA engagement at 66 clicks per 100 starts."
+  }
+}

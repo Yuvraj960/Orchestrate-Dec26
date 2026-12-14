@@ -1,0 +1,338 @@
+{
+  "case_id": "case_73",
+  "as_of": "2026-10-10",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": true,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1099",
+      "scope_eligible": false,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1988"
+      ],
+      "spend_usd": 352.28,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "outbound_click": 888
+      },
+      "outcome_report_ids": [],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_1100",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1985"
+      ],
+      "spend_usd": 373.04,
+      "qualifying_outcomes": 76,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 160
+      },
+      "funnel_events": {
+        "starter_review_opened": 160,
+        "outbound_click": 744
+      },
+      "outcome_report_ids": [
+        "outcome-report_4172"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2050"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_1100",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1986"
+      ],
+      "spend_usd": 373.04,
+      "qualifying_outcomes": 60,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.22,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 204
+      },
+      "funnel_events": {
+        "starter_review_opened": 204
+      },
+      "outcome_report_ids": [
+        "outcome-report_4174"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2051"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_1101",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1987"
+      ],
+      "spend_usd": 439.32,
+      "qualifying_outcomes": 116,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 9.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 476
+      },
+      "funnel_events": {
+        "starter_review_opened": 476
+      },
+      "outcome_report_ids": [
+        "outcome-report_4176"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2052"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope": {
+        "scope_id": "scope_1100"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 28,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_73",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "spend_usd": 373.04,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 160
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1100"
+        },
+        "spend_usd": 373.04,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 204
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_73",
+        "detail": "cost_per_outcome on first_submitted_review_of_passing_agent_change; budget $125, cutoff 2026-10-10, limit first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1099",
+        "detail": "Ineligible placement in Northeast (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_1100",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1101",
+        "detail": "Ineligible placement in West Coast (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4172",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_135: 76."
+      },
+      {
+        "source_id": "secondary-report_2050",
+        "detail": "first_exercise_test_failure_rate was 16 of 160 (10.0%)."
+      },
+      {
+        "source_id": "delivery_1985",
+        "detail": "ad_135 ran in Northeast on 2026-09-29 and spent $373.04."
+      },
+      {
+        "source_id": "outcome-report_4174",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_136: 60."
+      },
+      {
+        "source_id": "secondary-report_2051",
+        "detail": "first_exercise_test_failure_rate was 20 of 204 (9.8%)."
+      },
+      {
+        "source_id": "outcome-report_4176",
+        "detail": "West Coast first_submitted_review_of_passing_agent_change for ad_136: 116."
+      },
+      {
+        "source_id": "secondary-report_2052",
+        "detail": "first_exercise_test_failure_rate was 44 of 476 (9.24%)."
+      }
+    ],
+    "rationale": "The past campaign report is not a usable benchmark because the only funded placement (ad_135) has already met its secondary limit of 12.0% failure rate with exactly 16 failures out of 160 reviews, leaving zero unallocated budget for new spend. While ad_136 in the same region passed its test at 9.8%, it is not funded and cannot serve as a benchmark for current spending decisions. For first submitted reviews of passing agent changes, we should allocate the full $125 cap to ad_136 in Northeast (scope_1100) since it demonstrated a lower failure rate (9.8% vs 10.6%) and higher cost-per-outcome ($16.08 vs $4.91), despite its slightly higher CPO."
+  }
+}

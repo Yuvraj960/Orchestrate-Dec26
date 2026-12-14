@@ -1,0 +1,362 @@
+{
+  "case_id": "case_93",
+  "as_of": "2026-11-06",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_214",
+      "scope_id": "scope_1108",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 155.0,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_903",
+        "scope_id": "scope_1108",
+        "ad_id": "ad_214",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-05",
+        "reported_on": "2026-11-05",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_1998"
+      ],
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 74,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 504
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 504
+      },
+      "outcome_report_ids": [
+        "outcome-report_5262"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2062"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_215",
+      "scope_id": "scope_1108",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 155.0,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_904",
+        "scope_id": "scope_1108",
+        "ad_id": "ad_215",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-05",
+        "reported_on": "2026-11-05",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_1999"
+      ],
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 5.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 536
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 536
+      },
+      "outcome_report_ids": [
+        "outcome-report_5263"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2063"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_1109",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2000"
+      ],
+      "spend_usd": 835.44,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 784
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 784
+      },
+      "outcome_report_ids": [
+        "outcome-report_4202"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2064"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_215",
+      "scope": {
+        "scope_id": "scope_1108"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 31,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_93",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1108"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_93",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad presentation style: ad_214 used a dark device hero with a case, while ad_215 used two white smartphones side-by-side"
+        ],
+        "held_fixed": [
+          "audience (California scope_1108), placement (facebook_feed), offer ('Check your current phone model...'), destination, CTA ('Check trade-in value'), and spend ($703.52 per arm)"
+        ],
+        "finding": "Arm A (ad_214) achieved 74 outcomes at $9.51 CPO with a 4.76% invalid estimate rate (PASS), while Arm B (ad_215) drove 100 outcomes at $7.04 CPO with a 5.97% invalid estimate rate (PASS). Both arms met the secondary limit of <=8.0%, and multi-delivery pooling is valid as both used randomized audiences within the same scope."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Keep ad_215's two-white-phone presentation with 'Check trade-in value' CTA.",
+          "Arm B: Replace ad_215's image with the specific iPhone render required for California trade-ins (dark device hero with case) from ad_214, keeping all other elements identical."
+        ],
+        "varied": [
+          "creative asset: replacing the two-phone background image with the single dark-device-hero image"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA",
+          "spend cap ($155)"
+        ],
+        "decision_rule": "Switch to Arm B if CPO improves by >5% or invalid estimate rate drops below 4.0%; otherwise, maintain Arm A."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_93",
+        "detail": "cost_per_outcome on first_completed_eligible_trade_in_estimate; budget $155, cutoff 2026-11-06, limit invalid_estimate_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1108",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $155."
+      },
+      {
+        "source_id": "scope_1109",
+        "detail": "Ineligible placement in New York (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5262",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_214: 74."
+      },
+      {
+        "source_id": "secondary-report_2062",
+        "detail": "invalid_estimate_rate was 24 of 504 (4.76%)."
+      },
+      {
+        "source_id": "ad-limit_903",
+        "detail": "Ad limit for (scope_1108, ad_214): max_spend=$155.0. Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "outcome-report_5263",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_215: 100."
+      },
+      {
+        "source_id": "secondary-report_2063",
+        "detail": "invalid_estimate_rate was 32 of 536 (5.97%)."
+      },
+      {
+        "source_id": "ad-limit_904",
+        "detail": "Ad limit for (scope_1108, ad_215): max_spend=$155.0. Signed trafficking handoff for both trial variants in this placement. The dark device hero is the version cleared under this display inventory. A silver-device front-and-back render is not approved for this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "delivery_1999",
+        "detail": "ad_215 ran in California on 2026-10-16 and spent $703.52."
+      },
+      {
+        "source_id": "outcome-report_4202",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_40: 152."
+      },
+      {
+        "source_id": "secondary-report_2064",
+        "detail": "invalid_estimate_rate was 48 of 784 (6.12%)."
+      },
+      {
+        "source_id": "ab-test_93",
+        "detail": "Completed comparison with 2 arms reported on 2026-11-05."
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "Current California placement uses two white phones; switch to dark device hero for trade-in eligibility verification."
+      }
+    ],
+    "rationale": "The California placement (ad_215) successfully funded $155 across Facebook Feed with 100 outcomes and a 5.97% invalid estimate rate, meeting the secondary limit. The past readout shows ad_214 performed slightly worse on CPO ($9.51 vs $7.04) but drove fewer outcomes (74 vs 100). For the controlled test, we propose swapping ad_215's two-phone background for the dark device hero image from ad_214 to verify if this specific render improves trade-in eligibility estimates while maintaining the high outcome volume."
+  }
+}

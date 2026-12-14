@@ -1,0 +1,416 @@
+{
+  "case_id": "case_52",
+  "as_of": "2026-05-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_191",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_703",
+        "scope_id": "scope_191",
+        "ad_id": "ad_71",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-21",
+        "reported_on": "2026-05-21",
+        "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      "delivery_ids": [
+        "delivery_621"
+      ],
+      "spend_usd": 352.23,
+      "qualifying_outcomes": 48,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 327
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 606
+      },
+      "outcome_report_ids": [
+        "outcome-report_1298"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_714"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_167",
+      "scope_id": "scope_191",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_704",
+        "scope_id": "scope_191",
+        "ad_id": "ad_167",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-21",
+        "reported_on": "2026-05-21",
+        "reason": "For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      "delivery_ids": [
+        "delivery_622"
+      ],
+      "spend_usd": 211.32,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 180
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 495
+      },
+      "outcome_report_ids": [
+        "outcome-report_1300"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_715"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_192",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_624"
+      ],
+      "spend_usd": 299.37,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 372
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 928
+      },
+      "outcome_report_ids": [
+        "outcome-report_1304"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_717"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_167",
+      "scope_id": "scope_193",
+      "scope_eligible": false,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_623"
+      ],
+      "spend_usd": 140.91,
+      "qualifying_outcomes": 57,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 141
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 330
+      },
+      "outcome_report_ids": [
+        "outcome-report_1302"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_716"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_191"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 30,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_52",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        }
+      },
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "spend_usd": 211.32,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 180
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "opening line of the caption",
+        "reference": "Original first sentence: 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.'",
+        "proposed_change": "Replace the opening with the new caption text from ad_167 to test if adding the specific location context improves performance.",
+        "reason": "The A/B test (ab-test_52) shows that arm_02, which added the phrase 'Visit the Panchvati parlour in Nashik for this campaign' before the original sentence, achieved a lower CPO ($4.35 vs $7.34) and higher outcomes (81 vs 48), despite having invalid pooling status.",
+        "source_id": "ab-test_52"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The addition of the phrase 'Visit the Panchvati parlour in Nashik for this campaign' before the original first sentence"
+        ],
+        "held_fixed": [
+          "Offer, CTA, media, original body copy, market, channel, and delivery dates"
+        ],
+        "finding": "Arm_02 (ad_167) outperformed Arm_01 (ad_71) with a $4.35 CPO vs $7.34 CPO and 81 outcomes vs 48, though pooling was invalid; both arms met the secondary limit of <=10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_52",
+        "detail": "cost_per_outcome on verified_eligible_in_store_purchase; budget $150, cutoff 2026-05-22, limit invalid_campaign_code_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $150."
+      },
+      {
+        "source_id": "scope_192",
+        "detail": "Ineligible placement in Parbhani (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_193",
+        "detail": "Ineligible placement in Nashik (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1298",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_71: 48."
+      },
+      {
+        "source_id": "secondary-report_714",
+        "detail": "invalid_campaign_code_rate was 30 of 327 (9.17%)."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Ad limit for (scope_191, ad_71): max_spend=$150.0. For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      {
+        "source_id": "delivery_621",
+        "detail": "ad_71 ran in Nashik on 2026-03-19 and spent $352.23."
+      },
+      {
+        "source_id": "outcome-report_1300",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_167: 24."
+      },
+      {
+        "source_id": "secondary-report_715",
+        "detail": "invalid_campaign_code_rate was 15 of 180 (8.33%)."
+      },
+      {
+        "source_id": "ad-limit_704",
+        "detail": "Ad limit for (scope_191, ad_167): max_spend=$150.0. For the next Nashik placement, the only cleared render of the common storefront photo is the top 76% of its height, with the supplied Nashik caption and CTA unchanged. Artwork showing another store address is excluded. Both historical arms used the full uncropped image."
+      },
+      {
+        "source_id": "outcome-report_1304",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_72: 96."
+      },
+      {
+        "source_id": "secondary-report_717",
+        "detail": "invalid_campaign_code_rate was 33 of 372 (8.87%)."
+      },
+      {
+        "source_id": "outcome-report_1302",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_167: 57."
+      },
+      {
+        "source_id": "secondary-report_716",
+        "detail": "invalid_campaign_code_rate was 12 of 141 (8.51%)."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Completed comparison with 2 arms reported on 2026-05-22."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Funded in Nashik with $352.23 spend, 48 confirmed outcomes, and 9.17% secondary rate."
+      },
+      {
+        "source_id": "ad_167",
+        "detail": "Passed secondary limit at 8.33% (15/180) with $211.32 spend in Nashik, though ineligible for scope_193."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Ineligible due to scope mismatch but showed strong performance with 32.07 per $100 spend and 8.87% secondary rate."
+      }
+    ],
+    "rationale": "The Nashik pilot is fully funded ($150 spent, $0 unallocated) with ad_71 meeting the secondary limit at 9.17%. The A/B test indicates that adding the specific location phrase 'Visit the Panchvati parlour in Nashik for this campaign' to the opening line significantly improved CPO (from $7.34 to $4.35) and outcomes, so this edit should be applied to future creative briefs for the region."
+  }
+}

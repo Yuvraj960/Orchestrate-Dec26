@@ -1,0 +1,1416 @@
+{
+  "case_id": "case_14",
+  "as_of": "2026-04-01",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_14",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 88.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 88.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_217"
+      ],
+      "spend_usd": 55.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.89,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 82.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 19,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "announcement_scheduled": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_434"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_242"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_60",
+      "scope_id": "scope_14",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 88.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 88.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_218"
+      ],
+      "spend_usd": 69.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 94.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "announcement_scheduled": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_436"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_243"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_59",
+      "scope_id": "scope_14",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 88.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 88.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_219"
+      ],
+      "spend_usd": 51.0,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.25,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 13
+      },
+      "funnel_events": {
+        "announcement_scheduled": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_438"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_244"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-04-02",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_62",
+      "scope_id": "scope_14",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 88.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 88.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_220"
+      ],
+      "spend_usd": 55.0,
+      "qualifying_outcomes": 9,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 90.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 10
+      },
+      "funnel_events": {
+        "announcement_scheduled": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_440"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_246"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope_id": "scope_14",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 88.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 88.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_221"
+      ],
+      "spend_usd": 54.0,
+      "qualifying_outcomes": 7,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 87.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 8
+      },
+      "funnel_events": {
+        "announcement_scheduled": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_442"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_247"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope_id": "scope_37",
+      "scope_eligible": false,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_222"
+      ],
+      "spend_usd": 63.0,
+      "qualifying_outcomes": 29,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 80.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 29,
+        "denominator": 36
+      },
+      "funnel_events": {
+        "announcement_scheduled": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_444"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_248"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_37",
+      "scope_eligible": false,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_223"
+      ],
+      "spend_usd": 70.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.69,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 96.3,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 26,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "announcement_scheduled": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_446"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_249"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_62",
+      "scope_id": "scope_37",
+      "scope_eligible": false,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_224"
+      ],
+      "spend_usd": 63.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 95.83,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 23,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "announcement_scheduled": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_448"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_250"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_59",
+      "scope_id": "scope_37",
+      "scope_eligible": false,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_225"
+      ],
+      "spend_usd": 75.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 95.24,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 21
+      },
+      "funnel_events": {
+        "announcement_scheduled": 53
+      },
+      "outcome_report_ids": [
+        "outcome-report_450"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_251"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_60",
+      "scope_id": "scope_37",
+      "scope_eligible": false,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_226"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.19,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 94.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "announcement_scheduled": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_452"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_252"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_57",
+      "scope_eligible": true,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_227"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 80.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 20,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "announcement_scheduled": 29
+      },
+      "outcome_report_ids": [
+        "outcome-report_454"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_253"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_59",
+      "scope_id": "scope_57",
+      "scope_eligible": true,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_228"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 94.44,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 17,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "announcement_scheduled": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_456"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_254"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_62",
+      "scope_id": "scope_57",
+      "scope_eligible": true,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_229"
+      ],
+      "spend_usd": 79.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 15
+      },
+      "funnel_events": {
+        "announcement_scheduled": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_458"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_255"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-04-02",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_60",
+      "scope_id": "scope_57",
+      "scope_eligible": true,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_230"
+      ],
+      "spend_usd": 77.0,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 91.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 12
+      },
+      "funnel_events": {
+        "announcement_scheduled": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_460"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_257"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope_id": "scope_57",
+      "scope_eligible": true,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_231"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 7,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 87.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 8
+      },
+      "funnel_events": {
+        "announcement_scheduled": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_462"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_258"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_60",
+      "scope_id": "scope_108",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_232"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 29,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 80.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": false,
+        "numerator": 29,
+        "denominator": 36
+      },
+      "funnel_events": {
+        "announcement_scheduled": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_464"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_259"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope_id": "scope_108",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_233"
+      ],
+      "spend_usd": 77.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 96.15,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 26
+      },
+      "funnel_events": {
+        "announcement_scheduled": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_466"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_260"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_62",
+      "scope_id": "scope_108",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_234"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 95.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 22,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "announcement_scheduled": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_468"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_261"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_59",
+      "scope_id": "scope_108",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_235"
+      ],
+      "spend_usd": 79.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 95.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 21,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "announcement_scheduled": 45
+      },
+      "outcome_report_ids": [
+        "outcome-report_470"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_262"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_108",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_236"
+      ],
+      "spend_usd": 69.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publish_success_rate",
+        "value": 94.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 89.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 19
+      },
+      "funnel_events": {
+        "announcement_scheduled": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_472"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_263"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_59",
+      "scope": {
+        "scope_id": "scope_57"
+      },
+      "allocation_usd": 69
+    },
+    {
+      "ad_variant_id": "ad_60",
+      "scope": {
+        "scope_id": "scope_14"
+      },
+      "allocation_usd": 88
+    }
+  ],
+  "unallocated_budget_usd": 3,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 93,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_14",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_60",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "allocation_usd": 88
+      }
+    ],
+    "unallocated_budget_usd": 3,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 82.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": false,
+          "numerator": 19,
+          "denominator": 23
+        }
+      },
+      {
+        "ad_variant_id": "ad_60",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 94.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "spend_usd": 51.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 13
+        }
+      },
+      {
+        "ad_variant_id": "ad_62",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "spend_usd": 55.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 90.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 10
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_14"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 87.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 8
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 80.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": false,
+          "numerator": 20,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 94.44,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_62",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 15
+        }
+      },
+      {
+        "ad_variant_id": "ad_60",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 91.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 12
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_57"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publish_success_rate",
+          "value": 87.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 89.0,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 8
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_14",
+        "detail": "cost_per_outcome on first_confirmed_two_channel_cross_post; budget $160, cutoff 2026-04-01, limit two_channel_publish_success_rate >= 89.0%."
+      },
+      {
+        "source_id": "scope_14",
+        "detail": "Eligible placement in US Eastern (workspace_prompt). Spend cap $88."
+      },
+      {
+        "source_id": "scope_37",
+        "detail": "Ineligible placement in US Eastern (workspace_prompt). No scope cap."
+      },
+      {
+        "source_id": "scope_57",
+        "detail": "Eligible placement in US Pacific (workspace_prompt). Spend cap $69."
+      },
+      {
+        "source_id": "scope_108",
+        "detail": "Ineligible placement in US Pacific (workspace_prompt). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_434",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_58: 19."
+      },
+      {
+        "source_id": "secondary-report_242",
+        "detail": "two_channel_publish_success_rate was 19 of 23 (82.61%)."
+      },
+      {
+        "source_id": "outcome-report_436",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_60: 16."
+      },
+      {
+        "source_id": "secondary-report_243",
+        "detail": "two_channel_publish_success_rate was 16 of 17 (94.12%)."
+      },
+      {
+        "source_id": "delivery_218",
+        "detail": "ad_60 ran in US Eastern on 2026-03-21 and spent $69."
+      },
+      {
+        "source_id": "outcome-report_438",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_59: 12."
+      },
+      {
+        "source_id": "secondary-report_244",
+        "detail": "two_channel_publish_success_rate is pending. Expected 2026-04-02."
+      },
+      {
+        "source_id": "outcome-report_440",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_62: 9."
+      },
+      {
+        "source_id": "secondary-report_246",
+        "detail": "two_channel_publish_success_rate was 9 of 10 (90.0%)."
+      },
+      {
+        "source_id": "outcome-report_442",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_61: 7."
+      },
+      {
+        "source_id": "secondary-report_247",
+        "detail": "two_channel_publish_success_rate was 7 of 8 (87.5%)."
+      },
+      {
+        "source_id": "outcome-report_444",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_61: 29."
+      },
+      {
+        "source_id": "secondary-report_248",
+        "detail": "two_channel_publish_success_rate was 29 of 36 (80.56%)."
+      },
+      {
+        "source_id": "outcome-report_446",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_58: 26."
+      },
+      {
+        "source_id": "secondary-report_249",
+        "detail": "two_channel_publish_success_rate was 26 of 27 (96.3%)."
+      },
+      {
+        "source_id": "outcome-report_448",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_62: 23."
+      },
+      {
+        "source_id": "secondary-report_250",
+        "detail": "two_channel_publish_success_rate was 23 of 24 (95.83%)."
+      },
+      {
+        "source_id": "outcome-report_450",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_59: 20."
+      },
+      {
+        "source_id": "secondary-report_251",
+        "detail": "two_channel_publish_success_rate was 20 of 21 (95.24%)."
+      },
+      {
+        "source_id": "outcome-report_452",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_60: 16."
+      },
+      {
+        "source_id": "secondary-report_252",
+        "detail": "two_channel_publish_success_rate was 16 of 17 (94.12%)."
+      },
+      {
+        "source_id": "outcome-report_454",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_58: 20."
+      },
+      {
+        "source_id": "secondary-report_253",
+        "detail": "two_channel_publish_success_rate was 20 of 25 (80.0%)."
+      },
+      {
+        "source_id": "outcome-report_456",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_59: 17."
+      },
+      {
+        "source_id": "secondary-report_254",
+        "detail": "two_channel_publish_success_rate was 17 of 18 (94.44%)."
+      },
+      {
+        "source_id": "delivery_228",
+        "detail": "ad_59 ran in US Pacific on 2026-03-19 and spent $73."
+      },
+      {
+        "source_id": "outcome-report_458",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_62: 14."
+      },
+      {
+        "source_id": "secondary-report_255",
+        "detail": "two_channel_publish_success_rate is pending. Expected 2026-04-02."
+      },
+      {
+        "source_id": "outcome-report_460",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_60: 11."
+      },
+      {
+        "source_id": "secondary-report_257",
+        "detail": "two_channel_publish_success_rate was 11 of 12 (91.67%)."
+      },
+      {
+        "source_id": "outcome-report_462",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_61: 7."
+      },
+      {
+        "source_id": "secondary-report_258",
+        "detail": "two_channel_publish_success_rate was 7 of 8 (87.5%)."
+      },
+      {
+        "source_id": "outcome-report_464",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_60: 29."
+      },
+      {
+        "source_id": "secondary-report_259",
+        "detail": "two_channel_publish_success_rate was 29 of 36 (80.56%)."
+      },
+      {
+        "source_id": "outcome-report_466",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_61: 25."
+      },
+      {
+        "source_id": "secondary-report_260",
+        "detail": "two_channel_publish_success_rate was 25 of 26 (96.15%)."
+      },
+      {
+        "source_id": "outcome-report_468",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_62: 22."
+      },
+      {
+        "source_id": "secondary-report_261",
+        "detail": "two_channel_publish_success_rate was 22 of 23 (95.65%)."
+      },
+      {
+        "source_id": "outcome-report_470",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_59: 21."
+      },
+      {
+        "source_id": "secondary-report_262",
+        "detail": "two_channel_publish_success_rate was 21 of 22 (95.45%)."
+      },
+      {
+        "source_id": "outcome-report_472",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_58: 18."
+      },
+      {
+        "source_id": "secondary-report_263",
+        "detail": "two_channel_publish_success_rate was 18 of 19 (94.74%)."
+      }
+    ],
+    "rationale": "The Pacific promo with the most confirmed two-channel publishes is ad_58 in scope_57 (20 outcomes), but it fails the secondary rule at 80.0% (< 89.0%). The only Pacific promo meeting the 89.0% floor is ad_60 in scope_57 (11 outcomes, 91.67%), which qualifies for publication despite its lower cost-per-outcome rate of $14.29."
+  }
+}

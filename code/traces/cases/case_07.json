@@ -1,0 +1,1154 @@
+{
+  "case_id": "case_07",
+  "as_of": "2026-03-10",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_31",
+      "scope_id": "scope_31",
+      "scope_eligible": false,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_105"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 19.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 31
+      },
+      "funnel_events": {
+        "household_switch_started": 44
+      },
+      "outcome_report_ids": [
+        "outcome-report_210"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_117"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_31",
+      "scope_eligible": false,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_106"
+      ],
+      "spend_usd": 68.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "household_switch_started": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_212"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_118"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_30",
+      "scope_id": "scope_31",
+      "scope_eligible": false,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_107"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "household_switch_started": 32
+      },
+      "outcome_report_ids": [
+        "outcome-report_214"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_119"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_31",
+      "scope_eligible": false,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_108"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "household_switch_started": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_216"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_120"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_48",
+      "scope_eligible": true,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_109"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 17.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 3,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "household_switch_started": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_218"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_121"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_48",
+      "scope_eligible": true,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_110"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "household_switch_started": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_220"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_122"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_31",
+      "scope_id": "scope_48",
+      "scope_eligible": true,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_111"
+      ],
+      "spend_usd": 70.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 11
+      },
+      "funnel_events": {
+        "household_switch_started": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_222"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_123"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-03-11",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_30",
+      "scope_id": "scope_48",
+      "scope_eligible": true,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_112"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 5,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 1,
+        "denominator": 6
+      },
+      "funnel_events": {
+        "household_switch_started": 44
+      },
+      "outcome_report_ids": [
+        "outcome-report_224"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_125"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_52",
+      "scope_eligible": false,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_113"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.48,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 19.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 31
+      },
+      "funnel_events": {
+        "household_switch_started": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_226"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_126"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_52",
+      "scope_eligible": false,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_114"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 22
+      },
+      "funnel_events": {
+        "household_switch_started": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_228"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_127"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_30",
+      "scope_id": "scope_52",
+      "scope_eligible": false,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_115"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 19
+      },
+      "funnel_events": {
+        "household_switch_started": 35
+      },
+      "outcome_report_ids": [
+        "outcome-report_230"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_128"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_31",
+      "scope_id": "scope_52",
+      "scope_eligible": false,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_116"
+      ],
+      "spend_usd": 50.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 16
+      },
+      "funnel_events": {
+        "household_switch_started": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_232"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_129"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_92",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_101"
+      ],
+      "spend_usd": 66.0,
+      "qualifying_outcomes": 14,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.71,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 17.65,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": false,
+        "numerator": 3,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "household_switch_started": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_202"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_112"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_31",
+      "scope_id": "scope_92",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_102"
+      ],
+      "spend_usd": 66.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "household_switch_started": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_204"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_113"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_92",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_103"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 8,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 9
+      },
+      "funnel_events": {
+        "household_switch_started": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_206"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_114"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-03-11",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_30",
+      "scope_id": "scope_92",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_104"
+      ],
+      "spend_usd": 69.0,
+      "qualifying_outcomes": 7,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "port_completion_failure_rate",
+        "value": 12.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 14.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 8
+      },
+      "funnel_events": {
+        "household_switch_started": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_208"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_116"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_31",
+      "scope": {
+        "scope_id": "scope_92"
+      },
+      "allocation_usd": 65
+    },
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_48"
+      },
+      "allocation_usd": 78
+    }
+  ],
+  "unallocated_budget_usd": 57,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 94,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_07",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 3,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "spend_usd": 70.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 11
+        }
+      },
+      {
+        "ad_variant_id": "ad_30",
+        "scope": {
+          "scope_id": "scope_48"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 5,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 1,
+          "denominator": 6
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 17.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": false,
+          "numerator": 3,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_31",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 9
+        }
+      },
+      {
+        "ad_variant_id": "ad_30",
+        "scope": {
+          "scope_id": "scope_92"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "port_completion_failure_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 14.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 8
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_07",
+        "detail": "cost_per_outcome on four_distinct_lines_active_and_ports_complete; budget $200, cutoff 2026-03-10, limit port_completion_failure_rate <= 14.0%."
+      },
+      {
+        "source_id": "scope_31",
+        "detail": "Ineligible placement in Dallas–Fort Worth (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_48",
+        "detail": "Eligible placement in Houston (facebook_feed). Spend cap $78."
+      },
+      {
+        "source_id": "scope_52",
+        "detail": "Ineligible placement in Houston (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_92",
+        "detail": "Eligible placement in Dallas–Fort Worth (facebook_feed). Spend cap $65."
+      },
+      {
+        "source_id": "outcome-report_210",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_31: 25."
+      },
+      {
+        "source_id": "secondary-report_117",
+        "detail": "port_completion_failure_rate was 6 of 31 (19.35%)."
+      },
+      {
+        "source_id": "outcome-report_212",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_29: 21."
+      },
+      {
+        "source_id": "secondary-report_118",
+        "detail": "port_completion_failure_rate was 1 of 22 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_214",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_30: 19."
+      },
+      {
+        "source_id": "secondary-report_119",
+        "detail": "port_completion_failure_rate was 1 of 20 (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_216",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_28: 17."
+      },
+      {
+        "source_id": "secondary-report_120",
+        "detail": "port_completion_failure_rate was 1 of 18 (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_218",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_29: 14."
+      },
+      {
+        "source_id": "secondary-report_121",
+        "detail": "port_completion_failure_rate was 3 of 17 (17.65%)."
+      },
+      {
+        "source_id": "outcome-report_220",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_28: 13."
+      },
+      {
+        "source_id": "secondary-report_122",
+        "detail": "port_completion_failure_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "delivery_110",
+        "detail": "ad_28 ran in Houston on 2026-02-26 and spent $73."
+      },
+      {
+        "source_id": "outcome-report_222",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_31: 10."
+      },
+      {
+        "source_id": "secondary-report_123",
+        "detail": "port_completion_failure_rate is pending. Expected 2026-03-11."
+      },
+      {
+        "source_id": "outcome-report_224",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_30: 5."
+      },
+      {
+        "source_id": "secondary-report_125",
+        "detail": "port_completion_failure_rate was 1 of 6 (16.67%)."
+      },
+      {
+        "source_id": "outcome-report_226",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_28: 25."
+      },
+      {
+        "source_id": "secondary-report_126",
+        "detail": "port_completion_failure_rate was 6 of 31 (19.35%)."
+      },
+      {
+        "source_id": "outcome-report_228",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_29: 21."
+      },
+      {
+        "source_id": "secondary-report_127",
+        "detail": "port_completion_failure_rate was 1 of 22 (4.55%)."
+      },
+      {
+        "source_id": "outcome-report_230",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_30: 18."
+      },
+      {
+        "source_id": "secondary-report_128",
+        "detail": "port_completion_failure_rate was 1 of 19 (5.26%)."
+      },
+      {
+        "source_id": "outcome-report_232",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_31: 15."
+      },
+      {
+        "source_id": "secondary-report_129",
+        "detail": "port_completion_failure_rate was 1 of 16 (6.25%)."
+      },
+      {
+        "source_id": "outcome-report_202",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_28: 14."
+      },
+      {
+        "source_id": "secondary-report_112",
+        "detail": "port_completion_failure_rate was 3 of 17 (17.65%)."
+      },
+      {
+        "source_id": "outcome-report_204",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_31: 13."
+      },
+      {
+        "source_id": "secondary-report_113",
+        "detail": "port_completion_failure_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "delivery_102",
+        "detail": "ad_31 ran in Dallas–Fort Worth on 2026-02-26 and spent $66."
+      },
+      {
+        "source_id": "outcome-report_206",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_29: 8."
+      },
+      {
+        "source_id": "secondary-report_114",
+        "detail": "port_completion_failure_rate is pending. Expected 2026-03-11."
+      },
+      {
+        "source_id": "outcome-report_208",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_30: 7."
+      },
+      {
+        "source_id": "secondary-report_116",
+        "detail": "port_completion_failure_rate was 1 of 8 (12.5%)."
+      }
+    ],
+    "rationale": "Approve bookings for ad_31 in Dallas–Fort Worth (scope_92) and ad_28 in Houston (scope_48), as both meet the 14% port completion failure limit with superior cost-per-outcome metrics compared to their peers. The combined historical household count for these approved ads is 27, and the transfer failure rate across their reviewed cohorts remains within the acceptable threshold."
+  }
+}

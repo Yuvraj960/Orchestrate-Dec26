@@ -1,0 +1,182 @@
+{
+  "case_id": "case_33",
+  "as_of": "2026-11-18",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": true,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_124",
+      "scope_eligible": true,
+      "scope_region": "Hyderabad",
+      "scope_max_spend_usd": 50.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 50.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_519"
+      ],
+      "spend_usd": 40.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 50
+      },
+      "funnel_events": {
+        "first_app_order_started": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_1038"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_580"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_124"
+      },
+      "allocation_usd": 50
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 48,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_33",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "spend_usd": 40.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Client-funded booking ($50) featuring Meesho's specific bundled incentive (Free Delivery + Cash-on-Delivery) alongside the $50 decision.",
+          "Arm B: Peer benchmark test using ad_91 in Hyderabad targeting eligible first-time app shoppers, scaled to match Arm A's spend."
+        ],
+        "varied": [
+          "Creative offer structure and target audience eligibility"
+        ],
+        "held_fixed": [
+          "Region (Hyderabad), channel (Facebook Feed), objective (cost_per_outcome), secondary limit (10% failure rate), and budget cap ($50)"
+        ],
+        "decision_rule": "Switch to Arm A if cost_per_outcome <= $4.00 AND first_order_delivery_failure_rate <= 10.0%; otherwise, terminate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_33",
+        "detail": "cost_per_outcome on first_paid_delivered_eligible_app_order; budget $50, cutoff 2026-11-18, limit first_order_delivery_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_124",
+        "detail": "Eligible placement in Hyderabad (facebook_feed). Spend cap $50."
+      },
+      {
+        "source_id": "outcome-report_1038",
+        "detail": "Hyderabad first_paid_delivered_eligible_app_order for ad_85: 10."
+      },
+      {
+        "source_id": "secondary-report_580",
+        "detail": "first_order_delivery_failure_rate was 2 of 50 (4.0%)."
+      },
+      {
+        "source_id": "delivery_519",
+        "detail": "ad_85 ran in Hyderabad on 2026-11-06 and spent $40."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Peer ad_91 bundles 'Free Delivery' with 'Cash-on-Delivery' and 'Easy returns', whereas client's current creative only mentions free delivery."
+      },
+      {
+        "source_id": "delivery_736",
+        "detail": "Peer ad_91 in Hyderabad generated 13 first-order outcomes on $68 spend, but this benchmark is invalid for the client because it targets 'eligible first-time app shoppers' while the client's test targets a broader audience including non-eligible users."
+      },
+      {
+        "source_id": "delivery_734",
+        "detail": "Peer ad_88 (returning shoppers) generated 20 outcomes on $353.96 spend, which is an apples-to-oranges comparison due to the different audience segment."
+      }
+    ],
+    "rationale": "The client's current creative lacks the 'Cash-on-Delivery' incentive present in peer ad_91, and using ad_91 as a benchmark is flawed because it targets eligible first-time shoppers while the client's test includes non-eligible users. To establish a fair comparison, we propose a test where Arm A runs the client's booking with the bundled offer against Arm B, which replicates ad_91's specific incentive structure and audience targeting in Hyderabad within the $50 budget cap."
+  }
+}

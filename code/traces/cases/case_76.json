@@ -1,0 +1,294 @@
+{
+  "case_id": "case_76",
+  "as_of": "2026-12-11",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_353",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_850"
+      ],
+      "spend_usd": 1234.08,
+      "qualifying_outcomes": 288,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 83.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 88.0,
+        "meets_limit": false,
+        "numerator": 90,
+        "denominator": 108
+      },
+      "funnel_events": {
+        "gift_claim_started": 1600
+      },
+      "outcome_report_ids": [
+        "outcome-report_1710"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2511"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_353",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_851"
+      ],
+      "spend_usd": 1234.08,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": 88.18,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 88.0,
+        "meets_limit": true,
+        "numerator": 97,
+        "denominator": 110
+      },
+      "funnel_events": {
+        "gift_claim_started": 1648
+      },
+      "outcome_report_ids": [
+        "outcome-report_1712"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2512"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_354",
+      "scope_eligible": false,
+      "scope_region": "Dublin",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_852"
+      ],
+      "spend_usd": 1234.08,
+      "qualifying_outcomes": 368,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "approved_poster_share_of_qr_entries",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": ">=",
+        "limit": 88.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "gift_claim_started": 1968
+      },
+      "outcome_report_ids": [
+        "outcome-report_1715"
+      ],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_353"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 44,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_76",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": false,
+          "numerator": 90,
+          "denominator": 108
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": true,
+          "numerator": 97,
+          "denominator": 110
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_76",
+        "detail": "cost_per_outcome on confirmed_eligible_gift_claim; budget $135, cutoff 2026-12-11, limit approved_poster_share_of_qr_entries >= 88.0%."
+      },
+      {
+        "source_id": "scope_353",
+        "detail": "Eligible placement in Greater London (youtube_in_feed). Spend cap $135."
+      },
+      {
+        "source_id": "scope_354",
+        "detail": "Ineligible placement in Dublin (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1710",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: 288."
+      },
+      {
+        "source_id": "secondary-report_2511",
+        "detail": "approved_poster_share_of_qr_entries was 90 of 108 (83.33%)."
+      },
+      {
+        "source_id": "outcome-report_1712",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 192."
+      },
+      {
+        "source_id": "secondary-report_2512",
+        "detail": "approved_poster_share_of_qr_entries was 97 of 110 (88.18%)."
+      },
+      {
+        "source_id": "delivery_851",
+        "detail": "ad_23 ran in Greater London on 2026-11-26 and spent $1234.08."
+      },
+      {
+        "source_id": "outcome-report_1715",
+        "detail": "Dublin confirmed_eligible_gift_claim for ad_21: 368."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "88.18% secondary pass (97/110) confirms eligibility for the Secret Santa poster network."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "83.33% secondary pass (90/108) indicates insufficient QR session attribution to posters relative to total entries."
+      }
+    ],
+    "rationale": "The London budget is fully funded ($135) with ad_23 meeting the 88% audited rate requirement via its abstract purple dot opening, whereas ad_21 failed due to a lower poster attribution share. The campaign successfully generated 192 confirmed outcomes at $6.43 CPO, validating the current creative direction for the participating network."
+  }
+}

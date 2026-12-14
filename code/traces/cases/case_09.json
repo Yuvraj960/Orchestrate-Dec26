@@ -1,0 +1,1162 @@
+{
+  "case_id": "case_09",
+  "as_of": "2026-11-07",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_37",
+      "scope_id": "scope_11",
+      "scope_eligible": false,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_141"
+      ],
+      "spend_usd": 58.0,
+      "qualifying_outcomes": 32,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 40
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_282"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_157"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope_id": "scope_11",
+      "scope_eligible": false,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_142"
+      ],
+      "spend_usd": 74.0,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_284"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_158"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_11",
+      "scope_eligible": false,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_143"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_286"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_159"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope_id": "scope_11",
+      "scope_eligible": false,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_144"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_288"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_160"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_65",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_149"
+      ],
+      "spend_usd": 75.0,
+      "qualifying_outcomes": 31,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 18.42,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 7,
+        "denominator": 38
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_298"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_166"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope_id": "scope_65",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_150"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 29
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_300"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_167"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope_id": "scope_65",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_151"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.68,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 26
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 49
+      },
+      "outcome_report_ids": [
+        "outcome-report_302"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_168"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope_id": "scope_65",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_152"
+      ],
+      "spend_usd": 65.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_304"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_169"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope_id": "scope_90",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 66.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 66.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_145"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_290"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_161"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_90",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 66.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 66.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_146"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.29,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 38
+      },
+      "outcome_report_ids": [
+        "outcome-report_292"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_162"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope_id": "scope_90",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 66.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 66.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_147"
+      ],
+      "spend_usd": 64.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 16
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_294"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_163"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-08",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope_id": "scope_90",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 66.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 66.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_148"
+      ],
+      "spend_usd": 58.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_296"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_165"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_37",
+      "scope_id": "scope_118",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 98.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_137"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_274"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_152"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_38",
+      "scope_id": "scope_118",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 98.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_138"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 19
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_276"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_153"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_39",
+      "scope_id": "scope_118",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 98.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_139"
+      ],
+      "spend_usd": 59.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 16
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_278"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_154"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-08",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_118",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 98.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 98.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_140"
+      ],
+      "spend_usd": 50.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "trade_in_estimate_disqualification_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 52
+      },
+      "outcome_report_ids": [
+        "outcome-report_280"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_156"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_38",
+      "scope": {
+        "scope_id": "scope_118"
+      },
+      "allocation_usd": 98
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope": {
+        "scope_id": "scope_90"
+      },
+      "allocation_usd": 66
+    }
+  ],
+  "unallocated_budget_usd": 36,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 78,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_09",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "allocation_usd": 98
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "allocation_usd": 66
+      }
+    ],
+    "unallocated_budget_usd": 36,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "spend_usd": 64.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 16
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_90"
+        },
+        "spend_usd": 58.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 25
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 19
+        }
+      },
+      {
+        "ad_variant_id": "ad_39",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "spend_usd": 59.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 16
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_118"
+        },
+        "spend_usd": 50.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "trade_in_estimate_disqualification_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_09",
+        "detail": "cost_per_outcome on first_completed_eligible_trade_in_estimate; budget $200, cutoff 2026-11-07, limit trade_in_estimate_disqualification_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_11",
+        "detail": "Ineligible placement in California (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_65",
+        "detail": "Ineligible placement in New York (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_90",
+        "detail": "Eligible placement in New York (facebook_feed). Spend cap $66."
+      },
+      {
+        "source_id": "scope_118",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $98."
+      },
+      {
+        "source_id": "outcome-report_282",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_37: 32."
+      },
+      {
+        "source_id": "secondary-report_157",
+        "detail": "trade_in_estimate_disqualification_rate was 8 of 40 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_284",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_39: 27."
+      },
+      {
+        "source_id": "secondary-report_158",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 28 (3.57%)."
+      },
+      {
+        "source_id": "outcome-report_286",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_40: 26."
+      },
+      {
+        "source_id": "secondary-report_159",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 27 (3.7%)."
+      },
+      {
+        "source_id": "outcome-report_288",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_38: 23."
+      },
+      {
+        "source_id": "secondary-report_160",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 24 (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_298",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_40: 31."
+      },
+      {
+        "source_id": "secondary-report_166",
+        "detail": "trade_in_estimate_disqualification_rate was 7 of 38 (18.42%)."
+      },
+      {
+        "source_id": "outcome-report_300",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_37: 28."
+      },
+      {
+        "source_id": "secondary-report_167",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 29 (3.45%)."
+      },
+      {
+        "source_id": "outcome-report_302",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_39: 25."
+      },
+      {
+        "source_id": "secondary-report_168",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 26 (3.85%)."
+      },
+      {
+        "source_id": "outcome-report_304",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_38: 23."
+      },
+      {
+        "source_id": "secondary-report_169",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 24 (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_290",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_37: 20."
+      },
+      {
+        "source_id": "secondary-report_161",
+        "detail": "trade_in_estimate_disqualification_rate was 5 of 25 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_292",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_40: 17."
+      },
+      {
+        "source_id": "secondary-report_162",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 18 (5.56%)."
+      },
+      {
+        "source_id": "delivery_146",
+        "detail": "ad_40 ran in New York on 2026-10-27 and spent $73."
+      },
+      {
+        "source_id": "outcome-report_294",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_39: 15."
+      },
+      {
+        "source_id": "secondary-report_163",
+        "detail": "trade_in_estimate_disqualification_rate is pending. Expected 2026-11-08."
+      },
+      {
+        "source_id": "outcome-report_296",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_38: 13."
+      },
+      {
+        "source_id": "secondary-report_165",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_274",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_37: 20."
+      },
+      {
+        "source_id": "secondary-report_152",
+        "detail": "trade_in_estimate_disqualification_rate was 5 of 25 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_276",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_38: 18."
+      },
+      {
+        "source_id": "secondary-report_153",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 19 (5.26%)."
+      },
+      {
+        "source_id": "delivery_138",
+        "detail": "ad_38 ran in California on 2026-10-25 and spent $59."
+      },
+      {
+        "source_id": "outcome-report_278",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_39: 15."
+      },
+      {
+        "source_id": "secondary-report_154",
+        "detail": "trade_in_estimate_disqualification_rate is pending. Expected 2026-11-08."
+      },
+      {
+        "source_id": "outcome-report_280",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_40: 13."
+      },
+      {
+        "source_id": "secondary-report_156",
+        "detail": "trade_in_estimate_disqualification_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "ad_38",
+        "detail": "Delivers consistent primary val (2.26-2.83) and meets secondary disqualification limit (<12%) across both California and New York."
+      },
+      {
+        "source_id": "ad_40",
+        "detail": "Fails secondary rule in both regions with high disqualification rates (3.7% CA, 18.42% NY) despite higher primary valuations."
+      }
+    ],
+    "rationale": "For California, run ad_38 ($98 allocated) which emphasizes checking current iPhone model/condition and qualifies at 4.17%. For New York, run ad_38 ($65 allocated) which also emphasizes checking current iPhone model/condition and qualifies at 4.17%. The first completed trade-in estimate for a supported device in the selected California variant occurred after 34 unqualified funnel events (trade_in_estimate_started). Both markets show ad_38 meeting the 12% disqualification cap while ad_40 fails it."
+  }
+}

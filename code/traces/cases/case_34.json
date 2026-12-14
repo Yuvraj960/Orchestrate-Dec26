@@ -1,0 +1,167 @@
+{
+  "case_id": "case_34",
+  "as_of": "2026-06-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_125",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_520"
+      ],
+      "spend_usd": 54.0,
+      "qualifying_outcomes": 9,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 42
+      },
+      "funnel_events": {
+        "attributed_new_install": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_1040"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_581"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 38,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_34",
+    "allocations_json": [],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_125"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 42
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "reference": "00:04–00:07.8 (segment_473)",
+        "proposed_change": "Replace the current 2-second opening with the high-performing segment from 00:04–00:07.8, which features a mockup of the 'Review order' screen.",
+        "reason": "This segment generated 5.28 CTA clicks per 100 plays compared to 0.71 for the current opening, indicating significantly higher engagement with the ordering interface.",
+        "source_id": "video-segment_473"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Original creative (00:00–00:02 opening with woman holding drink)",
+          "Arm B: Edited creative (00:04–00:07.8 segment featuring 'Review order' mockup)"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B achieves >5.0 CTA clicks per 100 plays and the seven-day uninstall rate remains <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_34",
+        "detail": "cost_per_outcome on first_fulfilled_attributed_app_order; budget $0, cutoff 2026-06-15, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_125",
+        "detail": "Eligible placement in Seattle (facebook_feed). Spend cap $0."
+      },
+      {
+        "source_id": "outcome-report_1040",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_13: 9."
+      },
+      {
+        "source_id": "secondary-report_581",
+        "detail": "seven_day_uninstall_rate was 3 of 42 (7.14%)."
+      },
+      {
+        "source_id": "ad_13",
+        "detail": "Current opening has 0.71 CTA clicks per 100 plays, while the proposed edit segment achieves 5.28."
+      }
+    ],
+    "rationale": "The current ad opening in Seattle is underperforming at 0.71 CTA clicks per 100 plays, whereas the later pickup-time selector segment (00:04–00:07.8) drives 5.28 clicks per 100 plays. We recommend editing the opening to feature the 'Review order' mockup from that high-performing segment. Future results will be evaluated on fulfilled first paid orders from new customers who installed after clicking, with a secondary constraint of keeping the seven-day uninstall rate below 10.0%."
+  }
+}

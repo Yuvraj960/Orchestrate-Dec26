@@ -1,0 +1,1193 @@
+{
+  "case_id": "case_17",
+  "as_of": "2026-05-10",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_73",
+      "scope_id": "scope_13",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_273"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 19.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 41
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_546"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_305"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_13",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_274"
+      ],
+      "spend_usd": 77.0,
+      "qualifying_outcomes": 28,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 29
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_548"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_306"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_74",
+      "scope_id": "scope_13",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_275"
+      ],
+      "spend_usd": 60.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 3.85,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 26
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_550"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_307"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_13",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_276"
+      ],
+      "spend_usd": 61.0,
+      "qualifying_outcomes": 24,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.54,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 4.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 25
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 39
+      },
+      "outcome_report_ids": [
+        "outcome-report_552"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_308"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_63",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 71.0,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_04",
+        "scope_id": "scope_63",
+        "ad_id": "ad_72",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-10",
+        "reported_on": "2026-05-10",
+        "reason": "The creative names the other market's parlour."
+      },
+      "delivery_ids": [
+        "delivery_277"
+      ],
+      "spend_usd": 69.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 17.86,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_554"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_309"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_63",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 71.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 71.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_278"
+      ],
+      "spend_usd": 68.0,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 21
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 42
+      },
+      "outcome_report_ids": [
+        "outcome-report_556"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_310"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_74",
+      "scope_id": "scope_63",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 71.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 71.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_279"
+      ],
+      "spend_usd": 63.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_558"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_311"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-05-11",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_73",
+      "scope_id": "scope_63",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 71.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 71.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_280"
+      ],
+      "spend_usd": 52.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_560"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_313"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_74",
+      "scope_id": "scope_84",
+      "scope_eligible": false,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_281"
+      ],
+      "spend_usd": 77.0,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 19.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 41
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_562"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_314"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_73",
+      "scope_id": "scope_84",
+      "scope_eligible": false,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_282"
+      ],
+      "spend_usd": 70.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 3.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 31
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_564"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_315"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_84",
+      "scope_eligible": false,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_283"
+      ],
+      "spend_usd": 54.0,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 3.57,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 53
+      },
+      "outcome_report_ids": [
+        "outcome-report_566"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_316"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_84",
+      "scope_eligible": false,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_284"
+      ],
+      "spend_usd": 75.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_568"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_317"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_114",
+      "scope_eligible": true,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_269"
+      ],
+      "spend_usd": 73.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 18.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": false,
+        "numerator": 5,
+        "denominator": 27
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_538"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_300"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_73",
+      "scope_id": "scope_114",
+      "scope_eligible": true,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_270"
+      ],
+      "spend_usd": 56.0,
+      "qualifying_outcomes": 18,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 5.26,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 19
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 40
+      },
+      "outcome_report_ids": [
+        "outcome-report_540"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_301"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_114",
+      "scope_eligible": true,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_02",
+        "scope_id": "scope_114",
+        "ad_id": "ad_71",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-10",
+        "reported_on": "2026-05-10",
+        "reason": "The creative names the other market's parlour."
+      },
+      "delivery_ids": [
+        "delivery_271"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 33
+      },
+      "outcome_report_ids": [
+        "outcome-report_542"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_302"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-05-11",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_74",
+      "scope_id": "scope_114",
+      "scope_eligible": true,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": 69.0,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_03",
+        "scope_id": "scope_114",
+        "ad_id": "ad_74",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-10",
+        "reported_on": "2026-05-10",
+        "reason": "The creative names the other market's parlour."
+      },
+      "delivery_ids": [
+        "delivery_272"
+      ],
+      "spend_usd": 66.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.08,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "parlour_code_rejection_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_544"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_304"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_73",
+      "scope": {
+        "scope_id": "scope_114"
+      },
+      "allocation_usd": 69
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_63"
+      },
+      "allocation_usd": 59
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 79,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_17",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "allocation_usd": 59
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "spend_usd": 69.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 17.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "spend_usd": 68.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 21
+        }
+      },
+      {
+        "ad_variant_id": "ad_74",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "spend_usd": 63.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 17
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_63"
+        },
+        "spend_usd": 52.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "spend_usd": 73.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 18.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false,
+          "numerator": 5,
+          "denominator": 27
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "spend_usd": 56.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 19
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "spend_usd": 62.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_74",
+        "scope": {
+          "scope_id": "scope_114"
+        },
+        "spend_usd": 66.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "parlour_code_rejection_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_17",
+        "detail": "cost_per_outcome on verified_eligible_in_store_purchase; budget $128, cutoff 2026-05-10, limit parlour_code_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_13",
+        "detail": "Ineligible placement in Parbhani (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_63",
+        "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $71."
+      },
+      {
+        "source_id": "scope_84",
+        "detail": "Ineligible placement in Nashik (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_114",
+        "detail": "Eligible placement in Parbhani (facebook_feed). Spend cap $69."
+      },
+      {
+        "source_id": "outcome-report_546",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_73: 33."
+      },
+      {
+        "source_id": "secondary-report_305",
+        "detail": "parlour_code_rejection_rate was 8 of 41 (19.51%)."
+      },
+      {
+        "source_id": "outcome-report_548",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_72: 28."
+      },
+      {
+        "source_id": "secondary-report_306",
+        "detail": "parlour_code_rejection_rate was 1 of 29 (3.45%)."
+      },
+      {
+        "source_id": "outcome-report_550",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_74: 25."
+      },
+      {
+        "source_id": "secondary-report_307",
+        "detail": "parlour_code_rejection_rate was 1 of 26 (3.85%)."
+      },
+      {
+        "source_id": "outcome-report_552",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_71: 24."
+      },
+      {
+        "source_id": "secondary-report_308",
+        "detail": "parlour_code_rejection_rate was 1 of 25 (4.0%)."
+      },
+      {
+        "source_id": "outcome-report_554",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_72: 23."
+      },
+      {
+        "source_id": "secondary-report_309",
+        "detail": "parlour_code_rejection_rate was 5 of 28 (17.86%)."
+      },
+      {
+        "source_id": "ad-limit_04",
+        "detail": "Ad limit for (scope_63, ad_72): max_spend=$0.0. The creative names the other market's parlour."
+      },
+      {
+        "source_id": "outcome-report_556",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_71: 20."
+      },
+      {
+        "source_id": "secondary-report_310",
+        "detail": "parlour_code_rejection_rate was 1 of 21 (4.76%)."
+      },
+      {
+        "source_id": "delivery_278",
+        "detail": "ad_71 ran in Nashik on 2026-04-28 and spent $68."
+      },
+      {
+        "source_id": "outcome-report_558",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_74: 16."
+      },
+      {
+        "source_id": "secondary-report_311",
+        "detail": "parlour_code_rejection_rate is pending. Expected 2026-05-11."
+      },
+      {
+        "source_id": "outcome-report_560",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_73: 13."
+      },
+      {
+        "source_id": "secondary-report_313",
+        "detail": "parlour_code_rejection_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "outcome-report_562",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_74: 33."
+      },
+      {
+        "source_id": "secondary-report_314",
+        "detail": "parlour_code_rejection_rate was 8 of 41 (19.51%)."
+      },
+      {
+        "source_id": "outcome-report_564",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_73: 30."
+      },
+      {
+        "source_id": "secondary-report_315",
+        "detail": "parlour_code_rejection_rate was 1 of 31 (3.23%)."
+      },
+      {
+        "source_id": "outcome-report_566",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_72: 27."
+      },
+      {
+        "source_id": "secondary-report_316",
+        "detail": "parlour_code_rejection_rate was 1 of 28 (3.57%)."
+      },
+      {
+        "source_id": "outcome-report_568",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_71: 23."
+      },
+      {
+        "source_id": "secondary-report_317",
+        "detail": "parlour_code_rejection_rate was 1 of 24 (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_538",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_72: 22."
+      },
+      {
+        "source_id": "secondary-report_300",
+        "detail": "parlour_code_rejection_rate was 5 of 27 (18.52%)."
+      },
+      {
+        "source_id": "outcome-report_540",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_73: 18."
+      },
+      {
+        "source_id": "secondary-report_301",
+        "detail": "parlour_code_rejection_rate was 1 of 19 (5.26%)."
+      },
+      {
+        "source_id": "delivery_270",
+        "detail": "ad_73 ran in Parbhani on 2026-04-29 and spent $56."
+      },
+      {
+        "source_id": "outcome-report_542",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_71: 17."
+      },
+      {
+        "source_id": "secondary-report_302",
+        "detail": "parlour_code_rejection_rate is pending. Expected 2026-05-11."
+      },
+      {
+        "source_id": "ad-limit_02",
+        "detail": "Ad limit for (scope_114, ad_71): max_spend=$0.0. The creative names the other market's parlour."
+      },
+      {
+        "source_id": "outcome-report_544",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_74: 13."
+      },
+      {
+        "source_id": "secondary-report_304",
+        "detail": "parlour_code_rejection_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "ad-limit_03",
+        "detail": "Ad limit for (scope_114, ad_74): max_spend=$0.0. The creative names the other market's parlour."
+      }
+    ],
+    "rationale": "No creative edit is recommended because all tested ads exceed the 12% parlour code rejection limit, and naming the rival market's location triggers hard stops in both Parbhani and Nashik. The data shows that local parlour purchases are not being verified via receipts for these specific campaigns, resulting in inflated rejection rates regardless of creative wording."
+  }
+}

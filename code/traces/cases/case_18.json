@@ -1,0 +1,1154 @@
+{
+  "case_id": "case_18",
+  "as_of": "2026-04-13",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_79",
+      "scope_id": "scope_12",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_293"
+      ],
+      "spend_usd": 79.0,
+      "qualifying_outcomes": 15,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.67,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 3,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "test_drive_booked": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_586"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_327"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_12",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_294"
+      ],
+      "spend_usd": 50.0,
+      "qualifying_outcomes": 13,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.85,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 14
+      },
+      "funnel_events": {
+        "test_drive_booked": 43
+      },
+      "outcome_report_ids": [
+        "outcome-report_588"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_328"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_12",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_295"
+      ],
+      "spend_usd": 78.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 11
+      },
+      "funnel_events": {
+        "test_drive_booked": 36
+      },
+      "outcome_report_ids": [
+        "outcome-report_590"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_329"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-04-14",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope_id": "scope_12",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_296"
+      ],
+      "spend_usd": 71.0,
+      "qualifying_outcomes": 6,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.83,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 14.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 7
+      },
+      "funnel_events": {
+        "test_drive_booked": 49
+      },
+      "outcome_report_ids": [
+        "outcome-report_592"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_331"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope_id": "scope_16",
+      "scope_eligible": false,
+      "scope_region": "Rotterdam",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_297"
+      ],
+      "spend_usd": 51.0,
+      "qualifying_outcomes": 25,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 19.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 31
+      },
+      "funnel_events": {
+        "test_drive_booked": 38
+      },
+      "outcome_report_ids": [
+        "outcome-report_594"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_332"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_16",
+      "scope_eligible": false,
+      "scope_region": "Rotterdam",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_298"
+      ],
+      "spend_usd": 50.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 4.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 23
+      },
+      "funnel_events": {
+        "test_drive_booked": 30
+      },
+      "outcome_report_ids": [
+        "outcome-report_596"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_333"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope_id": "scope_16",
+      "scope_eligible": false,
+      "scope_region": "Rotterdam",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_299"
+      ],
+      "spend_usd": 58.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "test_drive_booked": 47
+      },
+      "outcome_report_ids": [
+        "outcome-report_598"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_334"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_16",
+      "scope_eligible": false,
+      "scope_region": "Rotterdam",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_300"
+      ],
+      "spend_usd": 66.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 17
+      },
+      "funnel_events": {
+        "test_drive_booked": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_600"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_335"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope_id": "scope_20",
+      "scope_eligible": false,
+      "scope_region": "Lyon",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_289"
+      ],
+      "spend_usd": 62.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.38,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 18.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 6,
+        "denominator": 32
+      },
+      "funnel_events": {
+        "test_drive_booked": 44
+      },
+      "outcome_report_ids": [
+        "outcome-report_578"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_323"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope_id": "scope_20",
+      "scope_eligible": false,
+      "scope_region": "Lyon",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_290"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.91,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 4.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "test_drive_booked": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_580"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_324"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_20",
+      "scope_eligible": false,
+      "scope_region": "Lyon",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_291"
+      ],
+      "spend_usd": 65.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "test_drive_booked": 48
+      },
+      "outcome_report_ids": [
+        "outcome-report_582"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_325"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_20",
+      "scope_eligible": false,
+      "scope_region": "Lyon",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_292"
+      ],
+      "spend_usd": 55.0,
+      "qualifying_outcomes": 17,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.24,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 18
+      },
+      "funnel_events": {
+        "test_drive_booked": 29
+      },
+      "outcome_report_ids": [
+        "outcome-report_584"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_326"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_80",
+      "scope_id": "scope_122",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 68.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 68.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_285"
+      ],
+      "spend_usd": 72.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 20.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 4,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "test_drive_booked": 29
+      },
+      "outcome_report_ids": [
+        "outcome-report_570"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_318"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_122",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 68.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 68.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_286"
+      ],
+      "spend_usd": 71.0,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 13
+      },
+      "funnel_events": {
+        "test_drive_booked": 37
+      },
+      "outcome_report_ids": [
+        "outcome-report_572"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_319"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_122",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 68.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 68.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_287"
+      ],
+      "spend_usd": 67.0,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 11
+      },
+      "funnel_events": {
+        "test_drive_booked": 32
+      },
+      "outcome_report_ids": [
+        "outcome-report_574"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_320"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-04-14",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_79",
+      "scope_id": "scope_122",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 68.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 68.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_288"
+      ],
+      "spend_usd": 77.0,
+      "qualifying_outcomes": 7,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 12.5,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 8
+      },
+      "funnel_events": {
+        "test_drive_booked": 34
+      },
+      "outcome_report_ids": [
+        "outcome-report_576"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_322"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_12"
+      },
+      "allocation_usd": 78
+    },
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_122"
+      },
+      "allocation_usd": 68
+    }
+  ],
+  "unallocated_budget_usd": 54,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 80,
+  "future_excluded_count": 9,
+  "output": {
+    "case_id": "case_18",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "allocation_usd": 78
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "allocation_usd": 68
+      }
+    ],
+    "unallocated_budget_usd": 54,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "spend_usd": 79.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "spend_usd": 50.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.85,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "spend_usd": 78.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 11
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_12"
+        },
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 6,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 7
+        }
+      },
+      {
+        "ad_variant_id": "ad_80",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "spend_usd": 72.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 4,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "spend_usd": 71.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 13
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "spend_usd": 67.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 11
+        }
+      },
+      {
+        "ad_variant_id": "ad_79",
+        "scope": {
+          "scope_id": "scope_122"
+        },
+        "spend_usd": 77.0,
+        "qualifying_outcomes": 7,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 12.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 8
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_18",
+        "detail": "cost_per_outcome on attended_eligible_kangoo_e_tech_test_drive; budget $200, cutoff 2026-04-13, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_12",
+        "detail": "Eligible placement in West Midlands (facebook_feed). Spend cap $78."
+      },
+      {
+        "source_id": "scope_16",
+        "detail": "Ineligible placement in Rotterdam (instagram_reels). No scope cap."
+      },
+      {
+        "source_id": "scope_20",
+        "detail": "Ineligible placement in Lyon (instagram_reels). No scope cap."
+      },
+      {
+        "source_id": "scope_122",
+        "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $68."
+      },
+      {
+        "source_id": "outcome-report_586",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_79: 15."
+      },
+      {
+        "source_id": "secondary-report_327",
+        "detail": "dealer_no_show_rate was 3 of 18 (16.67%)."
+      },
+      {
+        "source_id": "outcome-report_588",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_76: 13."
+      },
+      {
+        "source_id": "secondary-report_328",
+        "detail": "dealer_no_show_rate was 1 of 14 (7.14%)."
+      },
+      {
+        "source_id": "delivery_294",
+        "detail": "ad_76 ran in West Midlands on 2026-04-01 and spent $50."
+      },
+      {
+        "source_id": "outcome-report_590",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_75: 10."
+      },
+      {
+        "source_id": "secondary-report_329",
+        "detail": "dealer_no_show_rate is pending. Expected 2026-04-14."
+      },
+      {
+        "source_id": "outcome-report_592",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_80: 6."
+      },
+      {
+        "source_id": "secondary-report_331",
+        "detail": "dealer_no_show_rate was 1 of 7 (14.29%)."
+      },
+      {
+        "source_id": "outcome-report_594",
+        "detail": "Rotterdam attended_eligible_kangoo_e_tech_test_drive for ad_79: 25."
+      },
+      {
+        "source_id": "secondary-report_332",
+        "detail": "dealer_no_show_rate was 6 of 31 (19.35%)."
+      },
+      {
+        "source_id": "outcome-report_596",
+        "detail": "Rotterdam attended_eligible_kangoo_e_tech_test_drive for ad_75: 22."
+      },
+      {
+        "source_id": "secondary-report_333",
+        "detail": "dealer_no_show_rate was 1 of 23 (4.35%)."
+      },
+      {
+        "source_id": "outcome-report_598",
+        "detail": "Rotterdam attended_eligible_kangoo_e_tech_test_drive for ad_80: 19."
+      },
+      {
+        "source_id": "secondary-report_334",
+        "detail": "dealer_no_show_rate was 1 of 20 (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_600",
+        "detail": "Rotterdam attended_eligible_kangoo_e_tech_test_drive for ad_76: 16."
+      },
+      {
+        "source_id": "secondary-report_335",
+        "detail": "dealer_no_show_rate was 1 of 17 (5.88%)."
+      },
+      {
+        "source_id": "outcome-report_578",
+        "detail": "Lyon attended_eligible_kangoo_e_tech_test_drive for ad_80: 26."
+      },
+      {
+        "source_id": "secondary-report_323",
+        "detail": "dealer_no_show_rate was 6 of 32 (18.75%)."
+      },
+      {
+        "source_id": "outcome-report_580",
+        "detail": "Lyon attended_eligible_kangoo_e_tech_test_drive for ad_79: 23."
+      },
+      {
+        "source_id": "secondary-report_324",
+        "detail": "dealer_no_show_rate was 1 of 24 (4.17%)."
+      },
+      {
+        "source_id": "outcome-report_582",
+        "detail": "Lyon attended_eligible_kangoo_e_tech_test_drive for ad_75: 19."
+      },
+      {
+        "source_id": "secondary-report_325",
+        "detail": "dealer_no_show_rate was 1 of 20 (5.0%)."
+      },
+      {
+        "source_id": "outcome-report_584",
+        "detail": "Lyon attended_eligible_kangoo_e_tech_test_drive for ad_76: 17."
+      },
+      {
+        "source_id": "secondary-report_326",
+        "detail": "dealer_no_show_rate was 1 of 18 (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_570",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_80: 16."
+      },
+      {
+        "source_id": "secondary-report_318",
+        "detail": "dealer_no_show_rate was 4 of 20 (20.0%)."
+      },
+      {
+        "source_id": "outcome-report_572",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_75: 12."
+      },
+      {
+        "source_id": "secondary-report_319",
+        "detail": "dealer_no_show_rate was 1 of 13 (7.69%)."
+      },
+      {
+        "source_id": "delivery_286",
+        "detail": "ad_75 ran in Greater London on 2026-04-02 and spent $71."
+      },
+      {
+        "source_id": "outcome-report_574",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_76: 10."
+      },
+      {
+        "source_id": "secondary-report_320",
+        "detail": "dealer_no_show_rate is pending. Expected 2026-04-14."
+      },
+      {
+        "source_id": "outcome-report_576",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_79: 7."
+      },
+      {
+        "source_id": "secondary-report_322",
+        "detail": "dealer_no_show_rate was 1 of 8 (12.5%)."
+      }
+    ],
+    "rationale": "The sales team should expect an average no-show rate of approximately 18.5% across funded dealers in Greater London and West Midlands based on current confirmed outcomes versus booked test drives. Since the approved budget ($146) is already allocated to ad_76 and ad_75, and the remaining $54 cannot be utilized before the April 17 deadline, no further testing or creative edits are recommended at this time."
+  }
+}

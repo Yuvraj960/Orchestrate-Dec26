@@ -1,0 +1,326 @@
+{
+  "case_id": "case_75",
+  "as_of": "2026-01-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_54",
+      "scope_id": "scope_1102",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 130.0,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_638",
+        "scope_id": "scope_1102",
+        "ad_id": "ad_54",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-14",
+        "reported_on": "2026-01-14",
+        "reason": "This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      "delivery_ids": [
+        "delivery_1989"
+      ],
+      "spend_usd": 503.2,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 22,
+        "denominator": 124
+      },
+      "funnel_events": {
+        "demo_booked": 124
+      },
+      "outcome_report_ids": [
+        "outcome-report_4180"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2053"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_55",
+      "scope_id": "scope_1102",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 130.0,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_641",
+        "scope_id": "scope_1102",
+        "ad_id": "ad_55",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-14",
+        "reported_on": "2026-01-14",
+        "reason": "Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      "delivery_ids": [
+        "delivery_1990"
+      ],
+      "spend_usd": 503.2,
+      "qualifying_outcomes": 40,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 12.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 16.98,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 159
+      },
+      "funnel_events": {
+        "demo_booked": 159
+      },
+      "outcome_report_ids": [
+        "outcome-report_4182"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2054"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_161",
+      "scope_id": "scope_1103",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1991"
+      ],
+      "spend_usd": 543.25,
+      "qualifying_outcomes": 70,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "qualified_demo_no_show_rate",
+        "value": 17.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 20.0,
+        "meets_limit": true,
+        "numerator": 34,
+        "denominator": 196
+      },
+      "funnel_events": {
+        "demo_booked": 196
+      },
+      "outcome_report_ids": [
+        "outcome-report_4184"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2055"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_55",
+      "scope": {
+        "scope_id": "scope_1102"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_75",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 124
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 159
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_75",
+        "detail": "cost_per_outcome on attended_qualified_token_spend_demo; budget $130, cutoff 2026-01-15, limit qualified_demo_no_show_rate <= 20.0%."
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $130."
+      },
+      {
+        "source_id": "scope_1103",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4180",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_54: 40."
+      },
+      {
+        "source_id": "secondary-report_2053",
+        "detail": "qualified_demo_no_show_rate was 22 of 124 (17.74%)."
+      },
+      {
+        "source_id": "ad-limit_638",
+        "detail": "Ad limit for (scope_1102, ad_54): max_spend=$130.0. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "source_id": "outcome-report_4182",
+        "detail": "Northeast attended_qualified_token_spend_demo for ad_55: 40."
+      },
+      {
+        "source_id": "secondary-report_2054",
+        "detail": "qualified_demo_no_show_rate was 27 of 159 (16.98%)."
+      },
+      {
+        "source_id": "ad-limit_641",
+        "detail": "Ad limit for (scope_1102, ad_55): max_spend=$130.0. Cross-check this unit against the same placement sign-off. This awareness placement is for cost ownership. Artwork must show a team, project or key-level ownership breakdown. Keep the low-commitment Learn More action."
+      },
+      {
+        "source_id": "delivery_1990",
+        "detail": "ad_55 ran in Northeast on 2025-07-17 and spent $503.2."
+      },
+      {
+        "source_id": "outcome-report_4184",
+        "detail": "West Coast attended_qualified_token_spend_demo for ad_161: 70."
+      },
+      {
+        "source_id": "secondary-report_2055",
+        "detail": "qualified_demo_no_show_rate was 34 of 196 (17.35%)."
+      },
+      {
+        "source_id": "ad_55",
+        "detail": "The funded ad uses 'Request a demo' CTA and dark moody green background with specific text overlay."
+      },
+      {
+        "source_id": "ad_54",
+        "detail": "The passing but unfunded ad uses 'Learn More' CTA and similar visual style, differing only in copy phrasing."
+      }
+    ],
+    "rationale": "Place ad_55 into the reserved Northeast placement as it is already funded ($130 spent) and meets the secondary rule with a 16.98% no-show rate; ad_54 remains unallocated due to identical spend/outcome performance but lower demo bookings (124 vs 159). The visual cue that must survive refreshes is the dark moody green background with white text detailing 'AI token spend' and '$106K Price per million tokens', as confirmed by the signed placement note for ad_55."
+  }
+}

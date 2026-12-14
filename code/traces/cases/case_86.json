@@ -1,0 +1,370 @@
+{
+  "case_id": "case_86",
+  "as_of": "2026-05-07",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_208",
+      "scope_id": "scope_1106",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 160.0,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_867",
+        "scope_id": "scope_1106",
+        "ad_id": "ad_208",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-06",
+        "reported_on": "2026-05-06",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_1995"
+      ],
+      "spend_usd": 791.44,
+      "qualifying_outcomes": 101,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 368
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 368
+      },
+      "outcome_report_ids": [
+        "outcome-report_5250"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2059"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_209",
+      "scope_id": "scope_1106",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 160.0,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_868",
+        "scope_id": "scope_1106",
+        "ad_id": "ad_209",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-06",
+        "reported_on": "2026-05-06",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_1996"
+      ],
+      "spend_usd": 791.44,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 432
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 432
+      },
+      "outcome_report_ids": [
+        "outcome-report_5251"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2060"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_130",
+      "scope_id": "scope_1107",
+      "scope_eligible": false,
+      "scope_region": "Midwest",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1997"
+      ],
+      "spend_usd": 835.44,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.97,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 80,
+        "denominator": 1112
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 1112
+      },
+      "outcome_report_ids": [
+        "outcome-report_4196"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2061"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_208",
+      "scope": {
+        "scope_id": "scope_1106"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 36,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_86",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "video opening",
+        "reference": "00:02-00:03 (woman eating bar)",
+        "proposed_change": "Replace the current train-window hand-hold opening with the woman eating the Creme Bar inside the train car.",
+        "reason": "The highest CTA-per-100 metric segment in the funded arm is 0.84 per 100, occurring at 00:02-00:03 where a woman eats the bar, compared to 0.67 for the current opening.",
+        "source_id": "video-segment_605"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation style (hand-hold vs. woman eating inside train)"
+        ],
+        "held_fixed": [
+          "audience, placement (Northeast), offer, destination, CTA, spend ($791.44 per arm)"
+        ],
+        "finding": "Arm A (ad_208, woman eating) delivered 101 outcomes at $7.84 CPO with 6.52% secondary rate; Arm B (ad_209, hand-hold) delivered 75 outcomes at $10.55 CPO with 7.41% secondary rate. Both arms passed the <=10.0% substitution limit and met caps."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Woman eating Creme Bar inside train car (from ad_208)",
+          "Arm B: Hand holding bar against blurred train window background (from ad_209)"
+        ],
+        "varied": [
+          "opening visual scene"
+        ],
+        "held_fixed": [
+          "audience, placement (Northeast), offer, destination, CTA, spend cap ($160)"
+        ],
+        "decision_rule": "Switch to Arm A if CPO < $8.50 and secondary rate <= 9.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_86",
+        "detail": "cost_per_outcome on retained_order_with_featured_creme_bar; budget $160, cutoff 2026-05-07, limit featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1106",
+        "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $160."
+      },
+      {
+        "source_id": "scope_1107",
+        "detail": "Ineligible placement in Midwest (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5250",
+        "detail": "Northeast retained_order_with_featured_creme_bar for ad_208: 101."
+      },
+      {
+        "source_id": "secondary-report_2059",
+        "detail": "featured_bar_substitution_rate was 24 of 368 (6.52%)."
+      },
+      {
+        "source_id": "ad-limit_867",
+        "detail": "Ad limit for (scope_1106, ad_208): max_spend=$160.0. Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "delivery_1995",
+        "detail": "ad_208 ran in Northeast on 2026-04-24 and spent $791.44."
+      },
+      {
+        "source_id": "outcome-report_5251",
+        "detail": "Northeast retained_order_with_featured_creme_bar for ad_209: 75."
+      },
+      {
+        "source_id": "secondary-report_2060",
+        "detail": "featured_bar_substitution_rate was 32 of 432 (7.41%)."
+      },
+      {
+        "source_id": "ad-limit_868",
+        "detail": "Ad limit for (scope_1106, ad_209): max_spend=$160.0. Signed trafficking handoff for both trial variants in this placement. The commuter-story placement must introduce the bar with the train rider visibly holding it. An isolated pack shot cannot fill this reservation. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "outcome-report_4196",
+        "detail": "Midwest retained_order_with_featured_creme_bar for ad_130: 168."
+      },
+      {
+        "source_id": "secondary-report_2061",
+        "detail": "featured_bar_substitution_rate was 80 of 1112 (7.19%)."
+      },
+      {
+        "source_id": "ab-test_86",
+        "detail": "Completed comparison with 2 arms reported on 2026-05-06."
+      },
+      {
+        "source_id": "ad_208",
+        "detail": "Funded placement with 101 confirmed outcomes and $7.84 CPO."
+      },
+      {
+        "source_id": "video-segment_605",
+        "detail": "Segment at 00:02-00:03 generated 82 CTA clicks per 9,724 starts (0.84/100)."
+      }
+    ],
+    "rationale": "The Northeast partner should launch ad_208 today as it is fully funded ($160 spent) with a lower CPO ($7.84 vs $10.55) and better secondary compliance (6.52% vs 7.41%). To improve performance, edit the opening to match the highest-CTA segment at 00:02-00:03 where a woman eats the bar inside the train. The next test should isolate this visual change against the current hand-hold opening while holding audience and placement fixed."
+  }
+}
