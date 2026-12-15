@@ -1,0 +1,347 @@
+{
+  "case_id": "case_578",
+  "as_of": "2026-10-21",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_632",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1278"
+      ],
+      "spend_usd": 223.68,
+      "qualifying_outcomes": 0,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 564
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 564,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_2688"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1347"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope_id": "scope_632",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 70.0,
+      "effective_cap_usd": 70.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_124",
+        "scope_id": "scope_632",
+        "ad_id": "ad_108",
+        "max_spend_usd": 70.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-20",
+        "reported_on": "2026-10-20",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1279"
+      ],
+      "spend_usd": 265.64,
+      "qualifying_outcomes": 52,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 380
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 380
+      },
+      "outcome_report_ids": [
+        "outcome-report_2686"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1348"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_633",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1280"
+      ],
+      "spend_usd": 111.84,
+      "qualifying_outcomes": 8,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 13.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 204
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 204
+      },
+      "outcome_report_ids": [
+        "outcome-report_2690"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1349"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_108",
+      "scope": {
+        "scope_id": "scope_632"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 70,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 58,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_578",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "spend_usd": 223.68,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 564
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_632"
+        },
+        "spend_usd": 265.64,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "element": "video opening scene and audio transcript",
+        "reference": "Opening: Blue screen with text 'Now that you can build faster' (0.0s-7.0s); Audio: Empty/missing content.",
+        "proposed_change": "Replace the abstract blue screen opening with a direct testimonial hook featuring a person speaking to the camera, similar to ad_107's successful approach.",
+        "reason": "ad_108 has zero confirmed outcomes despite $223.68 spent and 564 checkout starts, whereas ad_107 generated 52 outcomes at $5.11 CPO with the same video body but a human opening.",
+        "source_id": "ad_108"
+      },
+      {
+        "ad_variant_id": "ad_107",
+        "element": "video opening scene and audio transcript",
+        "reference": "Opening: Man in baseball cap speaking directly to camera (0.0s-4.2s); Audio: 'I was testing countless payment systems...'",
+        "proposed_change": "Retain this high-performing human testimonial opening for the next creative revision.",
+        "reason": "This variant achieved 52 confirmed outcomes and passed secondary limits, proving that a direct human hook drives test-mode checkout completion better than abstract visuals.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_107 variant (Human testimonial opening) with 'Sign Up' CTA",
+          "Arm B: ad_108 variant (Abstract blue screen opening) with 'Sign Up' CTA"
+        ],
+        "varied": [
+          "video opening visual and audio hook"
+        ],
+        "held_fixed": [
+          "audience (US Eastern), placement (YouTube Feed), offer (Payment Link test mode), CTA, spend cap ($70 per arm)"
+        ],
+        "decision_rule": "Switch to Arm A if confirmed_outcomes >= 10 within $50 spend; otherwise stop and kill the test."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_578",
+        "detail": "cost_per_outcome on first_completed_assigned_test_mode_checkout; budget $140, cutoff 2026-10-21, limit live_mode_misrouting_rate <= 2.0%."
+      },
+      {
+        "source_id": "scope_632",
+        "detail": "Eligible placement in US Eastern (youtube_in_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_633",
+        "detail": "Ineligible placement in US Pacific (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2688",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_107: 0."
+      },
+      {
+        "source_id": "secondary-report_1347",
+        "detail": "live_mode_misrouting_rate was 0 of 564 (0.0%)."
+      },
+      {
+        "source_id": "outcome-report_2686",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_108: 52."
+      },
+      {
+        "source_id": "secondary-report_1348",
+        "detail": "live_mode_misrouting_rate was 0 of 380 (0.0%)."
+      },
+      {
+        "source_id": "ad-limit_124",
+        "detail": "Ad limit for (scope_632, ad_108): max_spend=$70.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1279",
+        "detail": "ad_108 ran in US Eastern on 2026-10-05 and spent $265.64."
+      },
+      {
+        "source_id": "outcome-report_2690",
+        "detail": "US Pacific first_completed_assigned_test_mode_checkout for ad_107: 8."
+      },
+      {
+        "source_id": "secondary-report_1349",
+        "detail": "live_mode_misrouting_rate was 0 of 204 (0.0%)."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Generated 52 outcomes at $5.11 CPO with 19.58 per $100 spend, proving human opening efficacy."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Zero outcomes despite $223.68 spent and 564 checkout starts, indicating the abstract opening fails to drive conversion."
+      }
+    ],
+    "rationale": "Commit $70 to ad_107 immediately as it is the only variant with confirmed outcomes (52) and a strong CPO ($5.11), while ad_108 failed completely with zero results despite higher spend. The next test should isolate the video opening by comparing ad_107's human testimonial hook against ad_108's abstract visuals, holding all other variables constant to determine if the visual change alone drives conversion."
+  }
+}

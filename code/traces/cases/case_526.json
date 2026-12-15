@@ -1,0 +1,370 @@
+{
+  "case_id": "case_526",
+  "as_of": "2026-10-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope_id": "scope_990",
+      "scope_eligible": true,
+      "scope_region": "Colorado",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_406",
+        "scope_id": "scope_990",
+        "ad_id": "ad_98",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1821"
+      ],
+      "spend_usd": 903.87,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.91,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 66,
+        "denominator": 834
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 834,
+        "planning_deck_credited_outcomes": 154
+      },
+      "outcome_report_ids": [
+        "outcome-report_3826"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1890"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_97",
+      "scope_id": "scope_990",
+      "scope_eligible": true,
+      "scope_region": "Colorado",
+      "scope_max_spend_usd": 65.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_407",
+        "scope_id": "scope_990",
+        "ad_id": "ad_97",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1822"
+      ],
+      "spend_usd": 903.87,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 561
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 561
+      },
+      "outcome_report_ids": [
+        "outcome-report_3828"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1891"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope_id": "scope_991",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": 35.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 35.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1823"
+      ],
+      "spend_usd": 960.41,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.46,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 22,
+        "denominator": 352
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 352
+      },
+      "outcome_report_ids": [
+        "outcome-report_3830"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1892"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_990"
+      },
+      "allocation_usd": 65
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_991"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 30,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 24,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_526",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 834
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 561
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_526",
+        "detail": "cost_per_outcome on fulfilled_first_app_order_from_new_install; budget $130, cutoff 2026-10-15, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Eligible placement in Colorado (facebook_feed). Spend cap $65."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Eligible placement in Texas (facebook_feed). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3826",
+        "detail": "Colorado fulfilled_first_app_order_from_new_install for ad_98: 88."
+      },
+      {
+        "source_id": "secondary-report_1890",
+        "detail": "seven_day_uninstall_rate was 66 of 834 (7.91%)."
+      },
+      {
+        "source_id": "ad-limit_406",
+        "detail": "Ad limit for (scope_990, ad_98): max_spend=$65.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "outcome-report_3828",
+        "detail": "Colorado fulfilled_first_app_order_from_new_install for ad_97: 154."
+      },
+      {
+        "source_id": "secondary-report_1891",
+        "detail": "seven_day_uninstall_rate was 33 of 561 (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_407",
+        "detail": "Ad limit for (scope_990, ad_97): max_spend=$65.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1822",
+        "detail": "ad_97 ran in Colorado on 2026-09-17 and spent $903.87."
+      },
+      {
+        "source_id": "outcome-report_3830",
+        "detail": "Texas fulfilled_first_app_order_from_new_install for ad_98: 55."
+      },
+      {
+        "source_id": "secondary-report_1892",
+        "detail": "seven_day_uninstall_rate was 22 of 352 (6.25%)."
+      },
+      {
+        "source_id": "delivery_1823",
+        "detail": "ad_98 ran in Texas on 2026-09-17 and spent $960.41."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "154 confirmed outcomes at $5.87 CPO in Colorado vs 55 outcomes at $17.46 CPO in Texas."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Texas placement shows poor efficiency with high CPO and lower outcome volume despite passing secondary limits."
+      }
+    ],
+    "rationale": "Fund $65 of ad_97 in Colorado, as it delivered 154 confirmed outcomes at a $5.87 CPO compared to ad_98's 55 outcomes at $17.46 CPO in Texas. The remaining $35 budget should be unallocated due to the superior performance of the Colorado placement."
+  }
+}

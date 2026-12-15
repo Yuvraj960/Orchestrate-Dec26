@@ -1,0 +1,335 @@
+{
+  "case_id": "case_513",
+  "as_of": "2026-07-24",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_1323",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_659",
+        "scope_id": "scope_1323",
+        "ad_id": "ad_102",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      "delivery_ids": [
+        "delivery_2295"
+      ],
+      "spend_usd": 736.08,
+      "qualifying_outcomes": 138,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 306
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 306
+      },
+      "outcome_report_ids": [
+        "outcome-report_4821"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2314"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_1323",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_656",
+        "scope_id": "scope_1323",
+        "ad_id": "ad_101",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      "delivery_ids": [
+        "delivery_2296"
+      ],
+      "spend_usd": 736.08,
+      "qualifying_outcomes": 138,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 8.91,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": false,
+        "numerator": 31,
+        "denominator": 348
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 348
+      },
+      "outcome_report_ids": [
+        "outcome-report_4823"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2499"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_106",
+      "scope_id": "scope_1324",
+      "scope_eligible": false,
+      "scope_region": "Orange County",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2297"
+      ],
+      "spend_usd": 874.14,
+      "qualifying_outcomes": 174,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.02,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.47,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 768
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 768
+      },
+      "outcome_report_ids": [
+        "outcome-report_4825"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2316"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope": {
+        "scope_id": "scope_1323"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 39,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_513",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1323"
+        },
+        "spend_usd": 736.08,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 8.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": false,
+          "numerator": 31,
+          "denominator": 348
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "image composition",
+        "reference": "visible_text_ocr: 'silky cap & cocoa dusting'",
+        "proposed_change": "Preserve the dual matcha presentation (green-topped cup with cocoa dusting) as required by the approval note.",
+        "reason": "The funded ad_102 in LA meets the secondary limit (5.88% <= 8.0%) and explicitly shows both matcha presentations, whereas ad_101 failed due to showing only a single-serve oolong.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_513",
+        "detail": "cost_per_outcome on fulfilled_paid_featured_tiramisu_drink_order; budget $135, cutoff 2026-07-24, limit paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1323",
+        "detail": "Eligible placement in Los Angeles (facebook_feed). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1324",
+        "detail": "Ineligible placement in Orange County (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4821",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_102: 138."
+      },
+      {
+        "source_id": "secondary-report_2314",
+        "detail": "paid_pickup_cancellation_rate was 18 of 306 (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_659",
+        "detail": "Ad limit for (scope_1323, ad_102): max_spend=$135.0. Cross-check this unit against the same placement sign-off. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      {
+        "source_id": "delivery_2295",
+        "detail": "ad_102 ran in Los Angeles on 2026-07-09 and spent $736.08."
+      },
+      {
+        "source_id": "outcome-report_4823",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_101: 138."
+      },
+      {
+        "source_id": "secondary-report_2499",
+        "detail": "paid_pickup_cancellation_rate was 31 of 348 (8.91%)."
+      },
+      {
+        "source_id": "ad-limit_656",
+        "detail": "Ad limit for (scope_1323, ad_101): max_spend=$135.0. The current pickup card must show both matcha presentations together, including the green-topped cup. Single-serve oolong artwork is excluded from this placement."
+      },
+      {
+        "source_id": "outcome-report_4825",
+        "detail": "Orange County fulfilled_paid_featured_tiramisu_drink_order for ad_106: 174."
+      },
+      {
+        "source_id": "secondary-report_2316",
+        "detail": "paid_pickup_cancellation_rate was 42 of 768 (5.47%)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Funded in LA with 5.88% cancellation rate and $5.33 CPO; ad_101 failed at 8.91% due to missing dual matcha visuals."
+      },
+      {
+        "source_id": "ad_106",
+        "detail": "Ineligible scope in Orange County with 5.47% cancellation rate but blocked from use."
+      }
+    ],
+    "rationale": "We can reserve $135 today via ad_102 in Los Angeles, which successfully passed the secondary limit at 5.88% cancellations and delivered 138 confirmed outcomes at $5.33 CPO. The creative must preserve the dual matcha presentation (green-topped cup with cocoa dusting) as seen in ad_102; ad_101 failed because it showed only a single-serve oolong, violating the approval requirement."
+  }
+}

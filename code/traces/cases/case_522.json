@@ -1,0 +1,248 @@
+{
+  "case_id": "case_522",
+  "as_of": "2026-09-23",
+  "question_spec": {
+    "min_confirmed_outcomes": 8,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_600",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1227"
+      ],
+      "spend_usd": 81.98,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 6,
+        "denominator": 76
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 76
+      },
+      "outcome_report_ids": [
+        "outcome-report_2570"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1296"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-09-27",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_600",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 62.0,
+      "effective_cap_usd": 62.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_116",
+        "scope_id": "scope_600",
+        "ad_id": "ad_93",
+        "max_spend_usd": 62.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-22",
+        "reported_on": "2026-09-22",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1228"
+      ],
+      "spend_usd": 81.98,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.2,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 52
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 52
+      },
+      "outcome_report_ids": [
+        "outcome-report_2569"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1297"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_93",
+      "scope": {
+        "scope_id": "scope_600"
+      },
+      "allocation_usd": 62
+    }
+  ],
+  "unallocated_budget_usd": 63,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 36,
+  "future_excluded_count": 3,
+  "output": {
+    "case_id": "case_522",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 76
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 52
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_522",
+        "detail": "cost_per_outcome on retained_eligible_air_monarch_iv_order; budget $125, cutoff 2026-09-23, limit eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_600",
+        "detail": "Eligible placement in California (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2570",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_92: pending."
+      },
+      {
+        "source_id": "secondary-report_1296",
+        "detail": "eligible_air_monarch_iv_return_rate was 6 of 76 (7.89%)."
+      },
+      {
+        "source_id": "outcome-report_2569",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_93: 10."
+      },
+      {
+        "source_id": "secondary-report_1297",
+        "detail": "eligible_air_monarch_iv_return_rate was 4 of 52 (7.69%)."
+      },
+      {
+        "source_id": "ad-limit_116",
+        "detail": "Ad limit for (scope_600, ad_93): max_spend=$62.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1228",
+        "detail": "ad_93 ran in California on 2026-09-12 and spent $81.98."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $63 today because ad_93 is pending secondary validation and has not yet generated confirmed outcomes, failing the requirement of at least 8 paid-for, fulfilled, and retained orders before funding unproven options. The only funded placement, ad_93 in California, already hit its $62 cap with 10 confirmed outcomes and a compliant 7.69% return rate, leaving no eligible budget to test new creatives or offers within the current deadline."
+  }
+}

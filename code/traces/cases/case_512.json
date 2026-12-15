@@ -1,0 +1,370 @@
+{
+  "case_id": "case_512",
+  "as_of": "2026-12-17",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_09",
+      "scope_id": "scope_980",
+      "scope_eligible": true,
+      "scope_region": "Twin Cities",
+      "scope_max_spend_usd": 62.0,
+      "effective_ad_cap_usd": 62.0,
+      "effective_cap_usd": 62.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_398",
+        "scope_id": "scope_980",
+        "ad_id": "ad_09",
+        "max_spend_usd": 62.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-16",
+        "reported_on": "2026-12-16",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1809"
+      ],
+      "spend_usd": 1310.68,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 154,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 2.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 747
+      },
+      "funnel_events": {
+        "featured_units_ordered": 747,
+        "planning_deck_credited_outcomes": 238
+      },
+      "outcome_report_ids": [
+        "outcome-report_3800"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1878"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope_id": "scope_980",
+      "scope_eligible": true,
+      "scope_region": "Twin Cities",
+      "scope_max_spend_usd": 62.0,
+      "effective_ad_cap_usd": 62.0,
+      "effective_cap_usd": 62.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_399",
+        "scope_id": "scope_980",
+        "ad_id": "ad_11",
+        "max_spend_usd": 62.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-16",
+        "reported_on": "2026-12-16",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1810"
+      ],
+      "spend_usd": 1310.68,
+      "qualifying_outcomes": 238,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 238,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 864
+      },
+      "funnel_events": {
+        "featured_units_ordered": 864
+      },
+      "outcome_report_ids": [
+        "outcome-report_3802"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1879"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope_id": "scope_981",
+      "scope_eligible": true,
+      "scope_region": "Chicago",
+      "scope_max_spend_usd": 35.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 35.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1811"
+      ],
+      "spend_usd": 1392.58,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 112,
+        "unit": "count",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "late_gift_fulfillment_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 812
+      },
+      "funnel_events": {
+        "featured_units_ordered": 812
+      },
+      "outcome_report_ids": [
+        "outcome-report_3804"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1880"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_980"
+      },
+      "allocation_usd": 62
+    },
+    {
+      "ad_variant_id": "ad_11",
+      "scope": {
+        "scope_id": "scope_981"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 28,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 44,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_512",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 747
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 238,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 864
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "spend_usd": 1392.58,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 112,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 812
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_512",
+        "detail": "max_confirmed_outcomes on net_fulfilled_featured_apple_unit; budget $125, cutoff 2026-12-17, limit late_gift_fulfillment_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_980",
+        "detail": "Eligible placement in Twin Cities (instagram_stories). Spend cap $62."
+      },
+      {
+        "source_id": "scope_981",
+        "detail": "Eligible placement in Chicago (instagram_stories). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3800",
+        "detail": "Twin Cities net_fulfilled_featured_apple_unit for ad_09: 154."
+      },
+      {
+        "source_id": "secondary-report_1878",
+        "detail": "late_gift_fulfillment_rate was 18 of 747 (2.41%)."
+      },
+      {
+        "source_id": "ad-limit_398",
+        "detail": "Ad limit for (scope_980, ad_09): max_spend=$62.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "outcome-report_3802",
+        "detail": "Twin Cities net_fulfilled_featured_apple_unit for ad_11: 238."
+      },
+      {
+        "source_id": "secondary-report_1879",
+        "detail": "late_gift_fulfillment_rate was 32 of 864 (3.7%)."
+      },
+      {
+        "source_id": "ad-limit_399",
+        "detail": "Ad limit for (scope_980, ad_11): max_spend=$62.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1810",
+        "detail": "ad_11 ran in Twin Cities on 2026-12-05 and spent $1310.68."
+      },
+      {
+        "source_id": "outcome-report_3804",
+        "detail": "Chicago net_fulfilled_featured_apple_unit for ad_11: 112."
+      },
+      {
+        "source_id": "secondary-report_1880",
+        "detail": "late_gift_fulfillment_rate was 28 of 812 (3.45%)."
+      },
+      {
+        "source_id": "delivery_1811",
+        "detail": "ad_11 ran in Chicago on 2026-12-05 and spent $1392.58."
+      },
+      {
+        "source_id": "ad_11",
+        "detail": "Funded in Twin Cities with 238 confirmed outcomes and 3.7% secondary fulfillment rate."
+      },
+      {
+        "source_id": "ad_09",
+        "detail": "Passed secondary limit (2.41%) but remains unallocated despite 154 confirmed outcomes."
+      }
+    ],
+    "rationale": "Fund ad_11 (AirPods Max) in Twin Cities and Chicago at their full caps ($62 and $35 respectively), totaling $97, as it is the only version currently funded with verified fulfilled units. Both placements passed secondary limits, but ad_09 remains unallocated despite passing its own metrics, indicating a strategic or approval-based distinction rather than performance disparity."
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "case_id": "case_543",
+  "as_of": "2026-11-20",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_1003",
+      "scope_eligible": true,
+      "scope_region": "Hyderabad",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1841"
+      ],
+      "spend_usd": 761.2,
+      "qualifying_outcomes": 152,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.01,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 976
+      },
+      "funnel_events": {
+        "first_app_order_started": 976
+      },
+      "outcome_report_ids": [
+        "outcome-report_3870"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1910"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope_id": "scope_1003",
+      "scope_eligible": true,
+      "scope_region": "Hyderabad",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1842"
+      ],
+      "spend_usd": 761.2,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 39,
+        "denominator": 533
+      },
+      "funnel_events": {
+        "first_app_order_started": 533
+      },
+      "outcome_report_ids": [
+        "outcome-report_3872"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1911"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_1004",
+      "scope_eligible": false,
+      "scope_region": "Hyderabad",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1843"
+      ],
+      "spend_usd": 761.2,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 6.9,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 464
+      },
+      "funnel_events": {
+        "first_app_order_started": 464
+      },
+      "outcome_report_ids": [
+        "outcome-report_3874"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1912"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope_id": "scope_1004",
+      "scope_eligible": false,
+      "scope_region": "Hyderabad",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1844"
+      ],
+      "spend_usd": 761.2,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.14,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.73,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 90,
+        "denominator": 1164
+      },
+      "funnel_events": {
+        "first_app_order_started": 1164
+      },
+      "outcome_report_ids": [
+        "outcome-report_3876"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1913"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_85",
+      "scope_id": "scope_1005",
+      "scope_eligible": false,
+      "scope_region": "Pune",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1845"
+      ],
+      "spend_usd": 2029.84,
+      "qualifying_outcomes": 176,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.53,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 7.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 112,
+        "denominator": 1488
+      },
+      "funnel_events": {
+        "first_app_order_started": 1488
+      },
+      "outcome_report_ids": [
+        "outcome-report_3878"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1914"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_86",
+      "scope_id": "scope_1005",
+      "scope_eligible": false,
+      "scope_region": "Pune",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1846"
+      ],
+      "spend_usd": 1437.84,
+      "qualifying_outcomes": 248,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.8,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_order_delivery_failure_rate",
+        "value": 8.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 592
+      },
+      "funnel_events": {
+        "first_app_order_started": 592
+      },
+      "outcome_report_ids": [
+        "outcome-report_3880"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1915"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_85",
+      "scope": {
+        "scope_id": "scope_1003"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 70,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_543",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 976
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1003"
+        },
+        "spend_usd": 761.2,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 533
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_543",
+        "detail": "cost_per_outcome on first_paid_delivered_eligible_app_order; budget $120, cutoff 2026-11-20, limit first_order_delivery_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1003",
+        "detail": "Eligible placement in Hyderabad (app_acquisition). Spend cap $120."
+      },
+      {
+        "source_id": "scope_1004",
+        "detail": "Ineligible placement in Hyderabad (app_acquisition). No scope cap."
+      },
+      {
+        "source_id": "scope_1005",
+        "detail": "Ineligible placement in Pune (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_3870",
+        "detail": "Hyderabad first_paid_delivered_eligible_app_order for ad_85: 152."
+      },
+      {
+        "source_id": "secondary-report_1910",
+        "detail": "first_order_delivery_failure_rate was 72 of 976 (7.38%)."
+      },
+      {
+        "source_id": "delivery_1841",
+        "detail": "ad_85 ran in Hyderabad on 2026-04-18 and spent $761.2."
+      },
+      {
+        "source_id": "outcome-report_3872",
+        "detail": "Hyderabad first_paid_delivered_eligible_app_order for ad_86: 88."
+      },
+      {
+        "source_id": "secondary-report_1911",
+        "detail": "first_order_delivery_failure_rate was 39 of 533 (7.32%)."
+      },
+      {
+        "source_id": "outcome-report_3874",
+        "detail": "Hyderabad first_paid_delivered_eligible_app_order for ad_85: 80."
+      },
+      {
+        "source_id": "secondary-report_1912",
+        "detail": "first_order_delivery_failure_rate was 32 of 464 (6.9%)."
+      },
+      {
+        "source_id": "outcome-report_3876",
+        "detail": "Hyderabad first_paid_delivered_eligible_app_order for ad_86: 184."
+      },
+      {
+        "source_id": "secondary-report_1913",
+        "detail": "first_order_delivery_failure_rate was 90 of 1164 (7.73%)."
+      },
+      {
+        "source_id": "outcome-report_3878",
+        "detail": "Pune first_paid_delivered_eligible_app_order for ad_85: 176."
+      },
+      {
+        "source_id": "secondary-report_1914",
+        "detail": "first_order_delivery_failure_rate was 112 of 1488 (7.53%)."
+      },
+      {
+        "source_id": "outcome-report_3880",
+        "detail": "Pune first_paid_delivered_eligible_app_order for ad_86: 248."
+      },
+      {
+        "source_id": "secondary-report_1915",
+        "detail": "first_order_delivery_failure_rate was 48 of 592 (8.11%)."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Funded in Hyderabad with $5.01 CPO and 7.38% secondary failure rate."
+      },
+      {
+        "source_id": "ad_86",
+        "detail": "Passing but unfunded in Hyderabad with higher $8.65 CPO and lower volume efficiency."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_85 in Hyderabad, which is the only placement currently funded and meets both the cost-per-outcome objective ($5.01) and secondary rule (7.38% failure rate). While ad_86 also passes the secondary limit in Hyderabad with a lower CPO of $8.65, it remains unfunded; allocating to it would require shifting spend from ad_85, which currently delivers 152 confirmed outcomes for $761.20. The breakdown matters because ad_85's higher cost per outcome is offset by its superior volume efficiency (19.97 per $100 spend) compared to ad_86's 11.56 per $100, making it the more efficient qualified delivery for the remaining budget."
+  }
+}

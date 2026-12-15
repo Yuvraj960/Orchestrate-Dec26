@@ -1,0 +1,318 @@
+{
+  "case_id": "case_520",
+  "as_of": "2026-06-04",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": true,
+    "projected_reservation_mode": true,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_596",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 123.0,
+      "effective_cap_usd": 123.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_724",
+        "scope_id": "scope_596",
+        "ad_id": "ad_13",
+        "max_spend_usd": 123.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $123 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      "delivery_ids": [
+        "delivery_1221"
+      ],
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 91,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 13,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.89,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 63,
+        "denominator": 798
+      },
+      "funnel_events": {
+        "attributed_new_install": 798
+      },
+      "outcome_report_ids": [
+        "outcome-report_2558"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1290"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_12",
+      "scope_id": "scope_596",
+      "scope_eligible": true,
+      "scope_region": "Seattle",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 60.0,
+      "effective_cap_usd": 60.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_722",
+        "scope_id": "scope_596",
+        "ad_id": "ad_12",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-06-03",
+        "reported_on": "2026-06-03",
+        "reason": "Signed indivisible booking for the next flight: $60 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      "delivery_ids": [
+        "delivery_1222"
+      ],
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 119,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 8,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 490
+      },
+      "funnel_events": {
+        "attributed_new_install": 490
+      },
+      "outcome_report_ids": [
+        "outcome-report_2557"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1291"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_13",
+      "scope_id": "scope_597",
+      "scope_eligible": false,
+      "scope_region": "Vancouver",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1223"
+      ],
+      "spend_usd": 811.3,
+      "qualifying_outcomes": 196,
+      "primary": {
+        "name": "max_confirmed_outcomes",
+        "value": 31,
+        "unit": "count",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 616
+      },
+      "funnel_events": {
+        "attributed_new_install": 616
+      },
+      "outcome_report_ids": [
+        "outcome-report_2560"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1292"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_12",
+      "scope": {
+        "scope_id": "scope_596"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 70,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 47,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_520",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 13,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 798
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_596"
+        },
+        "spend_usd": 811.3,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 8,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_520",
+        "detail": "max_confirmed_outcomes on first_fulfilled_attributed_app_order; budget $130, cutoff 2026-06-04, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_596",
+        "detail": "Eligible placement in Seattle (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_597",
+        "detail": "Ineligible placement in Vancouver (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2558",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_13: 91."
+      },
+      {
+        "source_id": "secondary-report_1290",
+        "detail": "seven_day_uninstall_rate was 63 of 798 (7.89%)."
+      },
+      {
+        "source_id": "ad-limit_724",
+        "detail": "Ad limit for (scope_596, ad_13): max_spend=$123.0. Signed indivisible booking for the next flight: $123 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "outcome-report_2557",
+        "detail": "Seattle first_fulfilled_attributed_app_order for ad_12: 119."
+      },
+      {
+        "source_id": "secondary-report_1291",
+        "detail": "seven_day_uninstall_rate was 35 of 490 (7.14%)."
+      },
+      {
+        "source_id": "ad-limit_722",
+        "detail": "Ad limit for (scope_596, ad_12): max_spend=$60.0. Signed indivisible booking for the next flight: $60 total, one market and ad. This is the full block price, not a per-arm test fee. Capacity is already included in the quote. No partial placement."
+      },
+      {
+        "source_id": "delivery_1222",
+        "detail": "ad_12 ran in Seattle on 2026-04-02 and spent $811.3."
+      },
+      {
+        "source_id": "outcome-report_2560",
+        "detail": "Vancouver first_fulfilled_attributed_app_order for ad_13: 196."
+      },
+      {
+        "source_id": "secondary-report_1292",
+        "detail": "seven_day_uninstall_rate was 42 of 616 (6.82%)."
+      }
+    ],
+    "rationale": "We funded $60 for ad_12 in Seattle, which delivered 119 confirmed outcomes with a 7.14% uninstall rate (35/490 installs), well under the 10% limit. Based on historical spend of $811.3 generating 119 outcomes, the projected count for the full $60 block is approximately 9 first paid, fulfilled orders (calculated as floor(60 / 811.3 * 119))."
+  }
+}

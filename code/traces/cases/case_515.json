@@ -1,0 +1,313 @@
+{
+  "case_id": "case_515",
+  "as_of": "2026-05-19",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_72",
+          "ad_71"
+        ],
+        "cap_usd": 150.0,
+        "effective_on": "2026-05-18",
+        "published_on": "2026-05-18"
+      }
+    ],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_1437",
+      "scope_eligible": true,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 85.0,
+      "effective_cap_usd": 85.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_598",
+        "scope_id": "scope_1437",
+        "ad_id": "ad_72",
+        "max_spend_usd": 85.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-18",
+        "reported_on": "2026-05-18",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2445"
+      ],
+      "spend_usd": 531.88,
+      "qualifying_outcomes": 104,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.11,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 300
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 300
+      },
+      "outcome_report_ids": [
+        "outcome-report_5126"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2456"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_1438",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_599",
+        "scope_id": "scope_1438",
+        "ad_id": "ad_71",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-18",
+        "reported_on": "2026-05-18",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2446"
+      ],
+      "spend_usd": 531.88,
+      "qualifying_outcomes": 80,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.09,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 132
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 132
+      },
+      "outcome_report_ids": [
+        "outcome-report_5128"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2457"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_72",
+      "scope": {
+        "scope_id": "scope_1437"
+      },
+      "allocation_usd": 85
+    },
+    {
+      "ad_variant_id": "ad_71",
+      "scope": {
+        "scope_id": "scope_1438"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 21,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_515",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 132
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_72 copy showing 'Amul Parlour near you' with the specific Parbhani address visible.",
+          "Arm B: Modified ad_72 copy explicitly stating 'The correct parlour name is Vidya Nagar' at the top to reduce location confusion."
+        ],
+        "varied": [
+          "Primary copy clarity regarding the specific parlour name"
+        ],
+        "held_fixed": [
+          "Audience (Parbhani, scope_1437)",
+          "Placement (Google Display)",
+          "Offer (Receipt-verified eligible in-store purchases)",
+          "CTA ('Learn more')",
+          "Spend cap ($85)"
+        ],
+        "decision_rule": "Switch to Arm B if Arm A's invalid_campaign_code_rate exceeds 10.0% or fails the secondary limit, while maintaining a CPO under $7.00."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_515",
+        "detail": "cost_per_outcome on verified_eligible_in_store_purchase; budget $150, cutoff 2026-05-19, limit invalid_campaign_code_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1437",
+        "detail": "Eligible placement in Parbhani (google_display). No scope cap."
+      },
+      {
+        "source_id": "scope_1438",
+        "detail": "Eligible placement in Nashik (google_display). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_5126",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_72: 104."
+      },
+      {
+        "source_id": "secondary-report_2456",
+        "detail": "invalid_campaign_code_rate was 24 of 300 (8.0%)."
+      },
+      {
+        "source_id": "ad-limit_598",
+        "detail": "Ad limit for (scope_1437, ad_72): max_spend=$85.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2445",
+        "detail": "ad_72 ran in Parbhani on 2026-05-05 and spent $531.88."
+      },
+      {
+        "source_id": "outcome-report_5128",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_71: 80."
+      },
+      {
+        "source_id": "secondary-report_2457",
+        "detail": "invalid_campaign_code_rate was 12 of 132 (9.09%)."
+      },
+      {
+        "source_id": "ad-limit_599",
+        "detail": "Ad limit for (scope_1438, ad_71): max_spend=$65.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2446",
+        "detail": "ad_71 ran in Nashik on 2026-05-05 and spent $531.88."
+      }
+    ],
+    "rationale": "With $0 unallocated budget and both ad_72 and ad_71 fully funded against their caps, no additional dollars can be added to next week's budget for receipt-verified purchases. To test if showing the correct parlour name reduces location errors, propose a new A/B test on ad_72 in Parbhani where Arm B explicitly names 'Vidya Nagar' versus Arm A's current generic phrasing, holding audience and placement fixed. The decision rule is to switch to Arm B only if Arm A's invalid_campaign_code_rate exceeds 10.0% or fails the secondary limit."
+  }
+}

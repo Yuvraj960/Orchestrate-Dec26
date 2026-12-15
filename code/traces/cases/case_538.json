@@ -1,0 +1,513 @@
+{
+  "case_id": "case_538",
+  "as_of": "2026-12-12",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_998",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1832"
+      ],
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 136,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.93,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 549
+      },
+      "funnel_events": {
+        "gift_claim_started": 549
+      },
+      "outcome_report_ids": [
+        "outcome-report_3851"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1901"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_998",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1833"
+      ],
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 72,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.41,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 3.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 232
+      },
+      "funnel_events": {
+        "gift_claim_started": 232
+      },
+      "outcome_report_ids": [
+        "outcome-report_3853"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1902"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_999",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1834"
+      ],
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 712
+      },
+      "funnel_events": {
+        "gift_claim_started": 712
+      },
+      "outcome_report_ids": [
+        "outcome-report_3855"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1903"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_999",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1835"
+      ],
+      "spend_usd": 533.84,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 3.51,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 456
+      },
+      "funnel_events": {
+        "gift_claim_started": 456
+      },
+      "outcome_report_ids": [
+        "outcome-report_3857"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1904"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_1000",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1836"
+      ],
+      "spend_usd": 1423.6,
+      "qualifying_outcomes": 160,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 512
+      },
+      "funnel_events": {
+        "gift_claim_started": 512
+      },
+      "outcome_report_ids": [
+        "outcome-report_3859"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1905"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_1000",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1837"
+      ],
+      "spend_usd": 1008.32,
+      "qualifying_outcomes": 232,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 640
+      },
+      "funnel_events": {
+        "gift_claim_started": 640
+      },
+      "outcome_report_ids": [
+        "outcome-report_3861"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1906"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_999"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 55,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_538",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 549
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_998"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 232
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 712
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_999"
+        },
+        "spend_usd": 533.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 3.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 456
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_538",
+        "detail": "cost_per_outcome on confirmed_eligible_gift_claim; budget $135, cutoff 2026-12-12, limit rejected_eligible_area_claim_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_998",
+        "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $0."
+      },
+      {
+        "source_id": "scope_999",
+        "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1000",
+        "detail": "Ineligible placement in West Midlands (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_3851",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: 136."
+      },
+      {
+        "source_id": "secondary-report_1901",
+        "detail": "rejected_eligible_area_claim_rate was 27 of 549 (4.92%)."
+      },
+      {
+        "source_id": "outcome-report_3853",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 72."
+      },
+      {
+        "source_id": "secondary-report_1902",
+        "detail": "rejected_eligible_area_claim_rate was 8 of 232 (3.45%)."
+      },
+      {
+        "source_id": "outcome-report_3855",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: 64."
+      },
+      {
+        "source_id": "secondary-report_1903",
+        "detail": "rejected_eligible_area_claim_rate was 40 of 712 (5.62%)."
+      },
+      {
+        "source_id": "outcome-report_3857",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 168."
+      },
+      {
+        "source_id": "secondary-report_1904",
+        "detail": "rejected_eligible_area_claim_rate was 16 of 456 (3.51%)."
+      },
+      {
+        "source_id": "delivery_1835",
+        "detail": "ad_23 ran in Greater London on 2026-11-24 and spent $533.84."
+      },
+      {
+        "source_id": "outcome-report_3859",
+        "detail": "West Midlands confirmed_eligible_gift_claim for ad_21: 160."
+      },
+      {
+        "source_id": "secondary-report_1905",
+        "detail": "rejected_eligible_area_claim_rate was 24 of 512 (4.69%)."
+      },
+      {
+        "source_id": "outcome-report_3861",
+        "detail": "West Midlands confirmed_eligible_gift_claim for ad_23: 232."
+      },
+      {
+        "source_id": "secondary-report_1906",
+        "detail": "rejected_eligible_area_claim_rate was 32 of 640 (5.0%)."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Delivered $135 with 168 confirmed outcomes at $3.18 CPO and 3.51% secondary claim rate."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Passing not funded in Greater London (scope_998) delivered 136 outcomes at $3.93 CPO with 4.92% secondary rate."
+      }
+    ],
+    "rationale": "The next spend should be backed by ad_23 in Greater London (scope_999), which is the only funded placement delivering confirmed free-gift claims at the lowest cost per outcome ($3.18) and highest efficiency (31.47 claims per $100). While ad_21 in the same region passed its secondary limit with a higher CPO ($3.93), it remains unallocated; however, ad_23 is currently fully funded at the $135 cap with zero unallocated budget remaining. The breakdown of confirmed outcomes versus secondary claim rate confirms that ad_23 maximizes qualified delivery efficiency within the current budget constraints."
+  }
+}

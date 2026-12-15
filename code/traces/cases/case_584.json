@@ -1,0 +1,364 @@
+{
+  "case_id": "case_584",
+  "as_of": "2026-03-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_1033",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 80.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_456",
+        "scope_id": "scope_1033",
+        "ad_id": "ad_41",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-24",
+        "reported_on": "2026-03-24",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1882"
+      ],
+      "spend_usd": 948.09,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.77,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 595
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 595,
+        "planning_deck_credited_outcomes": 154
+      },
+      "outcome_report_ids": [
+        "outcome-report_3957"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1951"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_1033",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 80.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_457",
+        "scope_id": "scope_1033",
+        "ad_id": "ad_42",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-24",
+        "reported_on": "2026-03-24",
+        "reason": "Placement approval for this variant and segment."
+      },
+      "delivery_ids": [
+        "delivery_1883"
+      ],
+      "spend_usd": 948.09,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.16,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 6.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 43,
+        "denominator": 688
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 688
+      },
+      "outcome_report_ids": [
+        "outcome-report_3959"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1952"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_1034",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": 35.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 35.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1884"
+      ],
+      "spend_usd": 1007.38,
+      "qualifying_outcomes": 55,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 18.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.25,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 483
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 483
+      },
+      "outcome_report_ids": [
+        "outcome-report_3961"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1953"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1033"
+      },
+      "allocation_usd": 80
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_1034"
+      },
+      "allocation_usd": 35
+    }
+  ],
+  "unallocated_budget_usd": 45,
+  "test_feasibility": {},
+  "verifier_errors": [
+    "rationale fails to mention funded ad ad_42"
+  ],
+  "repair_attempts": 3,
+  "valid_source_ids_count": 45,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_584",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 45,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "spend_usd": 948.09,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 43,
+          "denominator": 688
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "spend_usd": 1007.38,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 18.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 483
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_584",
+        "detail": "cost_per_outcome on retained_eligible_fold8_switcher_order; budget $160, cutoff 2026-03-25, limit eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1033",
+        "detail": "Eligible placement in California (instagram_feed). Spend cap $80."
+      },
+      {
+        "source_id": "scope_1034",
+        "detail": "Eligible placement in Texas (instagram_feed). Spend cap $35."
+      },
+      {
+        "source_id": "outcome-report_3957",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_41: 88."
+      },
+      {
+        "source_id": "secondary-report_1951",
+        "detail": "eligible_fold8_return_rate was 42 of 595 (7.06%)."
+      },
+      {
+        "source_id": "ad-limit_456",
+        "detail": "Ad limit for (scope_1033, ad_41): max_spend=$80.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "outcome-report_3959",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_42: 154."
+      },
+      {
+        "source_id": "secondary-report_1952",
+        "detail": "eligible_fold8_return_rate was 43 of 688 (6.25%)."
+      },
+      {
+        "source_id": "ad-limit_457",
+        "detail": "Ad limit for (scope_1033, ad_42): max_spend=$80.0. Placement approval for this variant and segment."
+      },
+      {
+        "source_id": "delivery_1883",
+        "detail": "ad_42 ran in California on 2026-03-08 and spent $948.09."
+      },
+      {
+        "source_id": "outcome-report_3961",
+        "detail": "Texas retained_eligible_fold8_switcher_order for ad_42: 55."
+      },
+      {
+        "source_id": "secondary-report_1953",
+        "detail": "eligible_fold8_return_rate was 35 of 483 (7.25%)."
+      },
+      {
+        "source_id": "delivery_1884",
+        "detail": "ad_42 ran in Texas on 2026-03-08 and spent $1007.38."
+      }
+    ],
+    "rationale": "Fund Ad 42 in California for the full $80 cap as it achieved a significantly lower CPO ($6.16) compared to the deck-credited Ad 41 ($10.77) while maintaining a compliant secondary return rate of 6.25%. Allocate the remaining $35 budget to Ad 42 in Texas, which also passed its secondary limit at 7.25% despite higher costs ($18.32 CPO), as it is the only other placement meeting performance criteria."
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "case_id": "case_554",
+  "as_of": "2026-02-06",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_617",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1254"
+      ],
+      "spend_usd": 689.76,
+      "qualifying_outcomes": 96,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.18,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.29,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 63,
+        "denominator": 864
+      },
+      "funnel_events": {
+        "starter_project_created": 864
+      },
+      "outcome_report_ids": [
+        "outcome-report_2633"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1323"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope_id": "scope_617",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1255"
+      ],
+      "spend_usd": 689.76,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 84,
+        "denominator": 1200
+      },
+      "funnel_events": {
+        "starter_project_created": 1200
+      },
+      "outcome_report_ids": [
+        "outcome-report_2632"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1324"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_618",
+      "scope_eligible": false,
+      "scope_region": "Singapore",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1256"
+      ],
+      "spend_usd": 689.76,
+      "qualifying_outcomes": 276,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.58,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 120,
+        "denominator": 1584
+      },
+      "funnel_events": {
+        "starter_project_created": 1584
+      },
+      "outcome_report_ids": [
+        "outcome-report_2635"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1325"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_617"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 25,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_554",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 864
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_617"
+        },
+        "spend_usd": 689.76,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1200
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_554",
+        "detail": "cost_per_outcome on verified_first_published_working_project; budget $145, cutoff 2026-02-06, limit post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_617",
+        "detail": "Eligible placement in Northeast (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_618",
+        "detail": "Ineligible placement in Singapore (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2633",
+        "detail": "Northeast verified_first_published_working_project for ad_113: 96."
+      },
+      {
+        "source_id": "secondary-report_1323",
+        "detail": "post_publish_verification_failure_rate was 63 of 864 (7.29%)."
+      },
+      {
+        "source_id": "outcome-report_2632",
+        "detail": "Northeast verified_first_published_working_project for ad_114: 144."
+      },
+      {
+        "source_id": "secondary-report_1324",
+        "detail": "post_publish_verification_failure_rate was 84 of 1200 (7.0%)."
+      },
+      {
+        "source_id": "delivery_1255",
+        "detail": "ad_114 ran in Northeast on 2025-05-31 and spent $689.76."
+      },
+      {
+        "source_id": "outcome-report_2635",
+        "detail": "Singapore verified_first_published_working_project for ad_113: 276."
+      },
+      {
+        "source_id": "secondary-report_1325",
+        "detail": "post_publish_verification_failure_rate was 120 of 1584 (7.58%)."
+      }
+    ],
+    "rationale": "The $145 budget is fully allocated to ad_114 in the Northeast region, which achieved 144 confirmed outcomes with a 7.0% secondary failure rate (84/1200), well within the 10% limit. The discrepancy between created projects and final results stems from post-publish verification failures rather than creative performance issues, as the funded placement's complement rate of 93.0% indicates high quality among those who passed checks. Since no unallocated budget remains and the secondary rule was met, the next $145 should be directed to a new campaign targeting the same Northeast audience with ad_114's proven workflow verification copy to replicate the successful outcome volume."
+  }
+}

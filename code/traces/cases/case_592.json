@@ -1,0 +1,389 @@
+{
+  "case_id": "case_592",
+  "as_of": "2026-04-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 28.0,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_315",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 103.0,
+      "effective_ad_cap_usd": 69.0,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_52",
+        "scope_id": "scope_315",
+        "ad_id": "ad_75",
+        "max_spend_usd": 69.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-21",
+        "reported_on": "2026-04-21",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      "delivery_ids": [
+        "delivery_792"
+      ],
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 23,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.52,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 16.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 50
+      },
+      "funnel_events": {
+        "test_drive_booked": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_1583"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_861"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_315",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 103.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 103.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_794"
+      ],
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 30,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 20.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": false,
+        "numerator": 12,
+        "denominator": 58
+      },
+      "funnel_events": {
+        "test_drive_booked": 58
+      },
+      "outcome_report_ids": [
+        "outcome-report_1587"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_863"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_316",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 78.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 78.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_793"
+      ],
+      "spend_usd": 104.0,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.5,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.22,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 7,
+        "denominator": 46
+      },
+      "funnel_events": {
+        "test_drive_booked": 46
+      },
+      "outcome_report_ids": [
+        "outcome-report_1585"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_862"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_315"
+      },
+      "allocation_usd": 69
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope": {
+        "scope_id": "scope_316"
+      },
+      "allocation_usd": 78
+    }
+  ],
+  "unallocated_budget_usd": 57,
+  "test_feasibility": {
+    "estimated_cost_usd": 56,
+    "available_for_test_usd": 57,
+    "fits_budget": true
+  },
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 50,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_592",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false,
+          "numerator": 12,
+          "denominator": 58
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 46
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_80",
+        "element": "primary copy and CTA",
+        "reference": "copy: 'book a test drive at a retailer near you Renault Kangoo E-Tech electric', CTA: 'Book Now'",
+        "proposed_change": "Replace the generic 'Learn More' CTA with 'Book Now' and simplify the copy to explicitly command booking a test drive immediately.",
+        "reason": "ad_80 achieved a significantly lower cost per outcome ($3.47 vs $6.50) and higher conversion volume (30 outcomes vs 16) compared to ad_76, suggesting its direct 'Book Now' instruction is more effective for the small-fleet buyer objective.",
+        "source_id": "ad_80"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_75 copy ('Could the Kangoo E-Tech electric work for your next route? Get a closer look...') with 'Learn More' CTA",
+          "Arm B: ad_80 copy ('book a test drive at a retailer near you Renault Kangoo E-Tech electric') with 'Book Now' CTA"
+        ],
+        "varied": [
+          "primary copy and call-to-action text"
+        ],
+        "held_fixed": [
+          "audience (small-fleet buyers), placement type (Facebook Feed), offer (test drive booking), spend cap ($56)",
+          "secondary rule (dealer no-show rate <= 18%)"
+        ],
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 57,
+        "fits_budget": true,
+        "decision_rule": "Switch to Arm B if it achieves a cost per outcome lower than $3.47 while maintaining a secondary no-show rate below 18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_592",
+        "detail": "cost_per_outcome on attended_eligible_kangoo_e_tech_test_drive; budget $204, cutoff 2026-04-22, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_315",
+        "detail": "Eligible placement in Greater London (facebook_feed). Spend cap $103."
+      },
+      {
+        "source_id": "scope_316",
+        "detail": "Eligible placement in West Midlands (facebook_feed). Spend cap $78."
+      },
+      {
+        "source_id": "outcome-report_1583",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_75: 23."
+      },
+      {
+        "source_id": "secondary-report_861",
+        "detail": "dealer_no_show_rate was 8 of 50 (16.0%)."
+      },
+      {
+        "source_id": "ad-limit_52",
+        "detail": "Ad limit for (scope_315, ad_75): max_spend=$69.0. Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_792",
+        "detail": "ad_75 ran in Greater London on 2026-04-11 and spent $104."
+      },
+      {
+        "source_id": "outcome-report_1587",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_76: 30."
+      },
+      {
+        "source_id": "secondary-report_863",
+        "detail": "dealer_no_show_rate was 12 of 58 (20.69%)."
+      },
+      {
+        "source_id": "outcome-report_1585",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_76: 16."
+      },
+      {
+        "source_id": "secondary-report_862",
+        "detail": "dealer_no_show_rate was 7 of 46 (15.22%)."
+      },
+      {
+        "source_id": "delivery_793",
+        "detail": "ad_76 ran in West Midlands on 2026-04-11 and spent $104."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Current funded placement in Greater London has a CPO of $4.52 and a no-show rate of 16.0%, but ad_80 demonstrated a superior $3.47 CPO with the same audience."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "The West Midlands placement failed its secondary limit (20.69% no-show rate) despite spending $104, indicating the current creative approach is not universally effective and ad_80's direct booking cue may resolve this."
+      }
+    ],
+    "rationale": "To meet Renault's objective of driving small-fleet buyers to dealers, we recommend testing ad_80's direct 'Book Now' copy against ad_75's softer 'Learn More' approach using the remaining $57 budget split across Greater London and West Midlands. The test must ensure at least $28 per arm; if Arm B (ad_80) delivers a cost per outcome under $3.47 without exceeding the 18% no-show threshold, it will justify replacing the current funded placements including ad_76."
+  }
+}

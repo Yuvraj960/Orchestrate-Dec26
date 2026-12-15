@@ -1,0 +1,292 @@
+{
+  "case_id": "case_580",
+  "as_of": "2026-07-05",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_81",
+      "scope_id": "scope_634",
+      "scope_eligible": true,
+      "scope_region": "Atlanta",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1281"
+      ],
+      "spend_usd": 1198.68,
+      "qualifying_outcomes": 204,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.88,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 11.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 121,
+        "denominator": 1100
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 1173
+      },
+      "outcome_report_ids": [
+        "outcome-report_2693"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1350"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_82",
+      "scope_id": "scope_634",
+      "scope_eligible": true,
+      "scope_region": "Atlanta",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1282"
+      ],
+      "spend_usd": 1198.68,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.32,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 96,
+        "denominator": 1200
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 1368
+      },
+      "outcome_report_ids": [
+        "outcome-report_2695"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1351"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_81",
+      "scope_id": "scope_635",
+      "scope_eligible": false,
+      "scope_region": "Chicago",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1283"
+      ],
+      "spend_usd": 1498.32,
+      "qualifying_outcomes": 276,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 9.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 108,
+        "denominator": 1200
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 1536
+      },
+      "outcome_report_ids": [
+        "outcome-report_2697"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1352"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_82",
+      "scope": {
+        "scope_id": "scope_634"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 23,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_580",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 204,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 121,
+          "denominator": 1100
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_634"
+        },
+        "spend_usd": 1198.68,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 96,
+          "denominator": 1200
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_580",
+        "detail": "cost_per_outcome on fulfilled_eligible_first_grocery_order; budget $160, cutoff 2026-07-05, limit substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_634",
+        "detail": "Eligible placement in Atlanta (instagram_reels). Spend cap $160."
+      },
+      {
+        "source_id": "scope_635",
+        "detail": "Ineligible placement in Chicago (instagram_reels). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2693",
+        "detail": "Atlanta fulfilled_eligible_first_grocery_order for ad_81: 204."
+      },
+      {
+        "source_id": "secondary-report_1350",
+        "detail": "substitution_rate was 121 of 1100 (11.0%)."
+      },
+      {
+        "source_id": "outcome-report_2695",
+        "detail": "Atlanta fulfilled_eligible_first_grocery_order for ad_82: 144."
+      },
+      {
+        "source_id": "secondary-report_1351",
+        "detail": "substitution_rate was 96 of 1200 (8.0%)."
+      },
+      {
+        "source_id": "delivery_1282",
+        "detail": "ad_82 ran in Atlanta on 2026-06-22 and spent $1198.68."
+      },
+      {
+        "source_id": "outcome-report_2697",
+        "detail": "Chicago fulfilled_eligible_first_grocery_order for ad_81: 276."
+      },
+      {
+        "source_id": "secondary-report_1352",
+        "detail": "substitution_rate was 108 of 1200 (9.0%)."
+      }
+    ],
+    "rationale": "The client's $160 budget is fully allocated to ad_82 in Atlanta, which generated 144 fulfilled first grocery orders at a cost per outcome of $8.32 while passing the 10% substitution rate cap. No other ads are funded or eligible for this specific objective and region, so no further creative edits or tests can be proposed based on current data."
+  }
+}
