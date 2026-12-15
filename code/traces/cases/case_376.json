@@ -1,0 +1,366 @@
+{
+  "case_id": "case_376",
+  "as_of": "2026-10-23",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_205",
+      "scope_id": "scope_1263",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 140.0,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_843",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_205",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-22",
+        "reported_on": "2026-10-22",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2212"
+      ],
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 46,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.87,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 220
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 220
+      },
+      "outcome_report_ids": [
+        "outcome-report_5242"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2242"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_204",
+      "scope_id": "scope_1263",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 140.0,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_844",
+        "scope_id": "scope_1263",
+        "ad_id": "ad_204",
+        "max_spend_usd": 140.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-22",
+        "reported_on": "2026-10-22",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2213"
+      ],
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 34,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 275
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 275
+      },
+      "outcome_report_ids": [
+        "outcome-report_5243"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2243"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_178",
+      "scope_id": "scope_1264",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2214"
+      ],
+      "spend_usd": 419.7,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.66,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "live_mode_misrouting_rate",
+        "value": 0.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 2.0,
+        "meets_limit": true,
+        "numerator": 0,
+        "denominator": 475
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 475
+      },
+      "outcome_report_ids": [
+        "outcome-report_4653"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2244"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_205",
+      "scope": {
+        "scope_id": "scope_1263"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 68,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_376",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_204",
+        "element": "video opening",
+        "reference": "00:03-00:06 (blue screen with 'Now that you can build faster' text)",
+        "proposed_change": "Replace the abstract blue intro with a direct-to-camera testimonial hook to improve CTA engagement.",
+        "reason": "The video segment from 00:21.9–00:23.4 in ad_204 generated the highest CTA clicks per 100 starts (0.61), driven by the direct address format rather than abstract visuals.",
+        "source_id": "video-segment_580"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA text ('Sign Up' vs 'Learn More') and video presentation style (direct testimonial vs abstract animation)"
+        ],
+        "held_fixed": [
+          "audience, placement (US Eastern LinkedIn Feed), offer, destination, spend ($362.20 per arm)"
+        ],
+        "finding": "Arm B (ad_205, 'Sign Up') outperformed Arm A (ad_204, 'Learn More') with 46 confirmed outcomes vs 34 and a lower CPO of $7.87 vs $10.65; both arms passed the secondary limit (0.0% misrouting) and pooling is valid."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Direct-to-camera testimonial hook ('I was testing countless payment systems...') with 'Sign Up' CTA",
+          "Arm B: Abstract animation intro ('Now that you can build faster') with 'Sign Up' CTA"
+        ],
+        "varied": [
+          "video opening visual style"
+        ],
+        "held_fixed": [
+          "audience, placement (US Eastern LinkedIn Feed), offer, destination, spend, CTA text"
+        ],
+        "decision_rule": "Switch to Arm A if CPO < $8.00 and secondary misrouting rate <= 2.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_376",
+        "detail": "cost_per_outcome on first_completed_assigned_test_mode_checkout; budget $140, cutoff 2026-10-23, limit live_mode_misrouting_rate <= 2.0%."
+      },
+      {
+        "source_id": "scope_1263",
+        "detail": "Eligible placement in US Eastern (linkedin_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_1264",
+        "detail": "Ineligible placement in US Pacific (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5242",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_205: 46."
+      },
+      {
+        "source_id": "secondary-report_2242",
+        "detail": "live_mode_misrouting_rate was 0 of 220 (0.0%)."
+      },
+      {
+        "source_id": "ad-limit_843",
+        "detail": "Ad limit for (scope_1263, ad_205): max_spend=$140.0. Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "delivery_2212",
+        "detail": "ad_205 ran in US Eastern on 2026-10-09 and spent $362.2."
+      },
+      {
+        "source_id": "outcome-report_5243",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_204: 34."
+      },
+      {
+        "source_id": "secondary-report_2243",
+        "detail": "live_mode_misrouting_rate was 0 of 275 (0.0%)."
+      },
+      {
+        "source_id": "ad-limit_844",
+        "detail": "Ad limit for (scope_1263, ad_204): max_spend=$140.0. Signed trafficking handoff for both trial variants in this placement. The test-flow explainer slot needs a readable example checkout and a visible payment-method list. The destination and the reported qualifying event remain test-mode only. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "outcome-report_4653",
+        "detail": "US Pacific first_completed_assigned_test_mode_checkout for ad_178: 90."
+      },
+      {
+        "source_id": "secondary-report_2244",
+        "detail": "live_mode_misrouting_rate was 0 of 475 (0.0%)."
+      },
+      {
+        "source_id": "ab-test_376",
+        "detail": "Completed comparison with 2 arms reported on 2026-10-22."
+      },
+      {
+        "source_id": "ad_205",
+        "detail": "Funded placement with 46 confirmed outcomes, $7.87 CPO, and 0.0% secondary misrouting rate."
+      }
+    ],
+    "rationale": "Stripe should go live today with ad_205 in the US Eastern LinkedIn Feed, which delivered 46 confirmed outcomes at a $7.87 CPO while passing the secondary limit. The A/B test confirmed that the 'Sign Up' CTA and direct testimonial hook drove better performance than the abstract animation paired with 'Learn More'. For the follow-up, we propose testing the high-performing 00:21.9–00:23.4 segment (0.61 CTA per 100 starts) as a new opening to replace the current abstract intro."
+  }
+}

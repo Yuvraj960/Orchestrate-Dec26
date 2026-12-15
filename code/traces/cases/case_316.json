@@ -1,0 +1,386 @@
+{
+  "case_id": "case_316",
+  "as_of": "2026-02-21",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_24",
+      "scope_id": "scope_840",
+      "scope_eligible": true,
+      "scope_region": "United States",
+      "scope_max_spend_usd": 0.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1604"
+      ],
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 115,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.34,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 20,
+        "denominator": 315
+      },
+      "funnel_events": {
+        "guide_form_submitted": 315
+      },
+      "outcome_report_ids": [
+        "outcome-report_3373"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1673"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_24",
+      "scope_id": "scope_841",
+      "scope_eligible": true,
+      "scope_region": "United States",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1605"
+      ],
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 75,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.59,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 450
+      },
+      "funnel_events": {
+        "guide_form_submitted": 450
+      },
+      "outcome_report_ids": [
+        "outcome-report_3375"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1674"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope_id": "scope_842",
+      "scope_eligible": false,
+      "scope_region": "Canada",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1606"
+      ],
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.0,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.77,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 27,
+        "denominator": 468
+      },
+      "funnel_events": {
+        "guide_form_submitted": 468
+      },
+      "outcome_report_ids": [
+        "outcome-report_3377"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1675"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_25",
+      "scope_id": "scope_843",
+      "scope_eligible": true,
+      "scope_region": "Canada",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1607"
+      ],
+      "spend_usd": 269.55,
+      "qualifying_outcomes": 105,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.57,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "failed_guide_delivery_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 500
+      },
+      "funnel_events": {
+        "guide_form_submitted": 500
+      },
+      "outcome_report_ids": [
+        "outcome-report_3379"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1676"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_25",
+      "scope": {
+        "scope_id": "scope_843"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 30,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_316",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_840"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_841"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_316",
+        "detail": "cost_per_outcome on unique_confirmed_intended_guide_download; budget $140, cutoff 2026-02-21, limit failed_guide_delivery_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_840",
+        "detail": "Eligible placement in United States (facebook_feed). Spend cap $0."
+      },
+      {
+        "source_id": "scope_841",
+        "detail": "Eligible placement in United States (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_842",
+        "detail": "Ineligible placement in Canada (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_843",
+        "detail": "Eligible placement in Canada (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_3373",
+        "detail": "United States unique_confirmed_intended_guide_download for ad_24: 115."
+      },
+      {
+        "source_id": "secondary-report_1673",
+        "detail": "failed_guide_delivery_rate was 20 of 315 (6.35%)."
+      },
+      {
+        "source_id": "outcome-report_3375",
+        "detail": "United States unique_confirmed_intended_guide_download for ad_24: 75."
+      },
+      {
+        "source_id": "secondary-report_1674",
+        "detail": "failed_guide_delivery_rate was 25 of 450 (5.56%)."
+      },
+      {
+        "source_id": "outcome-report_3377",
+        "detail": "Canada unique_confirmed_intended_guide_download for ad_25: 90."
+      },
+      {
+        "source_id": "secondary-report_1675",
+        "detail": "failed_guide_delivery_rate was 27 of 468 (5.77%)."
+      },
+      {
+        "source_id": "outcome-report_3379",
+        "detail": "Canada unique_confirmed_intended_guide_download for ad_25: 105."
+      },
+      {
+        "source_id": "secondary-report_1676",
+        "detail": "failed_guide_delivery_rate was 25 of 500 (5.0%)."
+      },
+      {
+        "source_id": "delivery_1607",
+        "detail": "ad_25 ran in Canada on 2026-02-05 and spent $269.55."
+      },
+      {
+        "source_id": "ad_25",
+        "detail": "Canada placement delivered 105 confirmed outcomes at $2.57 CPO with a 5.0% failure rate."
+      },
+      {
+        "source_id": "ad_24",
+        "detail": "US placements (scope_840 and scope_841) delivered 190 combined confirmed outcomes at $2.34-$3.59 CPO with 5.56%-6.35% failure rates."
+      }
+    ],
+    "rationale": "The next spend should be backed by the US placements (ad_24 in scope_840 and scope_841), which collectively delivered 190 confirmed outcomes at a lower cost per outcome ($2.34-$3.59) compared to the funded ad_25 in Canada ($2.57). The breakdown of region and specific ad variant matters because the US arms achieved higher volume (315+450 funnel entries vs. 500 in Canada) with comparable or better efficiency, while the budget is fully allocated with no unspent funds."
+  }
+}

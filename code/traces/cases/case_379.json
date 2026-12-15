@@ -1,0 +1,366 @@
+{
+  "case_id": "case_379",
+  "as_of": "2026-10-08",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_206",
+      "scope_id": "scope_1268",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_861",
+        "scope_id": "scope_1268",
+        "ad_id": "ad_206",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-07",
+        "reported_on": "2026-10-07",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2219"
+      ],
+      "spend_usd": 473.16,
+      "qualifying_outcomes": 31,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 15.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 8.96,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 402
+      },
+      "funnel_events": {
+        "starter_review_opened": 134
+      },
+      "outcome_report_ids": [
+        "outcome-report_5248"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2248"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_207",
+      "scope_id": "scope_1268",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_862",
+        "scope_id": "scope_1268",
+        "ad_id": "ad_207",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-07",
+        "reported_on": "2026-10-07",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2220"
+      ],
+      "spend_usd": 473.16,
+      "qualifying_outcomes": 42,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 11.27,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 8.7,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 414
+      },
+      "funnel_events": {
+        "starter_review_opened": 207
+      },
+      "outcome_report_ids": [
+        "outcome-report_5249"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2249"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_137",
+      "scope_id": "scope_1269",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2221"
+      ],
+      "spend_usd": 360.92,
+      "qualifying_outcomes": 68,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.31,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.31,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 388
+      },
+      "funnel_events": {
+        "starter_review_opened": 388
+      },
+      "outcome_report_ids": [
+        "outcome-report_4668"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2250"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_207",
+      "scope": {
+        "scope_id": "scope_1268"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 37,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_379",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "video opening",
+        "reference": "00:01.0–00:02.1",
+        "proposed_change": "Replace the current ad opening with the high-performing segment from 00:01.0–00:02.1 to drive more CTA clicks.",
+        "reason": "The highest CTA engagement per 100 starts (0.73) occurs in this specific segment of ad_207, which currently serves as the opening.",
+        "source_id": "video-segment_601"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation style and CTA text"
+        ],
+        "held_fixed": [
+          "audience, placement (Northeast), offer, destination, spend"
+        ],
+        "finding": "Arm B (ad_207) outperformed Arm A (ad_206) with 42 confirmed outcomes vs. 31 at $11.27 CPO vs. $15.26, while both passed the secondary failure limit of 12%."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_207 presentation with 'Sign Up' CTA",
+          "Arm B: Ad_207 with the high-performing segment (00:01.0–00:02.1) moved to the opening position"
+        ],
+        "varied": [
+          "video opening sequence"
+        ],
+        "held_fixed": [
+          "audience, placement, offer, destination, CTA text, spend"
+        ],
+        "decision_rule": "Switch if Arm B achieves a lower cost per outcome than Arm A while maintaining a secondary failure rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_379",
+        "detail": "cost_per_outcome on first_submitted_review_of_passing_agent_change; budget $125, cutoff 2026-10-08, limit first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1269",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5248",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_206: 31."
+      },
+      {
+        "source_id": "secondary-report_2248",
+        "detail": "first_exercise_test_failure_rate was 36 of 402 (8.96%)."
+      },
+      {
+        "source_id": "ad-limit_861",
+        "detail": "Ad limit for (scope_1268, ad_206): max_spend=$125.0. Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "outcome-report_5249",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_207: 42."
+      },
+      {
+        "source_id": "secondary-report_2249",
+        "detail": "first_exercise_test_failure_rate was 36 of 414 (8.7%)."
+      },
+      {
+        "source_id": "ad-limit_862",
+        "detail": "Ad limit for (scope_1268, ad_207): max_spend=$125.0. Signed trafficking handoff for both trial variants in this placement. The work-session slot needs the opening shot with the presenter visibly at an open laptop. The discussion-only framing is outside its clearance. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "delivery_2220",
+        "detail": "ad_207 ran in Northeast on 2026-09-18 and spent $473.16."
+      },
+      {
+        "source_id": "outcome-report_4668",
+        "detail": "West Coast first_submitted_review_of_passing_agent_change for ad_137: 68."
+      },
+      {
+        "source_id": "secondary-report_2250",
+        "detail": "first_exercise_test_failure_rate was 40 of 388 (10.31%)."
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed comparison with 2 arms reported on 2026-10-07."
+      },
+      {
+        "source_id": "video-segment_601",
+        "detail": "Segment 00:01.0–00:02.1 generated 48 CTA clicks from 6,616 starts (0.73 per 100), the highest rate among all segments."
+      }
+    ],
+    "rationale": "The Northeast Cursor account is fully funded ($125 spent) with ad_207 passing the secondary limit at 8.7% failure rate and delivering superior outcomes (42 vs. 31) and lower CPO ($11.27 vs. $15.26) than its competitor. To optimize further, we recommend moving the highest-performing video segment (00:01.0–00:02.1) to the opening of ad_207, as it drives 0.73 CTA clicks per 100 starts. A follow-up test should isolate this opening change while holding all other variables fixed."
+  }
+}

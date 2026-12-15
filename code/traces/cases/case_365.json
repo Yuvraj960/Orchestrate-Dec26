@@ -1,0 +1,265 @@
+{
+  "case_id": "case_365",
+  "as_of": "2026-05-06",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope_id": "scope_877",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 160.0,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_297",
+        "scope_id": "scope_877",
+        "ad_id": "ad_127",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-05",
+        "reported_on": "2026-05-05",
+        "reason": "Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1662"
+      ],
+      "spend_usd": 1609.58,
+      "qualifying_outcomes": 336,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.79,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 658
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 658
+      },
+      "outcome_report_ids": [
+        "outcome-report_3495"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1731"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_128",
+      "scope_id": "scope_878",
+      "scope_eligible": true,
+      "scope_region": "Midwest",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_299",
+        "scope_id": "scope_878",
+        "ad_id": "ad_128",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-05",
+        "reported_on": "2026-05-05",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1663"
+      ],
+      "spend_usd": 1609.58,
+      "qualifying_outcomes": 252,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.39,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "featured_bar_substitution_rate",
+        "value": 7.59,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 110,
+        "denominator": 1450
+      },
+      "funnel_events": {
+        "featured_bar_order_placed": 1450
+      },
+      "outcome_report_ids": [
+        "outcome-report_3497"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1732"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_127",
+      "scope": {
+        "scope_id": "scope_877"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_365",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 336,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 658
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_878"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 110,
+          "denominator": 1450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_365",
+        "detail": "cost_per_outcome on retained_order_with_featured_creme_bar; budget $160, cutoff 2026-05-06, limit featured_bar_substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_877",
+        "detail": "Eligible placement in Northeast (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "scope_878",
+        "detail": "Eligible placement in Midwest (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "outcome-report_3495",
+        "detail": "Northeast retained_order_with_featured_creme_bar for ad_127: 336."
+      },
+      {
+        "source_id": "secondary-report_1731",
+        "detail": "featured_bar_substitution_rate was 42 of 658 (6.38%)."
+      },
+      {
+        "source_id": "ad-limit_297",
+        "detail": "Ad limit for (scope_877, ad_127): max_spend=$160.0. Updated operations approval for participating retailer stock for featured flavors. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "delivery_1662",
+        "detail": "ad_127 ran in Northeast on 2026-04-15 and spent $1609.58."
+      },
+      {
+        "source_id": "outcome-report_3497",
+        "detail": "Midwest retained_order_with_featured_creme_bar for ad_128: 252."
+      },
+      {
+        "source_id": "secondary-report_1732",
+        "detail": "featured_bar_substitution_rate was 110 of 1450 (7.59%)."
+      },
+      {
+        "source_id": "ad-limit_299",
+        "detail": "Ad limit for (scope_878, ad_128): max_spend=$80.0. Approved local backup capacity."
+      }
+    ],
+    "rationale": "We can utilize the full $160 budget across ad_127 in the Northeast region, as it has already spent its entire cap with zero unallocated funds remaining. This placement successfully met the secondary rule of a featured bar substitution rate under 10% (6.38%) while generating 336 confirmed outcomes at a $4.79 cost per outcome."
+  }
+}

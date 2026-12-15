@@ -1,0 +1,297 @@
+{
+  "case_id": "case_326",
+  "as_of": "2026-04-09",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": "scheduled-post preview wording with checklist",
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_58",
+      "scope_id": "scope_1240",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2181"
+      ],
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 9.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 186
+      },
+      "funnel_events": {
+        "announcement_scheduled": 186
+      },
+      "outcome_report_ids": [
+        "outcome-report_4582"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2218"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_61",
+      "scope_id": "scope_1240",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2182"
+      ],
+      "spend_usd": 216.54,
+      "qualifying_outcomes": 45,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.81,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 8.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 183
+      },
+      "funnel_events": {
+        "announcement_scheduled": 183
+      },
+      "outcome_report_ids": [
+        "outcome-report_4584"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2219"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_59",
+      "scope_id": "scope_1241",
+      "scope_eligible": false,
+      "scope_region": "US Pacific",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2183"
+      ],
+      "spend_usd": 228.54,
+      "qualifying_outcomes": 63,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.63,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "two_channel_publication_failure_rate",
+        "value": 10.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 324
+      },
+      "funnel_events": {
+        "announcement_scheduled": 324
+      },
+      "outcome_report_ids": [
+        "outcome-report_4586"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2220"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [],
+  "unallocated_budget_usd": 135,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 23,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_326",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "video opening and primary copy",
+        "reference": "Copy: 'Schedule a test post\\nOpen on the calendar'; Vision requirement: 'scheduled-post preview wording with checklist'",
+        "proposed_change": "Update copy to explicitly include 'Scheduling checklist' in the opening sequence to satisfy placement approval vision checks.",
+        "reason": "ad_58 is blocked by vision_check requiring 'scheduled-post preview wording with checklist', and its current copy omits the checklist reference despite passing secondary limits.",
+        "source_id": "ad_58"
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "element": "video opening and primary copy",
+        "reference": "Copy: 'Schedule a test post\\nOpen on the scheduled post preview\\nScheduling checklist'; Vision requirement: 'scheduled-post preview wording with checklist'",
+        "proposed_change": "Retain current copy as it already includes the required 'Scheduling checklist' text.",
+        "reason": "ad_61 is blocked by vision_check but its copy explicitly contains the required phrase, suggesting the block may stem from a different asset validation step rather than missing text.",
+        "source_id": "ad_61"
+      },
+      {
+        "ad_variant_id": "ad_163",
+        "element": "primary copy and CTA",
+        "reference": "Copy: 'Open the preview and check both publishing destinations.\\nSchedule a test post'; CTA: 'Learn More'",
+        "proposed_change": "Replace CTA with 'Schedule a test post' to align with campaign objective and ensure clear actionability.",
+        "reason": "ad_163 has strong copy structure but uses a generic 'Learn More' CTA; switching to the specific campaign action improves clarity without violating any known constraints.",
+        "source_id": "ad_163"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_326",
+        "detail": "cost_per_outcome on first_confirmed_two_channel_cross_post; budget $135, cutoff 2026-04-09, limit two_channel_publication_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1240",
+        "detail": "Eligible placement in US Eastern (workspace_prompt). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1241",
+        "detail": "Ineligible placement in US Pacific (workspace_prompt). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4582",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_58: 45."
+      },
+      {
+        "source_id": "secondary-report_2218",
+        "detail": "two_channel_publication_failure_rate was 18 of 186 (9.68%)."
+      },
+      {
+        "source_id": "outcome-report_4584",
+        "detail": "US Eastern first_confirmed_two_channel_cross_post for ad_61: 45."
+      },
+      {
+        "source_id": "secondary-report_2219",
+        "detail": "two_channel_publication_failure_rate was 15 of 183 (8.2%)."
+      },
+      {
+        "source_id": "outcome-report_4586",
+        "detail": "US Pacific first_confirmed_two_channel_cross_post for ad_59: 63."
+      },
+      {
+        "source_id": "secondary-report_2220",
+        "detail": "two_channel_publication_failure_rate was 33 of 324 (10.19%)."
+      }
+    ],
+    "rationale": "No ads can go live today because all existing candidates (ad_58, ad_61, ad_59) are blocked by spend caps ($216.54–$228.54) or vision checks requiring specific checklist wording; the full $135 budget remains unallocated. To proceed, revise ad_58 and ad_61 to ensure their opening copy explicitly states 'Scheduling checklist' alongside 'Schedule a test post', while adopting ad_163's clear instruction structure with a direct CTA."
+  }
+}

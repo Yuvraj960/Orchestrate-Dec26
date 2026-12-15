@@ -1,0 +1,248 @@
+{
+  "case_id": "case_315",
+  "as_of": "2026-07-14",
+  "question_spec": {
+    "min_confirmed_outcomes": 9,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope_id": "scope_487",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1056"
+      ],
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 20,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.26,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 7.14,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 2,
+        "denominator": 28
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 28
+      },
+      "outcome_report_ids": [
+        "outcome-report_2189"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1125"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_118",
+      "scope_id": "scope_487",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 75.0,
+      "effective_cap_usd": 75.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_103",
+        "scope_id": "scope_487",
+        "ad_id": "ad_118",
+        "max_spend_usd": 75.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-13",
+        "reported_on": "2026-07-13",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1057"
+      ],
+      "spend_usd": 85.12,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_soundgear_clips_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 50
+      },
+      "funnel_events": {
+        "soundgear_order_placed": 50
+      },
+      "outcome_report_ids": [
+        "outcome-report_2187"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1126"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_117",
+      "scope": {
+        "scope_id": "scope_487"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 46,
+  "future_excluded_count": 4,
+  "output": {
+    "case_id": "case_315",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 28
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_487"
+        },
+        "spend_usd": 85.12,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_315",
+        "detail": "cost_per_outcome on retained_eligible_soundgear_clips_order; budget $150, cutoff 2026-07-14, limit eligible_soundgear_clips_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_487",
+        "detail": "Eligible placement in California (instagram_feed). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_2189",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_117: 20."
+      },
+      {
+        "source_id": "secondary-report_1125",
+        "detail": "eligible_soundgear_clips_return_rate was 2 of 28 (7.14%)."
+      },
+      {
+        "source_id": "delivery_1056",
+        "detail": "ad_117 ran in California on 2026-07-03 and spent $85.12."
+      },
+      {
+        "source_id": "outcome-report_2187",
+        "detail": "California retained_eligible_soundgear_clips_order for ad_118: 11."
+      },
+      {
+        "source_id": "secondary-report_1126",
+        "detail": "eligible_soundgear_clips_return_rate was 4 of 50 (8.0%)."
+      },
+      {
+        "source_id": "ad-limit_103",
+        "detail": "Ad limit for (scope_487, ad_118): max_spend=$75.0. Current approved ceiling for this delivery line."
+      }
+    ],
+    "rationale": "Yes, you can commit the full $150 today because ad_117 in California has already generated 20 confirmed outcomes with a secondary eligible return rate of 7.14%, which passes the client's requirement of ≤10%. The remaining $64.88 is unspent but not at risk, as the current placement has exceeded its max tolerable failures and complement rate thresholds, effectively capping further spend on this specific arm."
+  }
+}

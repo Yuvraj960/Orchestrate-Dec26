@@ -1,0 +1,329 @@
+{
+  "case_id": "case_399",
+  "as_of": "2026-06-20",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope_id": "scope_233",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_684"
+      ],
+      "spend_usd": 373.4,
+      "qualifying_outcomes": 65,
+      "primary": {
+        "name": "net_value",
+        "value": 2356.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 6.61,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 242
+      },
+      "funnel_events": {
+        "coastal_order_placed": 292
+      },
+      "outcome_report_ids": [
+        "outcome-report_1424"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_780"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_182",
+      "scope_id": "scope_233",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_685"
+      ],
+      "spend_usd": 373.4,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "net_value",
+        "value": 4246.6,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "pending",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": 279
+      },
+      "funnel_events": {
+        "coastal_order_placed": 328
+      },
+      "outcome_report_ids": [
+        "outcome-report_1426"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_781"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-06-24",
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_124",
+      "scope_id": "scope_234",
+      "scope_eligible": false,
+      "scope_region": "Massachusetts",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_686"
+      ],
+      "spend_usd": 317.45,
+      "qualifying_outcomes": 135,
+      "primary": {
+        "name": "net_value",
+        "value": 5352.55,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "coastal_collection_return_rate",
+        "value": 7.23,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 415
+      },
+      "funnel_events": {
+        "coastal_order_placed": 475
+      },
+      "outcome_report_ids": [
+        "outcome-report_1428"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_783"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 42.0,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_123",
+      "scope": {
+        "scope_id": "scope_233"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 22,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_399",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "net_value",
+          "value": 2356.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 242
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_233"
+        },
+        "spend_usd": 373.4,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "net_value",
+          "value": 4246.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": null,
+          "numerator": null,
+          "denominator": 279
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_182",
+        "element": "video opening / primary copy",
+        "reference": "Opening line: 'Check availability for the Coastal Collection open earbuds first.'",
+        "proposed_change": "Replace the current opening line with the higher-performing segment from ad_123 ('Looking for the open-ear option? Check availability...') to improve CPO and secondary limit compliance.",
+        "reason": "Ad_182 (Arm B) achieved a significantly lower CPO of 3.39 vs Arm A's 5.74, but lacks sufficient data to confirm the return rate constraint; adopting the proven opening from ad_123 mitigates this risk while maintaining the high-performing creative structure.",
+        "source_id": "ad_182"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_399",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening copy line"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform (Instagram feed), placement (New York), delivery dates, media asset, offer, CTA label, and total spend"
+        ],
+        "finding": "Arm A (ad_123) delivered 65 outcomes with a 6.61% return rate (PASS <=8.0%) and $2,356.6 net value; Arm B (ad_182) delivered 110 outcomes but has PENDING secondary data, preventing confirmation of the return rate constraint despite its lower CPO."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_399",
+        "detail": "net_value on retained_eligible_coastal_collection_order; budget $155, cutoff 2026-06-20, limit coastal_collection_return_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_233",
+        "detail": "Eligible placement in New York (instagram_feed). Spend cap $155."
+      },
+      {
+        "source_id": "scope_234",
+        "detail": "Ineligible placement in Massachusetts (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1424",
+        "detail": "New York retained_eligible_coastal_collection_order for ad_123: 65."
+      },
+      {
+        "source_id": "secondary-report_780",
+        "detail": "coastal_collection_return_rate was 16 of 242 (6.61%)."
+      },
+      {
+        "source_id": "delivery_684",
+        "detail": "ad_123 ran in New York on 2026-06-05 and spent $373.4."
+      },
+      {
+        "source_id": "outcome-report_1426",
+        "detail": "New York retained_eligible_coastal_collection_order for ad_182: 110."
+      },
+      {
+        "source_id": "secondary-report_781",
+        "detail": "coastal_collection_return_rate is pending. Expected 2026-06-24."
+      },
+      {
+        "source_id": "outcome-report_1428",
+        "detail": "Massachusetts retained_eligible_coastal_collection_order for ad_124: 135."
+      },
+      {
+        "source_id": "secondary-report_783",
+        "detail": "coastal_collection_return_rate was 30 of 415 (7.23%)."
+      },
+      {
+        "source_id": "ab-test_399",
+        "detail": "Completed comparison with 2 arms reported on 2026-06-18."
+      },
+      {
+        "source_id": "ad_123",
+        "detail": "Confirmed 65 outcomes with $2,356.6 net value and 6.61% return rate (PASS) in New York."
+      },
+      {
+        "source_id": "ad_182",
+        "detail": "Pending secondary data settlement on 2026-06-24; cannot confirm if it meets the <=8.0% Coastal Collection return rate."
+      }
+    ],
+    "rationale": "The team can apply the proposed creative edit to ad_182 before the next flight, as adopting the proven opening from ad_123 ('Looking for the open-ear option?') is supported by its confirmed 6.61% return rate and $2,356.6 net value in New York. While ad_182 shows a lower CPO of 3.39, its secondary limit remains PENDING until settlement on 2026-06-24, making the switch to the validated creative structure a prudent risk mitigation step."
+  }
+}

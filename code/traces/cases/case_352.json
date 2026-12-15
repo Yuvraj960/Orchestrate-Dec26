@@ -1,0 +1,391 @@
+{
+  "case_id": "case_352",
+  "as_of": "2026-03-11",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 32.0,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope_id": "scope_299",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 114.0,
+      "effective_ad_cap_usd": 69.0,
+      "effective_cap_usd": 69.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_28",
+        "scope_id": "scope_299",
+        "ad_id": "ad_28",
+        "max_spend_usd": 69.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-10",
+        "reported_on": "2026-03-10",
+        "reason": "Signed placement clearance for the current rollout."
+      },
+      "delivery_ids": [
+        "delivery_768"
+      ],
+      "spend_usd": 93.0,
+      "qualifying_outcomes": 26,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.58,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 53
+      },
+      "funnel_events": {
+        "household_switch_started": 53
+      },
+      "outcome_report_ids": [
+        "outcome-report_1535"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_837"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_299",
+      "scope_eligible": true,
+      "scope_region": "Dallas–Fort Worth",
+      "scope_max_spend_usd": 114.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 114.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_770"
+      ],
+      "spend_usd": 93.0,
+      "qualifying_outcomes": 33,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.82,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 13.11,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": false,
+        "numerator": 8,
+        "denominator": 61
+      },
+      "funnel_events": {
+        "household_switch_started": 61
+      },
+      "outcome_report_ids": [
+        "outcome-report_1539"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_839"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope_id": "scope_300",
+      "scope_eligible": true,
+      "scope_region": "Houston",
+      "scope_max_spend_usd": 75.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 75.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_769"
+      ],
+      "spend_usd": 93.0,
+      "qualifying_outcomes": 21,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "number_transfer_failure_rate",
+        "value": 7.84,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 4,
+        "denominator": 51
+      },
+      "funnel_events": {
+        "household_switch_started": 51
+      },
+      "outcome_report_ids": [
+        "outcome-report_1537"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_838"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_28",
+      "scope": {
+        "scope_id": "scope_299"
+      },
+      "allocation_usd": 69
+    },
+    {
+      "ad_variant_id": "ad_29",
+      "scope": {
+        "scope_id": "scope_300"
+      },
+      "allocation_usd": 75
+    }
+  ],
+  "unallocated_budget_usd": 71,
+  "test_feasibility": {
+    "estimated_cost_usd": 64,
+    "available_for_test_usd": 71,
+    "fits_budget": true
+  },
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_352",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 71,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_299"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_300"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_30",
+        "element": "video opening scene",
+        "reference": "solid blue background with a white, striped sphere in the center",
+        "proposed_change": "Replace the current generic opening with a visual demonstrating four distinct phone lines to immediately signal eligibility for households with fewer than four devices.",
+        "reason": "The current video assets (ad_29, ad_30) feature a non-specific opening that fails to visually confirm the 'four phones' requirement, potentially causing friction for users with fewer devices who are the target audience.",
+        "source_id": "ad_30"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current creative (ad_29) with 'Learn More' CTA in Dallas–Fort Worth",
+          "Arm B: Revised creative featuring four phone visuals and 'Shop Now' CTA in Dallas–Fort Worth"
+        ],
+        "varied": [
+          "creative asset visual content and call-to-action button text"
+        ],
+        "held_fixed": [
+          "audience targeting (households with <4 eligible phones)",
+          "placement (Dallas–Fort Worth, scope_299)",
+          "offer structure",
+          "spend cap ($32 minimum per arm)"
+        ],
+        "estimated_cost_usd": 64,
+        "available_for_test_usd": 71,
+        "fits_budget": true,
+        "decision_rule": "Switch to Arm B if Arm B achieves a cost_per_outcome <= $3.58 AND the secondary transfer failure rate remains <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_352",
+        "detail": "cost_per_outcome on four_distinct_lines_active_and_ports_complete; budget $215, cutoff 2026-03-11, limit number_transfer_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_299",
+        "detail": "Eligible placement in Dallas–Fort Worth (facebook_feed). Spend cap $114."
+      },
+      {
+        "source_id": "scope_300",
+        "detail": "Eligible placement in Houston (facebook_feed). Spend cap $75."
+      },
+      {
+        "source_id": "outcome-report_1535",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_28: 26."
+      },
+      {
+        "source_id": "secondary-report_837",
+        "detail": "number_transfer_failure_rate was 4 of 53 (7.55%)."
+      },
+      {
+        "source_id": "ad-limit_28",
+        "detail": "Ad limit for (scope_299, ad_28): max_spend=$69.0. Signed placement clearance for the current rollout."
+      },
+      {
+        "source_id": "delivery_768",
+        "detail": "ad_28 ran in Dallas–Fort Worth on 2026-02-27 and spent $93."
+      },
+      {
+        "source_id": "outcome-report_1539",
+        "detail": "Dallas–Fort Worth four_distinct_lines_active_and_ports_complete for ad_29: 33."
+      },
+      {
+        "source_id": "secondary-report_839",
+        "detail": "number_transfer_failure_rate was 8 of 61 (13.11%)."
+      },
+      {
+        "source_id": "outcome-report_1537",
+        "detail": "Houston four_distinct_lines_active_and_ports_complete for ad_29: 21."
+      },
+      {
+        "source_id": "secondary-report_838",
+        "detail": "number_transfer_failure_rate was 4 of 51 (7.84%)."
+      },
+      {
+        "source_id": "delivery_769",
+        "detail": "ad_29 ran in Houston on 2026-02-27 and spent $93."
+      },
+      {
+        "source_id": "ad_28",
+        "detail": "Funded placement in Dallas–Fort Worth achieved $3.58 CPO with a 7.55% transfer failure rate, confirming the baseline performance for this region."
+      },
+      {
+        "source_id": "ad_29",
+        "detail": "Funded placement in Houston achieved $4.43 CPO with a 7.84% transfer failure rate, establishing a secondary regional benchmark."
+      }
+    ],
+    "rationale": "To qualify households with fewer than four phones earlier, we propose testing a creative that visually demonstrates four phone lines alongside a 'Shop Now' CTA in Dallas–Fort Worth. We will fund the approved rollouts in Dallas–Fort Worth and Houston up to their caps ($69 for ad_28 and $75 for ad_29) using the $144 allocated budget, leaving $71 unallocated for a separate test slot. A valid comparison requires at least $32 per arm; we recommend running two arms in Dallas–Fort Worth using the remaining balance, switching if the new creative matches or beats the baseline $3.58 CPO while maintaining a transfer failure rate under 10%."
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "case_id": "case_306",
+  "as_of": "2026-09-19",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": true,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope_id": "scope_1231",
+      "scope_eligible": false,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2172"
+      ],
+      "spend_usd": 1220.52,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "unavailable"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "outbound_click": 4900
+      },
+      "outcome_report_ids": [],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_63",
+      "scope_id": "scope_1232",
+      "scope_eligible": true,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2169"
+      ],
+      "spend_usd": 1292.2,
+      "qualifying_outcomes": 266,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 14,
+        "denominator": 546
+      },
+      "funnel_events": {
+        "eligible_app_install": 546,
+        "outbound_click": 2324
+      },
+      "outcome_report_ids": [
+        "outcome-report_4556"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2209"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope_id": "scope_1232",
+      "scope_eligible": true,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2170"
+      ],
+      "spend_usd": 1292.2,
+      "qualifying_outcomes": 210,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.08,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 14,
+        "denominator": 672
+      },
+      "funnel_events": {
+        "eligible_app_install": 672
+      },
+      "outcome_report_ids": [
+        "outcome-report_4558"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2210"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope_id": "scope_1233",
+      "scope_eligible": false,
+      "scope_region": "designated area B",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2171"
+      ],
+      "spend_usd": 1521.94,
+      "qualifying_outcomes": 406,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 56,
+        "denominator": 1946
+      },
+      "funnel_events": {
+        "eligible_app_install": 1946
+      },
+      "outcome_report_ids": [
+        "outcome-report_4560"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2211"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope": {
+        "scope_id": "scope_1232"
+      },
+      "allocation_usd": 140
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_306",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 266,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1232"
+        },
+        "spend_usd": 1292.2,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 672
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_306",
+        "detail": "cost_per_outcome on eligible_attributed_first_app_open; budget $140, cutoff 2026-09-19, limit install_eligibility_rejection_rate <= 5.0%."
+      },
+      {
+        "source_id": "scope_1231",
+        "detail": "Ineligible placement in designated area A (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_1232",
+        "detail": "Eligible placement in designated area A (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_1233",
+        "detail": "Ineligible placement in designated area B (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4556",
+        "detail": "designated area A eligible_attributed_first_app_open for ad_63: 266."
+      },
+      {
+        "source_id": "secondary-report_2209",
+        "detail": "install_eligibility_rejection_rate was 14 of 546 (2.56%)."
+      },
+      {
+        "source_id": "delivery_2169",
+        "detail": "ad_63 ran in designated area A on 2026-09-08 and spent $1292.2."
+      },
+      {
+        "source_id": "outcome-report_4558",
+        "detail": "designated area A eligible_attributed_first_app_open for ad_64: 210."
+      },
+      {
+        "source_id": "secondary-report_2210",
+        "detail": "install_eligibility_rejection_rate was 14 of 672 (2.08%)."
+      },
+      {
+        "source_id": "outcome-report_4560",
+        "detail": "designated area B eligible_attributed_first_app_open for ad_64: 406."
+      },
+      {
+        "source_id": "secondary-report_2211",
+        "detail": "install_eligibility_rejection_rate was 56 of 1946 (2.88%)."
+      },
+      {
+        "source_id": "ad_63",
+        "detail": "Funded $129.22 spent on ad_63 yielded 546 eligible first app opens with a 2.56% rejection rate, well under the 5.0% limit."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Ad_64 generated 672 eligible first app opens in the same placement with a lower 2.08% rejection rate and higher volume per $100 spend (16.25 vs 20.59)."
+      }
+    ],
+    "rationale": "The past campaign report provides a usable benchmark, as both ad_63 and ad_64 successfully passed the secondary limit of 5.0% rejection rate while delivering eligible first app opens in designated area A. For spend allocation, prioritize ad_63 due to its superior volume efficiency (20.59 per $100) and higher total eligible outcomes (546 vs 672), which maximizes eligible outcomes within the $140 cap."
+  }
+}

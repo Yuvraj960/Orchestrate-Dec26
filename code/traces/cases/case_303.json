@@ -1,0 +1,318 @@
+{
+  "case_id": "case_303",
+  "as_of": "2026-05-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_1225",
+      "scope_eligible": true,
+      "scope_region": "Mumbai",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_668",
+        "scope_id": "scope_1225",
+        "ad_id": "ad_33",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-14",
+        "reported_on": "2026-05-14",
+        "reason": "Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+      },
+      "delivery_ids": [
+        "delivery_2160"
+      ],
+      "spend_usd": 495.46,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 350
+      },
+      "funnel_events": {
+        "case_order_placed": 350
+      },
+      "outcome_report_ids": [
+        "outcome-report_4538"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2200"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope_id": "scope_1225",
+      "scope_eligible": true,
+      "scope_region": "Mumbai",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 150.0,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_671",
+        "scope_id": "scope_1225",
+        "ad_id": "ad_34",
+        "max_spend_usd": 150.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-05-14",
+        "reported_on": "2026-05-14",
+        "reason": "Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+      },
+      "delivery_ids": [
+        "delivery_2161"
+      ],
+      "spend_usd": 495.46,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.42,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 28,
+        "denominator": 371
+      },
+      "funnel_events": {
+        "case_order_placed": 371
+      },
+      "outcome_report_ids": [
+        "outcome-report_4540"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2201"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_153",
+      "scope_id": "scope_1226",
+      "scope_eligible": false,
+      "scope_region": "Delhi NCR",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2162"
+      ],
+      "spend_usd": 603.47,
+      "qualifying_outcomes": 154,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.92,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 7.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 70,
+        "denominator": 973
+      },
+      "funnel_events": {
+        "case_order_placed": 973
+      },
+      "outcome_report_ids": [
+        "outcome-report_4542"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2202"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_34",
+      "scope": {
+        "scope_id": "scope_1225"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_303",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 350
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1225"
+        },
+        "spend_usd": 495.46,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 371
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_303",
+        "detail": "cost_per_outcome on retained_eligible_stack_case_order; budget $150, cutoff 2026-05-15, limit eligible_case_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1225",
+        "detail": "Eligible placement in Mumbai (instagram_feed). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1226",
+        "detail": "Ineligible placement in Delhi NCR (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4538",
+        "detail": "Mumbai retained_eligible_stack_case_order for ad_33: 112."
+      },
+      {
+        "source_id": "secondary-report_2200",
+        "detail": "eligible_case_return_rate was 28 of 350 (8.0%)."
+      },
+      {
+        "source_id": "ad-limit_668",
+        "detail": "Ad limit for (scope_1225, ad_33): max_spend=$150.0. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+      },
+      {
+        "source_id": "outcome-report_4540",
+        "detail": "Mumbai retained_eligible_stack_case_order for ad_34: 112."
+      },
+      {
+        "source_id": "secondary-report_2201",
+        "detail": "eligible_case_return_rate was 28 of 371 (7.55%)."
+      },
+      {
+        "source_id": "ad-limit_671",
+        "detail": "Ad limit for (scope_1225, ad_34): max_spend=$150.0. Cross-check this unit against the same placement sign-off. Swipe inventory is signed for the full Stack Leatherette gallery. Start on the card showing several case colors and keep a later dark-red in-hand frame. A stand-alone tile cannot use this booking."
+      },
+      {
+        "source_id": "delivery_2161",
+        "detail": "ad_34 ran in Mumbai on 2025-12-20 and spent $495.46."
+      },
+      {
+        "source_id": "outcome-report_4542",
+        "detail": "Delhi NCR retained_eligible_stack_case_order for ad_153: 154."
+      },
+      {
+        "source_id": "secondary-report_2202",
+        "detail": "eligible_case_return_rate was 70 of 973 (7.19%)."
+      }
+    ],
+    "rationale": "The Mumbai placement is fully funded ($150 spent) with a secondary limit pass (7.55% return rate vs 10.0% cap), confirming the current creative strategy of showing several case colors on the card is effective for DailyObjects shoppers. Since the budget is exhausted and no new tests or creative edits were requested, no further action is required beyond monitoring the existing ad_34 performance."
+  }
+}

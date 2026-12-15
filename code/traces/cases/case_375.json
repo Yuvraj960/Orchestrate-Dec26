@@ -1,0 +1,322 @@
+{
+  "case_id": "case_375",
+  "as_of": "2026-02-04",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [
+      {
+        "ad_ids": [
+          "ad_113",
+          "ad_114"
+        ],
+        "cap_usd": 130.0,
+        "effective_on": "2026-02-03",
+        "published_on": "2026-02-03"
+      }
+    ],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_1415",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 110.0,
+      "effective_ad_cap_usd": 82.0,
+      "effective_cap_usd": 82.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_554",
+        "scope_id": "scope_1415",
+        "ad_id": "ad_113",
+        "max_spend_usd": 82.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-03",
+        "reported_on": "2026-02-03",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2420"
+      ],
+      "spend_usd": 664.2,
+      "qualifying_outcomes": 102,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.69,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 546
+      },
+      "funnel_events": {
+        "starter_project_created": 546
+      },
+      "outcome_report_ids": [
+        "outcome-report_5076"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2431"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope_id": "scope_1416",
+      "scope_eligible": true,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": 90.0,
+      "effective_ad_cap_usd": 63.0,
+      "effective_cap_usd": 63.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_555",
+        "scope_id": "scope_1416",
+        "ad_id": "ad_114",
+        "max_spend_usd": 63.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-03",
+        "reported_on": "2026-02-03",
+        "reason": "Current signed spend clearance for this placement."
+      },
+      "delivery_ids": [
+        "delivery_2421"
+      ],
+      "spend_usd": 664.2,
+      "qualifying_outcomes": 66,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 10.06,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 564
+      },
+      "funnel_events": {
+        "starter_project_created": 564
+      },
+      "outcome_report_ids": [
+        "outcome-report_5078"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2432"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope": {
+        "scope_id": "scope_1415"
+      },
+      "allocation_usd": 82
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_1416"
+      },
+      "allocation_usd": 48
+    }
+  ],
+  "unallocated_budget_usd": 15,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 23,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_375",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "allocation_usd": 48
+      }
+    ],
+    "unallocated_budget_usd": 15,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1415"
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 102,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 546
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1416"
+        },
+        "spend_usd": 664.2,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 564
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_116",
+        "element": "video opening scene",
+        "reference": "00:03-00:12 (group chat text 'Still sorting shifts...')",
+        "proposed_change": "Replace the current group chat opening with a direct demonstration of the workflow check appearing earlier in the video to address the draft question.",
+        "reason": "The client's draft creative question asks when the workflow check should appear; moving this verification step to the opening will immediately validate the core value proposition for users.",
+        "source_id": "ad_116"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current creative with workflow check appearing at 00:03-00:12",
+          "Arm B: Revised creative with workflow check appearing in the opening scene (00:00-00:05)"
+        ],
+        "varied": [
+          "timing of the workflow verification step within the video creative"
+        ],
+        "held_fixed": [
+          "audience segments (Northeast/West Coast)",
+          "placement type (YouTube in-feed)",
+          "offer structure",
+          "CTA text",
+          "spend cap ($130 total)"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B achieves a lower cost per outcome than Arm A while maintaining a post-publish verification failure rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_375",
+        "detail": "cost_per_outcome on verified_first_published_working_project; budget $145, cutoff 2026-02-04, limit post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1415",
+        "detail": "Eligible placement in Northeast (youtube_in_feed). Spend cap $110."
+      },
+      {
+        "source_id": "scope_1416",
+        "detail": "Eligible placement in West Coast (youtube_in_feed). Spend cap $90."
+      },
+      {
+        "source_id": "outcome-report_5076",
+        "detail": "Northeast verified_first_published_working_project for ad_113: 102."
+      },
+      {
+        "source_id": "secondary-report_2431",
+        "detail": "post_publish_verification_failure_rate was 42 of 546 (7.69%)."
+      },
+      {
+        "source_id": "ad-limit_554",
+        "detail": "Ad limit for (scope_1415, ad_113): max_spend=$82.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2420",
+        "detail": "ad_113 ran in Northeast on 2025-09-30 and spent $664.2."
+      },
+      {
+        "source_id": "outcome-report_5078",
+        "detail": "West Coast verified_first_published_working_project for ad_114: 66."
+      },
+      {
+        "source_id": "secondary-report_2432",
+        "detail": "post_publish_verification_failure_rate was 42 of 564 (7.45%)."
+      },
+      {
+        "source_id": "ad-limit_555",
+        "detail": "Ad limit for (scope_1416, ad_114): max_spend=$63.0. Current signed spend clearance for this placement."
+      },
+      {
+        "source_id": "delivery_2421",
+        "detail": "ad_114 ran in West Coast on 2025-09-30 and spent $664.2."
+      }
+    ],
+    "rationale": "You can allocate up to $130 from your remaining $145 budget for next week, as the current shared cap ($130) covers both funded placements (ad_113 in Northeast and ad_114 in West Coast) and leaves $15 unspent. To test the draft question regarding workflow timing, propose an A/B test comparing the current 00:03-00:12 placement of the verification step against a version placing it in the opening, holding all other variables constant."
+  }
+}

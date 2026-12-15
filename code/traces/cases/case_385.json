@@ -1,0 +1,273 @@
+{
+  "case_id": "case_385",
+  "as_of": "2026-10-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope_id": "scope_890",
+      "scope_eligible": true,
+      "scope_region": "Colorado",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_315",
+        "scope_id": "scope_890",
+        "ad_id": "ad_97",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": 0,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1679"
+      ],
+      "spend_usd": 1435.56,
+      "qualifying_outcomes": 252,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.7,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 36,
+        "denominator": 588
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 588
+      },
+      "outcome_report_ids": [
+        "outcome-report_3530"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1748"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope_id": "scope_891",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": 115.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_317",
+        "scope_id": "scope_891",
+        "ad_id": "ad_98",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1680"
+      ],
+      "spend_usd": 1435.56,
+      "qualifying_outcomes": 180,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.98,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 744
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 744
+      },
+      "outcome_report_ids": [
+        "outcome-report_3532"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1749"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_98",
+      "scope": {
+        "scope_id": "scope_891"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 20,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_385",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_891"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_890"
+        },
+        "spend_usd": 1435.56,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 588
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_891"
+        },
+        "spend_usd": 1435.56,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 744
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_385",
+        "detail": "cost_per_outcome on fulfilled_first_app_order_from_new_install; budget $130, cutoff 2026-10-15, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_890",
+        "detail": "Eligible placement in Colorado (google_display). No scope cap."
+      },
+      {
+        "source_id": "scope_891",
+        "detail": "Eligible placement in Texas (google_display). Spend cap $115."
+      },
+      {
+        "source_id": "outcome-report_3530",
+        "detail": "Colorado fulfilled_first_app_order_from_new_install for ad_97: 252."
+      },
+      {
+        "source_id": "secondary-report_1748",
+        "detail": "seven_day_uninstall_rate was 36 of 588 (6.12%)."
+      },
+      {
+        "source_id": "ad-limit_315",
+        "detail": "Ad limit for (scope_890, ad_97): max_spend=$0.0. Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "outcome-report_3532",
+        "detail": "Texas fulfilled_first_app_order_from_new_install for ad_98: 180."
+      },
+      {
+        "source_id": "secondary-report_1749",
+        "detail": "seven_day_uninstall_rate was 48 of 744 (6.45%)."
+      },
+      {
+        "source_id": "ad-limit_317",
+        "detail": "Ad limit for (scope_891, ad_98): max_spend=$65.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1680",
+        "detail": "ad_98 ran in Texas on 2026-07-22 and spent $1435.56."
+      },
+      {
+        "source_id": "ad_98",
+        "detail": "Funded in Texas with $7.98 CPO and 6.45% secondary rate."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Passing but unallocated due to zero cap despite strong performance."
+      }
+    ],
+    "rationale": "You can utilize $65 of the unallocated budget from ad_97 in Colorado, which has passed secondary limits with a 6.12% uninstall rate and $5.70 CPO but lacks approval capacity. The funded placement (ad_98) in Texas is already at its $65 cap with a slightly higher cost per outcome ($7.98). No creative edits or new tests are requested."
+  }
+}

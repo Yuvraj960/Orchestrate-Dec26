@@ -1,0 +1,269 @@
+{
+  "case_id": "case_370",
+  "as_of": "2026-03-25",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_41",
+      "scope_id": "scope_883",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_309",
+        "scope_id": "scope_883",
+        "ad_id": "ad_41",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": 0,
+        "effective_on": "2026-03-24",
+        "reported_on": "2026-03-24",
+        "reason": "Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1668"
+      ],
+      "spend_usd": 679.84,
+      "qualifying_outcomes": 168,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.05,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 7.94,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 25,
+        "denominator": 315
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 315
+      },
+      "outcome_report_ids": [
+        "outcome-report_3507"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1737"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_42",
+      "scope_id": "scope_884",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 80.0,
+      "effective_cap_usd": 80.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_311",
+        "scope_id": "scope_884",
+        "ad_id": "ad_42",
+        "max_spend_usd": 80.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-03-24",
+        "reported_on": "2026-03-24",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1669"
+      ],
+      "spend_usd": 679.84,
+      "qualifying_outcomes": 120,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.67,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_fold8_return_rate",
+        "value": 4.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 328
+      },
+      "funnel_events": {
+        "featured_fold8_order_placed": 328
+      },
+      "outcome_report_ids": [
+        "outcome-report_3509"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1738"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_42",
+      "scope": {
+        "scope_id": "scope_884"
+      },
+      "allocation_usd": 80
+    }
+  ],
+  "unallocated_budget_usd": 80,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 41,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_370",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_883"
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "spend_usd": 679.84,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 328
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_370",
+        "detail": "cost_per_outcome on retained_eligible_fold8_switcher_order; budget $160, cutoff 2026-03-25, limit eligible_fold8_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_883",
+        "detail": "Eligible placement in California (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_884",
+        "detail": "Eligible placement in Texas (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_3507",
+        "detail": "California retained_eligible_fold8_switcher_order for ad_41: 168."
+      },
+      {
+        "source_id": "secondary-report_1737",
+        "detail": "eligible_fold8_return_rate was 25 of 315 (7.94%)."
+      },
+      {
+        "source_id": "ad-limit_309",
+        "detail": "Ad limit for (scope_883, ad_41): max_spend=$0.0. Updated operations approval for inventory for eligible Fold8 switchers. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "outcome-report_3509",
+        "detail": "Texas retained_eligible_fold8_switcher_order for ad_42: 120."
+      },
+      {
+        "source_id": "secondary-report_1738",
+        "detail": "eligible_fold8_return_rate was 16 of 328 (4.88%)."
+      },
+      {
+        "source_id": "ad-limit_311",
+        "detail": "Ad limit for (scope_884, ad_42): max_spend=$80.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1669",
+        "detail": "ad_42 ran in Texas on 2026-02-19 and spent $679.84."
+      },
+      {
+        "source_id": "ad_42",
+        "detail": "Video segment at 00:13-00:15 ('I just need my shirt off') is the highest CTA driver per 100 views."
+      }
+    ],
+    "rationale": "We can utilize an additional $80 in unallocated budget for retained Fold8 switcher orders, bringing total funded spend to $160. Currently, only ad_42 in Texas is active with $80 funded and a secondary limit pass rate of 4.88%, while $80 remains unspent across all placements. No creative edits or new tests are requested."
+  }
+}

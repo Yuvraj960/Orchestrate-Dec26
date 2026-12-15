@@ -1,0 +1,265 @@
+{
+  "case_id": "case_312",
+  "as_of": "2026-12-17",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope_id": "scope_838",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 145.0,
+      "effective_cap_usd": 145.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_269",
+        "scope_id": "scope_838",
+        "ad_id": "ad_67",
+        "max_spend_usd": 145.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-16",
+        "reported_on": "2026-12-16",
+        "reason": "Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1602"
+      ],
+      "spend_usd": 941.05,
+      "qualifying_outcomes": 198,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.75,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 5.56,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 792
+      },
+      "funnel_events": {
+        "retailer_order_started": 792
+      },
+      "outcome_report_ids": [
+        "outcome-report_3369"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1671"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_68",
+      "scope_id": "scope_839",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 72.0,
+      "effective_cap_usd": 72.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_271",
+        "scope_id": "scope_839",
+        "ad_id": "ad_68",
+        "max_spend_usd": 72.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-16",
+        "reported_on": "2026-12-16",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1603"
+      ],
+      "spend_usd": 941.05,
+      "qualifying_outcomes": 132,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "stock_related_cancellation_rate",
+        "value": 6.35,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 693
+      },
+      "funnel_events": {
+        "retailer_order_started": 693
+      },
+      "outcome_report_ids": [
+        "outcome-report_3371"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1672"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_67",
+      "scope": {
+        "scope_id": "scope_838"
+      },
+      "allocation_usd": 145
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 20,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_312",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_838"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 792
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_839"
+        },
+        "spend_usd": 941.05,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_312",
+        "detail": "cost_per_outcome on fulfilled_featured_multipack_order; budget $145, cutoff 2026-12-17, limit stock_related_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_838",
+        "detail": "Eligible placement in Greater London (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_839",
+        "detail": "Eligible placement in West Midlands (youtube_in_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_3369",
+        "detail": "Greater London fulfilled_featured_multipack_order for ad_67: 198."
+      },
+      {
+        "source_id": "secondary-report_1671",
+        "detail": "stock_related_cancellation_rate was 44 of 792 (5.56%)."
+      },
+      {
+        "source_id": "ad-limit_269",
+        "detail": "Ad limit for (scope_838, ad_67): max_spend=$145.0. Updated operations approval for featured multipacks in the local fulfillment window. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "delivery_1602",
+        "detail": "ad_67 ran in Greater London on 2026-11-14 and spent $941.05."
+      },
+      {
+        "source_id": "outcome-report_3371",
+        "detail": "West Midlands fulfilled_featured_multipack_order for ad_68: 132."
+      },
+      {
+        "source_id": "secondary-report_1672",
+        "detail": "stock_related_cancellation_rate was 44 of 693 (6.35%)."
+      },
+      {
+        "source_id": "ad-limit_271",
+        "detail": "Ad limit for (scope_839, ad_68): max_spend=$72.0. Approved local backup capacity."
+      }
+    ],
+    "rationale": "We can utilize the full $145.00 budget across ad_67 in Greater London, as it has already spent its entire cap with zero unallocated funds remaining before the December 20th cutoff. This placement successfully fulfilled 198 featured multipack orders at a cost per outcome of $4.75 while maintaining a stock-related cancellation rate of 5.56%, which is well within the 8.0% limit. No additional spend can be added because the current allocation has reached its maximum cap."
+  }
+}
