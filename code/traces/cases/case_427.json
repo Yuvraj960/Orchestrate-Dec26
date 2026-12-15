@@ -1,0 +1,312 @@
+{
+  "case_id": "case_427",
+  "as_of": "2026-10-09",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_135",
+      "scope_id": "scope_244",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_701"
+      ],
+      "spend_usd": 212.49,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.9,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.68,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 33,
+        "denominator": 309
+      },
+      "funnel_events": {
+        "starter_review_opened": 317
+      },
+      "outcome_report_ids": [
+        "outcome-report_1458"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_799"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_185",
+      "scope_id": "scope_244",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_702"
+      ],
+      "spend_usd": 212.49,
+      "qualifying_outcomes": 78,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 2.72,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 10.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 276
+      },
+      "funnel_events": {
+        "starter_review_opened": 531
+      },
+      "outcome_report_ids": [
+        "outcome-report_1460"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_800"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_136",
+      "scope_id": "scope_245",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_703"
+      ],
+      "spend_usd": 180.63,
+      "qualifying_outcomes": 93,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 1.94,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_exercise_test_failure_rate",
+        "value": 11.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 375
+      },
+      "funnel_events": {
+        "starter_review_opened": 651
+      },
+      "outcome_report_ids": [
+        "outcome-report_1462"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_801"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_185",
+      "scope": {
+        "scope_id": "scope_244"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 1,
+  "valid_source_ids_count": 25,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_427",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening copy line: 'Run one prompt across multiple models...' (Control) vs. 'Run the starter tests before submitting your first agent-change review.' (Treatment)"
+        ],
+        "held_fixed": [
+          "Audience (Northeast), Platform (LinkedIn Feed), Media Asset, CTA ('Open the starter exercise'), Spend ($212.49 per arm)"
+        ],
+        "finding": "Arm B (Treatment) achieved 78 outcomes at $2.72 CPO with a 10.87% secondary failure rate (30/276), while Arm A (Control) yielded only 36 outcomes at $5.90 CPO with a 10.68% secondary failure rate (33/309). Both arms passed the <=12.0% secondary limit, but the treatment delivered significantly higher volume and lower cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_427",
+        "detail": "cost_per_outcome on first_submitted_review_of_passing_agent_change; budget $125, cutoff 2026-10-09, limit first_exercise_test_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_244",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_245",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1458",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_135: 36."
+      },
+      {
+        "source_id": "secondary-report_799",
+        "detail": "first_exercise_test_failure_rate was 33 of 309 (10.68%)."
+      },
+      {
+        "source_id": "outcome-report_1460",
+        "detail": "Northeast first_submitted_review_of_passing_agent_change for ad_185: 78."
+      },
+      {
+        "source_id": "secondary-report_800",
+        "detail": "first_exercise_test_failure_rate was 30 of 276 (10.87%)."
+      },
+      {
+        "source_id": "delivery_702",
+        "detail": "ad_185 ran in Northeast on 2026-07-30 and spent $212.49."
+      },
+      {
+        "source_id": "outcome-report_1462",
+        "detail": "West Coast first_submitted_review_of_passing_agent_change for ad_136: 93."
+      },
+      {
+        "source_id": "secondary-report_801",
+        "detail": "first_exercise_test_failure_rate was 42 of 375 (11.2%)."
+      },
+      {
+        "source_id": "ab-test_427",
+        "detail": "Completed comparison with 2 arms reported on 2026-08-08."
+      }
+    ],
+    "rationale": "We can claim that adding the specific opening line 'Run the starter tests before submitting your first agent-change review.' to the ad copy drove a significant increase in confirmed outcomes (78 vs. 36) for funded ad ad_185, while maintaining a secondary failure rate of 10.87% within the 12.0% cap."
+  }
+}

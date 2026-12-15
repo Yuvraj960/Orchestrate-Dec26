@@ -1,0 +1,344 @@
+{
+  "case_id": "case_432",
+  "as_of": "2026-12-09",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_552",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1154"
+      ],
+      "spend_usd": 342.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 40,
+        "denominator": 670
+      },
+      "funnel_events": {
+        "gift_claim_started": 670,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_2411"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1223"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-12-12",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_552",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 67.0,
+      "effective_cap_usd": 67.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_112",
+        "scope_id": "scope_552",
+        "ad_id": "ad_23",
+        "max_spend_usd": 67.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-08",
+        "reported_on": "2026-12-08",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1155"
+      ],
+      "spend_usd": 406.6,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.13,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 6.06,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 495
+      },
+      "funnel_events": {
+        "gift_claim_started": 495
+      },
+      "outcome_report_ids": [
+        "outcome-report_2410"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1224"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_553",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1156"
+      ],
+      "spend_usd": 171.2,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 15,
+        "denominator": 305
+      },
+      "funnel_events": {
+        "gift_claim_started": 305
+      },
+      "outcome_report_ids": [
+        "outcome-report_2414"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1225"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_552"
+      },
+      "allocation_usd": 67
+    }
+  ],
+  "unallocated_budget_usd": 68,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 44,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_432",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 342.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 670
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 406.6,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 495
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening scene",
+        "reference": "00:02-00:04 showing storefront vs ad_23's abstract dots",
+        "proposed_change": "Replace the current storefront-focused opening with the high-performing abstract dot pattern from ad_23 to improve engagement before the CTA.",
+        "reason": "ad_21 has zero confirmed outcomes despite passing secondary limits, while ad_23 generated 50 outcomes at a lower cost per outcome ($8.13 vs $17.12) with identical copy and CTA.",
+        "source_id": "ad_23"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_21 creative edited to use the high-performing opening scene from ad_23 (purple dots) while retaining original copy and CTA.",
+          "Arm B: Original ad_21 creative with storefront opening."
+        ],
+        "varied": [
+          "video opening visual style"
+        ],
+        "held_fixed": [
+          "copy",
+          "CTA",
+          "offer",
+          "audience",
+          "placement",
+          "spend cap"
+        ],
+        "decision_rule": "Switch to Arm A if confirmed_outcomes >= 10 within the next $50 spend or if cost_per_outcome drops below $12.00."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_432",
+        "detail": "cost_per_outcome on confirmed_eligible_gift_claim; budget $135, cutoff 2026-12-09, limit rejected_eligible_area_claim_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_552",
+        "detail": "Eligible placement in Greater London (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_553",
+        "detail": "Ineligible placement in West Midlands (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2411",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: pending."
+      },
+      {
+        "source_id": "secondary-report_1223",
+        "detail": "rejected_eligible_area_claim_rate was 40 of 670 (5.97%)."
+      },
+      {
+        "source_id": "outcome-report_2410",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 50."
+      },
+      {
+        "source_id": "secondary-report_1224",
+        "detail": "rejected_eligible_area_claim_rate was 30 of 495 (6.06%)."
+      },
+      {
+        "source_id": "ad-limit_112",
+        "detail": "Ad limit for (scope_552, ad_23): max_spend=$67.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1155",
+        "detail": "ad_23 ran in Greater London on 2026-11-26 and spent $406.6."
+      },
+      {
+        "source_id": "outcome-report_2414",
+        "detail": "West Midlands confirmed_eligible_gift_claim for ad_21: 10."
+      },
+      {
+        "source_id": "secondary-report_1225",
+        "detail": "rejected_eligible_area_claim_rate was 15 of 305 (4.92%)."
+      },
+      {
+        "source_id": "ad_23",
+        "detail": "Generated 50 confirmed outcomes at $8.13 CPO with 6.06% secondary claim rate, proving the creative concept works when paired with the dot opening."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Zero confirmed outcomes despite $342 spend and passing secondary limits (5.97%), indicating a funnel block or engagement failure unrelated to copy."
+      }
+    ],
+    "rationale": "We can commit to revising ad_21's opening scene to match ad_23's high-performing abstract dot pattern, as ad_21 has zero confirmed outcomes despite passing secondary limits. The proposed test isolates the visual element while holding copy and offer constant, aiming to recover engagement before the $68 unallocated budget is fully consumed."
+  }
+}

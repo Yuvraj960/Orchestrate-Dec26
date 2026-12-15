@@ -1,0 +1,256 @@
+{
+  "case_id": "case_487",
+  "as_of": "2026-01-27",
+  "question_spec": {
+    "min_confirmed_outcomes": 9,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_01",
+      "scope_id": "scope_576",
+      "scope_eligible": true,
+      "scope_region": "New York City",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1190"
+      ],
+      "spend_usd": 89.35,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.52,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 105
+      },
+      "funnel_events": {
+        "kit_request_started": 105
+      },
+      "outcome_report_ids": [
+        "outcome-report_2491"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1259"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-01-31",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_05",
+      "scope_id": "scope_576",
+      "scope_eligible": true,
+      "scope_region": "New York City",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 60.0,
+      "effective_cap_usd": 60.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_114",
+        "scope_id": "scope_576",
+        "ad_id": "ad_05",
+        "max_spend_usd": 60.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-26",
+        "reported_on": "2026-01-26",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1191"
+      ],
+      "spend_usd": 89.35,
+      "qualifying_outcomes": 11,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.12,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 8,
+        "denominator": 81
+      },
+      "funnel_events": {
+        "kit_request_started": 81
+      },
+      "outcome_report_ids": [
+        "outcome-report_2490"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1260"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_05",
+      "scope": {
+        "scope_id": "scope_576"
+      },
+      "allocation_usd": 60
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 21,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_487",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 105
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_576"
+        },
+        "spend_usd": 89.35,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 81
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_487",
+        "detail": "cost_per_outcome on confirmed_eligible_kit_request; budget $120, cutoff 2026-01-27, limit kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_576",
+        "detail": "Eligible placement in New York City (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2491",
+        "detail": "New York City confirmed_eligible_kit_request for ad_01: pending."
+      },
+      {
+        "source_id": "secondary-report_1259",
+        "detail": "kit_eligibility_rejection_rate was 10 of 105 (9.52%)."
+      },
+      {
+        "source_id": "outcome-report_2490",
+        "detail": "New York City confirmed_eligible_kit_request for ad_05: 11."
+      },
+      {
+        "source_id": "secondary-report_1260",
+        "detail": "kit_eligibility_rejection_rate was 8 of 81 (9.88%)."
+      },
+      {
+        "source_id": "ad-limit_114",
+        "detail": "Ad limit for (scope_576, ad_05): max_spend=$60.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1191",
+        "detail": "ad_05 ran in New York City on 2026-01-16 and spent $89.35."
+      },
+      {
+        "source_id": "ad_05",
+        "detail": "Delivered $89.35 with 11 confirmed outcomes and 9.88% secondary rejection rate."
+      },
+      {
+        "source_id": "ad_01",
+        "detail": "Passing eligibility (9.52%) but unallocated due to lack of confirmed outcomes."
+      }
+    ],
+    "rationale": "We cannot commit the full $120 today because only ad_05 is funded ($60 cap reached), while ad_01 remains unallocated despite passing its secondary limit; funding it requires verified kit requests which are currently pending fulfillment confirmation. To meet the client's requirement of at least 9 confirmed outcomes before funding an unproven option, we must wait for the fulfillment system to confirm the 81 funnel-only requests from ad_05 and potentially the 105 from ad_01, as secondary limits alone do not satisfy the 'confirmed outcome' condition. The $60 currently funded in New York City is performing well at $8.12 CPO with a 9.88% rejection rate, but no additional budget can be allocated until the unproven option (ad_01) generates the necessary verified data."
+  }
+}

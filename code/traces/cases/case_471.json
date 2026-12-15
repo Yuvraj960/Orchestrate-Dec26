@@ -1,0 +1,313 @@
+{
+  "case_id": "case_471",
+  "as_of": "2026-05-16",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_33",
+      "scope_id": "scope_152",
+      "scope_eligible": true,
+      "scope_region": "Mumbai",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_561"
+      ],
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 112,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.76,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 8.74,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 72,
+        "denominator": 824
+      },
+      "funnel_events": {
+        "case_order_placed": 1616
+      },
+      "outcome_report_ids": [
+        "outcome-report_1178"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_651"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_153",
+      "scope_id": "scope_152",
+      "scope_eligible": true,
+      "scope_region": "Mumbai",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_562"
+      ],
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 184,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.33,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 9.2,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 696
+      },
+      "funnel_events": {
+        "case_order_placed": 1568
+      },
+      "outcome_report_ids": [
+        "outcome-report_1180"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_652"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_34",
+      "scope_id": "scope_153",
+      "scope_eligible": false,
+      "scope_region": "Delhi NCR",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_563"
+      ],
+      "spend_usd": 834.4,
+      "qualifying_outcomes": 224,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.73,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_case_return_rate",
+        "value": 9.32,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 88,
+        "denominator": 944
+      },
+      "funnel_events": {
+        "case_order_placed": 2248
+      },
+      "outcome_report_ids": [
+        "outcome-report_1182"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_653"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_153",
+      "scope": {
+        "scope_id": "scope_152"
+      },
+      "allocation_usd": 150
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 23,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_471",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 824
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_152"
+        },
+        "spend_usd": 981.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 9.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 696
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_471",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Opening line copy: 'Check your iPhone model...' vs 'Find the Stack Leatherette case...'",
+          "Ad ID (ad_33 vs ad_153)"
+        ],
+        "held_fixed": [
+          "Audience eligibility, platform (Instagram feed), placement (Mumbai), delivery dates, media asset, offer, original body copy, CTA label, and total spend ($981.60 per arm)"
+        ],
+        "finding": "Arm B (ad_153) achieved a significantly lower cost per outcome ($5.33 vs $8.76) with 184 outcomes compared to Arm A's 112, while both met the secondary eligible case return rate limit (9.2% and 8.74% respectively). The test is valid as pooling was confirmed for both arms."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_471",
+        "detail": "cost_per_outcome on retained_eligible_stack_case_order; budget $150, cutoff 2026-05-16, limit eligible_case_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_152",
+        "detail": "Eligible placement in Mumbai (instagram_feed). Spend cap $150."
+      },
+      {
+        "source_id": "scope_153",
+        "detail": "Ineligible placement in Delhi NCR (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_1178",
+        "detail": "Mumbai retained_eligible_stack_case_order for ad_33: 112."
+      },
+      {
+        "source_id": "secondary-report_651",
+        "detail": "eligible_case_return_rate was 72 of 824 (8.74%)."
+      },
+      {
+        "source_id": "outcome-report_1180",
+        "detail": "Mumbai retained_eligible_stack_case_order for ad_153: 184."
+      },
+      {
+        "source_id": "secondary-report_652",
+        "detail": "eligible_case_return_rate was 64 of 696 (9.2%)."
+      },
+      {
+        "source_id": "delivery_562",
+        "detail": "ad_153 ran in Mumbai on 2025-12-14 and spent $981.6."
+      },
+      {
+        "source_id": "outcome-report_1182",
+        "detail": "Delhi NCR retained_eligible_stack_case_order for ad_34: 224."
+      },
+      {
+        "source_id": "secondary-report_653",
+        "detail": "eligible_case_return_rate was 88 of 944 (9.32%)."
+      },
+      {
+        "source_id": "ab-test_471",
+        "detail": "Completed comparison with 2 arms reported on 2025-12-23."
+      }
+    ],
+    "rationale": "The team can apply the proposed creative edit in Mumbai before the next flight because the funded placement (ad_153) already utilized the winning opening line ('Check your iPhone model...') and successfully delivered $150 across 184 confirmed outcomes with a compliant secondary rate of 9.2%. The A/B test confirms this specific copy variation drove superior performance compared to the control, validating its readiness for immediate deployment."
+  }
+}

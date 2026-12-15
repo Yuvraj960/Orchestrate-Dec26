@@ -1,0 +1,273 @@
+{
+  "case_id": "case_488",
+  "as_of": "2026-04-23",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope_id": "scope_961",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 155.0,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_383",
+        "scope_id": "scope_961",
+        "ad_id": "ad_75",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-22",
+        "reported_on": "2026-04-22",
+        "reason": "Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1779"
+      ],
+      "spend_usd": 283.92,
+      "qualifying_outcomes": 88,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.62,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 55,
+        "denominator": 352
+      },
+      "funnel_events": {
+        "test_drive_booked": 352
+      },
+      "outcome_report_ids": [
+        "outcome-report_3738"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1848"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_76",
+      "scope_id": "scope_962",
+      "scope_eligible": true,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 77.0,
+      "effective_cap_usd": 77.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_385",
+        "scope_id": "scope_962",
+        "ad_id": "ad_76",
+        "max_spend_usd": 77.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-04-22",
+        "reported_on": "2026-04-22",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1780"
+      ],
+      "spend_usd": 283.92,
+      "qualifying_outcomes": 64,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.44,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "dealer_no_show_rate",
+        "value": 15.07,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 18.0,
+        "meets_limit": true,
+        "numerator": 44,
+        "denominator": 292
+      },
+      "funnel_events": {
+        "test_drive_booked": 292
+      },
+      "outcome_report_ids": [
+        "outcome-report_3740"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1849"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_75",
+      "scope": {
+        "scope_id": "scope_961"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 47,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_488",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_961"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 352
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_962"
+        },
+        "spend_usd": 283.92,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_488",
+        "detail": "cost_per_outcome on attended_eligible_kangoo_e_tech_test_drive; budget $155, cutoff 2026-04-23, limit dealer_no_show_rate <= 18.0%."
+      },
+      {
+        "source_id": "scope_961",
+        "detail": "Eligible placement in Greater London (instagram_stories). Spend cap $155."
+      },
+      {
+        "source_id": "scope_962",
+        "detail": "Eligible placement in West Midlands (instagram_stories). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_3738",
+        "detail": "Greater London attended_eligible_kangoo_e_tech_test_drive for ad_75: 88."
+      },
+      {
+        "source_id": "secondary-report_1848",
+        "detail": "dealer_no_show_rate was 55 of 352 (15.62%)."
+      },
+      {
+        "source_id": "ad-limit_383",
+        "detail": "Ad limit for (scope_961, ad_75): max_spend=$155.0. Updated operations approval for eligible dealer appointments by trim and market. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "delivery_1779",
+        "detail": "ad_75 ran in Greater London on 2026-04-07 and spent $283.92."
+      },
+      {
+        "source_id": "outcome-report_3740",
+        "detail": "West Midlands attended_eligible_kangoo_e_tech_test_drive for ad_76: 64."
+      },
+      {
+        "source_id": "secondary-report_1849",
+        "detail": "dealer_no_show_rate was 44 of 292 (15.07%)."
+      },
+      {
+        "source_id": "ad-limit_385",
+        "detail": "Ad limit for (scope_962, ad_76): max_spend=$77.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Delivered $3.23 CPO with 15.62% no-show rate in Greater London."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Delivered $4.44 CPO with 15.07% no-show rate in West Midlands."
+      }
+    ],
+    "rationale": "You have exactly $0 unallocated budget remaining for the April 27 cutoff, as the full $155 cap on ad_75 in Greater London has been fully spent. While ad_76 in West Midlands passed its secondary limit with a lower no-show rate of 15.07%, it is not funded and therefore cannot be used for additional spend before the deadline."
+  }
+}

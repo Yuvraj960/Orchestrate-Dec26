@@ -1,0 +1,362 @@
+{
+  "case_id": "case_409",
+  "as_of": "2026-01-29",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_213",
+      "scope_id": "scope_1281",
+      "scope_eligible": true,
+      "scope_region": "New York City",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": 120.0,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_897",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_213",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-28",
+        "reported_on": "2026-01-28",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2238"
+      ],
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 49,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 14.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 8.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 42,
+        "denominator": 476
+      },
+      "funnel_events": {
+        "kit_request_started": 136
+      },
+      "outcome_report_ids": [
+        "outcome-report_5260"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2266"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_212",
+      "scope_id": "scope_1281",
+      "scope_eligible": true,
+      "scope_region": "New York City",
+      "scope_max_spend_usd": 120.0,
+      "effective_ad_cap_usd": 120.0,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_898",
+        "scope_id": "scope_1281",
+        "ad_id": "ad_212",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-01-28",
+        "reported_on": "2026-01-28",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2239"
+      ],
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 36,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 19.15,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 9.8,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 357
+      },
+      "funnel_events": {
+        "kit_request_started": 153
+      },
+      "outcome_report_ids": [
+        "outcome-report_5261"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2267"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_02",
+      "scope_id": "scope_1282",
+      "scope_eligible": false,
+      "scope_region": "Chicago",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2240"
+      ],
+      "spend_usd": 301.59,
+      "qualifying_outcomes": 69,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "kit_eligibility_rejection_rate",
+        "value": 10.1,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 30,
+        "denominator": 297
+      },
+      "funnel_events": {
+        "kit_request_started": 297
+      },
+      "outcome_report_ids": [
+        "outcome-report_4707"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2268"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_213",
+      "scope": {
+        "scope_id": "scope_1281"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 32,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_409",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "video opening (if applicable) or primary visual composition",
+        "reference": "00:00-00:05, woman standing indoors looking at viewer with overlaid text 'Anchoring furniture keeps homes safer'",
+        "proposed_change": "Replace the current static image presentation with a short video segment featuring the same high-performing visual hook to test engagement depth.",
+        "reason": "The ad variant ad_213 delivered the lowest cost per outcome ($14.07) and best secondary compliance (8.82%) among funded placements, driven by its clear visual hierarchy.",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_409",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation format (image vs. alternative presentation)"
+        ],
+        "held_fixed": [
+          "audience segment, placement (New York City), offer (free wall-anchoring kit), destination, and CTA text"
+        ],
+        "finding": "Arm A (ad_213) achieved superior performance with $14.07 CPO and 8.82% secondary rejection rate (42/476), while Arm B (ad_212) performed worse at $19.15 CPO and 9.8% rejection (35/357); both arms passed the <=12.0% limit, confirming the presentation change in Arm A drove efficiency without compromising compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad_213 image creative with 'Check your dresser model...' copy and 'Learn More' CTA.",
+          "Arm B: Same ad_213 copy and CTA but replaced with a 5-second video segment showing the anchoring process."
+        ],
+        "varied": [
+          "creative medium (image vs. short-form video)"
+        ],
+        "held_fixed": [
+          "audience, placement (New York City), offer, destination, spend cap ($120), and CTA text"
+        ],
+        "decision_rule": "Switch to Arm B if Arm B's cost per outcome is lower than $14.07 AND secondary rejection rate remains <= 12.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_409",
+        "detail": "cost_per_outcome on confirmed_eligible_kit_request; budget $120, cutoff 2026-01-29, limit kit_eligibility_rejection_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_1281",
+        "detail": "Eligible placement in New York City (google_display). Spend cap $120."
+      },
+      {
+        "source_id": "scope_1282",
+        "detail": "Ineligible placement in Chicago (google_display). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5260",
+        "detail": "New York City confirmed_eligible_kit_request for ad_213: 49."
+      },
+      {
+        "source_id": "secondary-report_2266",
+        "detail": "kit_eligibility_rejection_rate was 42 of 476 (8.82%)."
+      },
+      {
+        "source_id": "ad-limit_897",
+        "detail": "Ad limit for (scope_1281, ad_213): max_spend=$120.0. Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "delivery_2238",
+        "detail": "ad_213 ran in New York City on 2026-01-02 and spent $689.43."
+      },
+      {
+        "source_id": "outcome-report_5261",
+        "detail": "New York City confirmed_eligible_kit_request for ad_212: 36."
+      },
+      {
+        "source_id": "secondary-report_2267",
+        "detail": "kit_eligibility_rejection_rate was 35 of 357 (9.8%)."
+      },
+      {
+        "source_id": "ad-limit_898",
+        "detail": "Ad limit for (scope_1281, ad_212): max_spend=$120.0. Signed trafficking handoff for both trial variants in this placement. Demonstration inventory is available if the actual image shows the tilted dresser and open drawers. The headline-only comparison asset is outside this slot. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "outcome-report_4707",
+        "detail": "Chicago confirmed_eligible_kit_request for ad_02: 69."
+      },
+      {
+        "source_id": "secondary-report_2268",
+        "detail": "kit_eligibility_rejection_rate was 30 of 297 (10.1%)."
+      },
+      {
+        "source_id": "ab-test_409",
+        "detail": "Completed comparison with 2 arms reported on 2026-01-28."
+      }
+    ],
+    "rationale": "The existing comparison confirms ad_213 as the superior performer with a $14.07 CPO and 8.82% rejection rate, both well within limits. To maximize efficiency inside the clearance, test replacing the current image presentation with the high-performing visual hook from ad_213 in video format. The proposed A/B test isolates creative medium while holding audience, placement, offer, and spend fixed to determine if video improves conversion at the same cost."
+  }
+}

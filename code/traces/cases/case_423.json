@@ -1,0 +1,265 @@
+{
+  "case_id": "case_423",
+  "as_of": "2026-09-16",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_63",
+      "scope_id": "scope_908",
+      "scope_eligible": true,
+      "scope_region": "designated area A",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": 0.0,
+      "effective_cap_usd": 0.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_335",
+        "scope_id": "scope_908",
+        "ad_id": "ad_63",
+        "max_spend_usd": 0.0,
+        "remaining_capacity": 0,
+        "effective_on": "2026-09-15",
+        "reported_on": "2026-09-15",
+        "reason": "Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1705"
+      ],
+      "spend_usd": 486.0,
+      "qualifying_outcomes": 126,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.86,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 2.54,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 18,
+        "denominator": 708
+      },
+      "funnel_events": {
+        "eligible_app_install": 708
+      },
+      "outcome_report_ids": [
+        "outcome-report_3584"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1774"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_64",
+      "scope_id": "scope_909",
+      "scope_eligible": true,
+      "scope_region": "designated area B",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": 70.0,
+      "effective_cap_usd": 70.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_337",
+        "scope_id": "scope_909",
+        "ad_id": "ad_64",
+        "max_spend_usd": 70.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-15",
+        "reported_on": "2026-09-15",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1706"
+      ],
+      "spend_usd": 486.0,
+      "qualifying_outcomes": 90,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.4,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "install_eligibility_rejection_rate",
+        "value": 1.92,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 5.0,
+        "meets_limit": true,
+        "numerator": 12,
+        "denominator": 624
+      },
+      "funnel_events": {
+        "eligible_app_install": 624
+      },
+      "outcome_report_ids": [
+        "outcome-report_3586"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1775"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_64",
+      "scope": {
+        "scope_id": "scope_909"
+      },
+      "allocation_usd": 70
+    }
+  ],
+  "unallocated_budget_usd": 70,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 21,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_423",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_909"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_908"
+        },
+        "spend_usd": 486.0,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 708
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_909"
+        },
+        "spend_usd": 486.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 624
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_423",
+        "detail": "cost_per_outcome on eligible_attributed_first_app_open; budget $140, cutoff 2026-09-16, limit install_eligibility_rejection_rate <= 5.0%."
+      },
+      {
+        "source_id": "scope_908",
+        "detail": "Eligible placement in designated area A (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_909",
+        "detail": "Eligible placement in designated area B (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "outcome-report_3584",
+        "detail": "designated area A eligible_attributed_first_app_open for ad_63: 126."
+      },
+      {
+        "source_id": "secondary-report_1774",
+        "detail": "install_eligibility_rejection_rate was 18 of 708 (2.54%)."
+      },
+      {
+        "source_id": "ad-limit_335",
+        "detail": "Ad limit for (scope_908, ad_63): max_spend=$0.0. Updated operations approval for campaign delivery in eligible adult exercise areas. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "outcome-report_3586",
+        "detail": "designated area B eligible_attributed_first_app_open for ad_64: 90."
+      },
+      {
+        "source_id": "secondary-report_1775",
+        "detail": "install_eligibility_rejection_rate was 12 of 624 (1.92%)."
+      },
+      {
+        "source_id": "ad-limit_337",
+        "detail": "Ad limit for (scope_909, ad_64): max_spend=$70.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "delivery_1706",
+        "detail": "ad_64 ran in designated area B on 2026-09-03 and spent $486."
+      }
+    ],
+    "rationale": "You can utilize $70 in unallocated budget for eligible first app opens before the September 18 cutoff. This amount is available because ad_64 has already consumed its $70 cap despite generating 90 confirmed outcomes and passing the secondary limit at 1.92%. The remaining $70 from your total $140 budget sits unspent, while ad_63 remains eligible but unfunded due to a zero-cap constraint."
+  }
+}

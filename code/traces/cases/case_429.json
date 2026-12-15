@@ -1,0 +1,291 @@
+{
+  "case_id": "case_429",
+  "as_of": "2026-10-23",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_548",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1148"
+      ],
+      "spend_usd": 479.85,
+      "qualifying_outcomes": 115,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.17,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_attempt_assigned_test_link_share",
+        "value": 93.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 94.0,
+        "meets_limit": false,
+        "numerator": 93,
+        "denominator": 100
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 318
+      },
+      "outcome_report_ids": [
+        "outcome-report_2395"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2524"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_108",
+      "scope_id": "scope_548",
+      "scope_eligible": true,
+      "scope_region": "US Eastern",
+      "scope_max_spend_usd": 140.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 140.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1149"
+      ],
+      "spend_usd": 479.85,
+      "qualifying_outcomes": 85,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.65,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_attempt_assigned_test_link_share",
+        "value": 92.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": ">=",
+        "limit": 94.0,
+        "meets_limit": false,
+        "numerator": 92,
+        "denominator": 100
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 435
+      },
+      "outcome_report_ids": [
+        "outcome-report_2397"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2525"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_107",
+      "scope_id": "scope_549",
+      "scope_eligible": false,
+      "scope_region": "São Paulo",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1150"
+      ],
+      "spend_usd": 479.85,
+      "qualifying_outcomes": 140,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "first_attempt_assigned_test_link_share",
+        "value": null,
+        "unit": "percent",
+        "status": "unavailable",
+        "operator": ">=",
+        "limit": 94.0,
+        "meets_limit": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "funnel_events": {
+        "assigned_test_checkout_started": 575
+      },
+      "outcome_report_ids": [
+        "outcome-report_2400"
+      ],
+      "secondary_report_ids": [],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [],
+  "unallocated_budget_usd": 140,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 57,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_429",
+    "allocations_json": [],
+    "unallocated_budget_usd": 140,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_548"
+        },
+        "spend_usd": 479.85,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 93.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false,
+          "numerator": 93,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_548"
+        },
+        "spend_usd": 479.85,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_attempt_assigned_test_link_share",
+          "value": 92.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 94.0,
+          "meets_limit": false,
+          "numerator": 92,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "element": "video opening scene",
+        "reference": "00:00-00:04 (Man speaking directly to camera)",
+        "proposed_change": "Replace the current opening with a blue screen displaying 'Now that you can build faster' and an abstract shape, matching ad_108's style.",
+        "reason": "ad_107 currently fails the secondary limit at 93.0% (needs >=94.0%). While creative edits cannot retroactively fix historical performance data, switching to the higher-performing visual style of ad_108 is the only viable path forward for future testing.",
+        "source_id": "ad_107"
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "element": "video opening scene",
+        "reference": "00:00-00:04 (Blue screen with text 'Now that you can build faster' and abstract shape)",
+        "proposed_change": "Adopt this visual style as the standard for all US Eastern Stripe test-mode ads to ensure consistency.",
+        "reason": "ad_108 also failed the secondary limit at 92.0%, but its distinct opening style is the only differentiator available in the current asset pool; no other ad variant offers a proven alternative visual hook.",
+        "source_id": "ad_108"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_429",
+        "detail": "cost_per_outcome on first_completed_assigned_test_mode_checkout; budget $140, cutoff 2026-10-23, limit first_attempt_assigned_test_link_share >= 94.0%."
+      },
+      {
+        "source_id": "scope_548",
+        "detail": "Eligible placement in US Eastern (facebook_feed). Spend cap $140."
+      },
+      {
+        "source_id": "scope_549",
+        "detail": "Ineligible placement in São Paulo (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2395",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_107: 115."
+      },
+      {
+        "source_id": "secondary-report_2524",
+        "detail": "first_attempt_assigned_test_link_share was 93 of 100 (93.0%)."
+      },
+      {
+        "source_id": "outcome-report_2397",
+        "detail": "US Eastern first_completed_assigned_test_mode_checkout for ad_108: 85."
+      },
+      {
+        "source_id": "secondary-report_2525",
+        "detail": "first_attempt_assigned_test_link_share was 92 of 100 (92.0%)."
+      },
+      {
+        "source_id": "outcome-report_2400",
+        "detail": "São Paulo first_completed_assigned_test_mode_checkout for ad_107: 140."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Secondary limit failed at 93.0% (93/100) with a complement rate of 7.0%, requiring +1 failure to reach the 94.0% threshold."
+      },
+      {
+        "source_id": "ad_108",
+        "detail": "Secondary limit failed at 92.0% (92/100) with a complement rate of 8.0%, requiring +1 failure to reach the 94.0% threshold."
+      }
+    ],
+    "rationale": "No ads can go live today because both ad_107 and ad_108 failed the first-attempt routing requirement, achieving only 93.0% and 92.0% respectively against the mandatory 94.0% floor. Consequently, $0 was allocated and the full $140 budget remains unspent. Creative recommendations focus on adopting the visual style of ad_108 for future iterations, as it is the only distinct asset available."
+  }
+}

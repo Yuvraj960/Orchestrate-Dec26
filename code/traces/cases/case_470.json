@@ -1,0 +1,309 @@
+{
+  "case_id": "case_470",
+  "as_of": "2026-07-24",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {
+      "ad_101": 5.85,
+      "ad_102": 7.1
+    },
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": true,
+    "projected_reservation_mode": true,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_564",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_742",
+        "scope_id": "scope_564",
+        "ad_id": "ad_102",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      "delivery_ids": [
+        "delivery_1172"
+      ],
+      "spend_usd": 988.47,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "net_value",
+        "value": -44.0,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 35,
+        "denominator": 595
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 595
+      },
+      "outcome_report_ids": [
+        "outcome-report_2452"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1241"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 7.1,
+      "incentive_cost_usd": 0.6
+    },
+    {
+      "ad_variant_id": "ad_101",
+      "scope_id": "scope_564",
+      "scope_eligible": true,
+      "scope_region": "Los Angeles",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_740",
+        "scope_id": "scope_564",
+        "ad_id": "ad_101",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-23",
+        "reported_on": "2026-07-23",
+        "reason": "Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      "delivery_ids": [
+        "delivery_1173"
+      ],
+      "spend_usd": 988.47,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "net_value",
+        "value": -35.25,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 6.19,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 54,
+        "denominator": 873
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 873
+      },
+      "outcome_report_ids": [
+        "outcome-report_2451"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1242"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 5.85,
+      "incentive_cost_usd": 0.6
+    },
+    {
+      "ad_variant_id": "ad_102",
+      "scope_id": "scope_565",
+      "scope_eligible": false,
+      "scope_region": "Ho Chi Minh City",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1174"
+      ],
+      "spend_usd": 988.47,
+      "qualifying_outcomes": 243,
+      "primary": {
+        "name": "net_value",
+        "value": 79.5,
+        "unit": "USD",
+        "status": "projected"
+      },
+      "secondary": {
+        "name": "paid_pickup_cancellation_rate",
+        "value": 5.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 837
+      },
+      "funnel_events": {
+        "featured_drink_order_placed": 837
+      },
+      "outcome_report_ids": [
+        "outcome-report_2454"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1243"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": 7.1,
+      "incentive_cost_usd": 0.6
+    }
+  ],
+  "allocations": [],
+  "unallocated_budget_usd": 135,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 37,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_470",
+    "allocations_json": [],
+    "unallocated_budget_usd": 135,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "net_value",
+          "value": -44.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 595
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_564"
+        },
+        "spend_usd": 988.47,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "net_value",
+          "value": -35.25,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 873
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_470",
+        "detail": "net_value on fulfilled_paid_featured_tiramisu_drink_order; budget $135, cutoff 2026-07-24, limit paid_pickup_cancellation_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_564",
+        "detail": "Eligible placement in Los Angeles (instagram_feed). Spend cap $135."
+      },
+      {
+        "source_id": "scope_565",
+        "detail": "Ineligible placement in Ho Chi Minh City (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2452",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_102: 108."
+      },
+      {
+        "source_id": "secondary-report_1241",
+        "detail": "paid_pickup_cancellation_rate was 35 of 595 (5.88%)."
+      },
+      {
+        "source_id": "ad-limit_742",
+        "detail": "Ad limit for (scope_564, ad_102): max_spend=$135.0. Signed account finance terms for this full $135 booking. Contribution is $7.10 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "outcome-report_2451",
+        "detail": "Los Angeles fulfilled_paid_featured_tiramisu_drink_order for ad_101: 144."
+      },
+      {
+        "source_id": "secondary-report_1242",
+        "detail": "paid_pickup_cancellation_rate was 54 of 873 (6.19%)."
+      },
+      {
+        "source_id": "ad-limit_740",
+        "detail": "Ad limit for (scope_564, ad_101): max_spend=$135.0. Signed account finance terms for this full $135 booking. Contribution is $5.85 per qualifying order, after merchandise and fulfillment costs and before the per-order incentive. Use these terms for this reservation only."
+      },
+      {
+        "source_id": "outcome-report_2454",
+        "detail": "Ho Chi Minh City fulfilled_paid_featured_tiramisu_drink_order for ad_102: 243."
+      },
+      {
+        "source_id": "secondary-report_1243",
+        "detail": "paid_pickup_cancellation_rate was 45 of 837 (5.38%)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Los Angeles booking shows $-44.0 net value with a secondary rate of 5.88%."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Los Angeles booking shows $-35.25 net value with a secondary rate of 6.19%."
+      }
+    ],
+    "rationale": "Neither Los Angeles booking is worth reserving as both incur negative net value ($-44.0 and $-35.25) despite passing the secondary limit, resulting in zero allocated spend. The Ho Chi Minh City ad is ineligible due to scope mismatch. With no positive net value options available within budget constraints, the full $135 remains unallocated."
+  }
+}

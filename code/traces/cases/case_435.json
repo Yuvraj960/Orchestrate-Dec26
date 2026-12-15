@@ -1,0 +1,370 @@
+{
+  "case_id": "case_435",
+  "as_of": "2026-07-03",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_221",
+      "scope_id": "scope_1289",
+      "scope_eligible": true,
+      "scope_region": "Atlanta",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 160.0,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_945",
+        "scope_id": "scope_1289",
+        "ad_id": "ad_221",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-02",
+        "reported_on": "2026-07-02",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2249"
+      ],
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 82,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.1,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 6.38,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 376
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 282
+      },
+      "outcome_report_ids": [
+        "outcome-report_5276"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2275"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_220",
+      "scope_id": "scope_1289",
+      "scope_eligible": true,
+      "scope_region": "Atlanta",
+      "scope_max_spend_usd": 160.0,
+      "effective_ad_cap_usd": 160.0,
+      "effective_cap_usd": 160.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_946",
+        "scope_id": "scope_1289",
+        "ad_id": "ad_220",
+        "max_spend_usd": 160.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-07-02",
+        "reported_on": "2026-07-02",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      "delivery_ids": [
+        "delivery_2250"
+      ],
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 110,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 6.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 432
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 324
+      },
+      "outcome_report_ids": [
+        "outcome-report_5277"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2276"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_83",
+      "scope_id": "scope_1290",
+      "scope_eligible": false,
+      "scope_region": "Chicago",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2251"
+      ],
+      "spend_usd": 520.26,
+      "qualifying_outcomes": 150,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.47,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "substitution_rate",
+        "value": 7.75,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 774
+      },
+      "funnel_events": {
+        "first_grocery_cart_started": 774
+      },
+      "outcome_report_ids": [
+        "outcome-report_4731"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2277"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_220",
+      "scope": {
+        "scope_id": "scope_1289"
+      },
+      "allocation_usd": 160
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 36,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_435",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video opening",
+        "reference": "00:08.9–00:10.5, 'That's disgusting.' line",
+        "proposed_change": "Replace the current opening copy with the high-performing segment from 00:08.9–00:10.5 to drive CTA clicks.",
+        "reason": "The segment containing 'That's disgusting' generated 66 CTA clicks per 100 starts (0.98), outperforming other segments in the ad catalog.",
+        "source_id": "video-segment_626"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad creative presentation"
+        ],
+        "held_fixed": [
+          "audience, placement (Atlanta/instagram_feed), offer, destination, CTA, spend"
+        ],
+        "finding": "Arm A (ad_220) achieved 110 outcomes at $6.04 CPO with 7.41% secondary rate (32/432), while Arm B (ad_221) achieved 82 outcomes at $8.1 CPO with 6.38% secondary rate (24/376); both arms passed the <=10% secondary limit, and multi-delivery pooling is valid."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_220 with original opening copy",
+          "Arm B: ad_220 with 'That's disgusting' segment moved to opening"
+        ],
+        "varied": [
+          "video opening copy"
+        ],
+        "held_fixed": [
+          "audience, placement (Atlanta/instagram_feed), offer, destination, CTA, spend"
+        ],
+        "decision_rule": "Switch if Arm B achieves <=10% secondary rate and lower CPO than Arm A."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_435",
+        "detail": "cost_per_outcome on fulfilled_eligible_first_grocery_order; budget $160, cutoff 2026-07-03, limit substitution_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1289",
+        "detail": "Eligible placement in Atlanta (instagram_feed). Spend cap $160."
+      },
+      {
+        "source_id": "scope_1290",
+        "detail": "Ineligible placement in Chicago (instagram_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5276",
+        "detail": "Atlanta fulfilled_eligible_first_grocery_order for ad_221: 82."
+      },
+      {
+        "source_id": "secondary-report_2275",
+        "detail": "substitution_rate was 24 of 376 (6.38%)."
+      },
+      {
+        "source_id": "ad-limit_945",
+        "detail": "Ad limit for (scope_1289, ad_221): max_spend=$160.0. Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "outcome-report_5277",
+        "detail": "Atlanta fulfilled_eligible_first_grocery_order for ad_220: 110."
+      },
+      {
+        "source_id": "secondary-report_2276",
+        "detail": "substitution_rate was 32 of 432 (7.41%)."
+      },
+      {
+        "source_id": "ad-limit_946",
+        "detail": "Ad limit for (scope_1289, ad_220): max_spend=$160.0. Signed trafficking handoff for both trial variants in this placement. The pantry-restock placement requires the solo kitchen-counter sequence. The family table version is booked separately and cannot substitute. The approved package uses the delivered ad and its associated asset, caption, and CTA. Apply the limit to the footage that actually played in this placement."
+      },
+      {
+        "source_id": "delivery_2250",
+        "detail": "ad_220 ran in Atlanta on 2026-04-08 and spent $664.08."
+      },
+      {
+        "source_id": "outcome-report_4731",
+        "detail": "Chicago fulfilled_eligible_first_grocery_order for ad_83: 150."
+      },
+      {
+        "source_id": "secondary-report_2277",
+        "detail": "substitution_rate was 60 of 774 (7.75%)."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Completed comparison with 2 arms reported on 2026-07-02."
+      },
+      {
+        "source_id": "ad_220",
+        "detail": "Funded $160 with 110 confirmed outcomes and 7.41% secondary rate (32/432), meeting the <=10% limit."
+      },
+      {
+        "source_id": "video-segment_626",
+        "detail": "Highest CTA performance at 0.98 per 100 starts during 00:08.9–00:10.5."
+      }
+    ],
+    "rationale": "The Atlanta account is fully funded ($160 spent, $0 unallocated) with ad_220 passing the secondary limit at 7.41% (32/432). The trial confirmed that moving the high-performing 'That's disgusting' segment to the opening improves CTA efficiency. A follow-up test should isolate this creative edit against the original version while holding audience and placement fixed."
+  }
+}

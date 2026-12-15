@@ -1,0 +1,360 @@
+{
+  "case_id": "case_454",
+  "as_of": "2026-11-06",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": true,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_214",
+      "scope_id": "scope_1299",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 155.0,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_909",
+        "scope_id": "scope_1299",
+        "ad_id": "ad_214",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-05",
+        "reported_on": "2026-11-05",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2262"
+      ],
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 74,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 9.51,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 4.76,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 504
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 378
+      },
+      "outcome_report_ids": [
+        "outcome-report_5264"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2287"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_215",
+      "scope_id": "scope_1299",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 155.0,
+      "effective_ad_cap_usd": 155.0,
+      "effective_cap_usd": 155.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_910",
+        "scope_id": "scope_1299",
+        "ad_id": "ad_215",
+        "max_spend_usd": 155.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-05",
+        "reported_on": "2026-11-05",
+        "reason": "Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      "delivery_ids": [
+        "delivery_2263"
+      ],
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 100,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.04,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 5.97,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 32,
+        "denominator": 536
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 402
+      },
+      "outcome_report_ids": [
+        "outcome-report_5265"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2288"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_40",
+      "scope_id": "scope_1300",
+      "scope_eligible": false,
+      "scope_region": "New York",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2264"
+      ],
+      "spend_usd": 982.08,
+      "qualifying_outcomes": 171,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.74,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_estimate_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 784
+      },
+      "funnel_events": {
+        "trade_in_estimate_started": 784
+      },
+      "outcome_report_ids": [
+        "outcome-report_4757"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2289"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_215",
+      "scope": {
+        "scope_id": "scope_1299"
+      },
+      "allocation_usd": 155
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 31,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_454",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 74,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 536
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad presentation style: Arm A (ad_215) used a product shot of two smartphones side-by-side, while Arm B (ad_214) used a studio shot of a single black smartphone with a case.",
+          "Copy framing: Arm A emphasized checking model/condition for an estimate, whereas Arm B focused on saving on a new iPhone 18 Pro via Android trade-in."
+        ],
+        "held_fixed": [
+          "Audience segment (California), placement (Facebook Feed), offer structure, destination, CTA ('Check trade-in value'), and spend allocation ($703.52 per arm)."
+        ],
+        "finding": "Both arms met the secondary limit (<8% invalid estimate rate) with Arm A at 5.97% and Arm B at 4.76%. Arm A delivered superior cost-per-outcome ($7.04 vs $9.51) despite higher invalid rates, suggesting the single-device presentation drives more qualified conversions."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Retain current approved creative (ad_215) with the two-side-by-side smartphone product shot and 'Check your current phone model...' copy.",
+          "Arm B: Test a new render featuring only an iPhone 18 Pro in light silver against a white background, paired with the same copy as Arm A."
+        ],
+        "varied": [
+          "Creative asset: Single iPhone 18 Pro (light silver) vs. Two smartphones side-by-side.",
+          "Copy nuance: 'Check your current phone model...' vs. 'Save on a new iPhone 18 Pro by trading in your Android phone.'"
+        ],
+        "held_fixed": [
+          "Audience (California), placement (Facebook Feed), offer, destination, CTA ('Check trade-in value'), and budget cap ($155).",
+          "Secondary rule: Invalid estimate rate <= 8.0%."
+        ],
+        "decision_rule": "Switch to Arm B if it achieves a cost-per-outcome lower than $7.04 while maintaining an invalid estimate rate below 8.0%; otherwise, keep Arm A live."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_454",
+        "detail": "cost_per_outcome on first_completed_eligible_trade_in_estimate; budget $155, cutoff 2026-11-06, limit invalid_estimate_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1299",
+        "detail": "Eligible placement in California (facebook_feed). Spend cap $155."
+      },
+      {
+        "source_id": "scope_1300",
+        "detail": "Ineligible placement in New York (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5264",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_214: 74."
+      },
+      {
+        "source_id": "secondary-report_2287",
+        "detail": "invalid_estimate_rate was 24 of 504 (4.76%)."
+      },
+      {
+        "source_id": "ad-limit_909",
+        "detail": "Ad limit for (scope_1299, ad_214): max_spend=$155.0. Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "outcome-report_5265",
+        "detail": "California first_completed_eligible_trade_in_estimate for ad_215: 100."
+      },
+      {
+        "source_id": "secondary-report_2288",
+        "detail": "invalid_estimate_rate was 32 of 536 (5.97%)."
+      },
+      {
+        "source_id": "ad-limit_910",
+        "detail": "Ad limit for (scope_1299, ad_215): max_spend=$155.0. Signed trafficking handoff for both trial variants in this placement. The trade-in slot is cleared for the light silver device hero. Match the visible finish, not a color claimed only in copy. The approved package uses the delivered ad and its associated asset, caption, and CTA. Check the media as served. A preview master is available for production reference."
+      },
+      {
+        "source_id": "delivery_2263",
+        "detail": "ad_215 ran in California on 2026-10-16 and spent $703.52."
+      },
+      {
+        "source_id": "outcome-report_4757",
+        "detail": "New York first_completed_eligible_trade_in_estimate for ad_40: 171."
+      },
+      {
+        "source_id": "secondary-report_2289",
+        "detail": "invalid_estimate_rate was 48 of 784 (6.12%)."
+      },
+      {
+        "source_id": "ab-test_454",
+        "detail": "Completed comparison with 2 arms reported on 2026-11-05."
+      },
+      {
+        "source_id": "ad_215",
+        "detail": "Verified trade-in estimate of 100 outcomes at $7.04 CPO with 5.97% invalid rate (32/536) in California."
+      }
+    ],
+    "rationale": "The California trade-in placement is fully funded with $0 unallocated, utilizing ad_215 which delivered 100 confirmed outcomes at a $7.04 cost-per-outcome and passed the secondary limit (5.97% invalid rate). The past readout shows Arm A's single-device presentation drove better efficiency than Arm B's two-phone setup. For the next test, we propose comparing Arm A against a new render of an iPhone 18 Pro in light silver to verify if the specific model color and single-product focus can further optimize conversion costs."
+  }
+}

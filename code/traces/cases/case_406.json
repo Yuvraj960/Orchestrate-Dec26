@@ -1,0 +1,334 @@
+{
+  "case_id": "case_406",
+  "as_of": "2026-02-04",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_534",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 145.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1127"
+      ],
+      "spend_usd": 352.45,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 34,
+        "denominator": 459
+      },
+      "funnel_events": {
+        "starter_project_created": 459,
+        "dashboard_display_count": 0
+      },
+      "outcome_report_ids": [
+        "outcome-report_2350"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1196"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-02-08",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_114",
+      "scope_id": "scope_534",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 145.0,
+      "effective_ad_cap_usd": 72.0,
+      "effective_cap_usd": 72.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_108",
+        "scope_id": "scope_534",
+        "ad_id": "ad_114",
+        "max_spend_usd": 72.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-02-03",
+        "reported_on": "2026-02-03",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1128"
+      ],
+      "spend_usd": 418.5,
+      "qualifying_outcomes": 50,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.37,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.48,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 321
+      },
+      "funnel_events": {
+        "starter_project_created": 321
+      },
+      "outcome_report_ids": [
+        "outcome-report_2349"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1197"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_113",
+      "scope_id": "scope_535",
+      "scope_eligible": false,
+      "scope_region": "West Coast",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1129"
+      ],
+      "spend_usd": 176.25,
+      "qualifying_outcomes": 10,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 17.62,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "post_publish_verification_failure_rate",
+        "value": 7.27,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 220
+      },
+      "funnel_events": {
+        "starter_project_created": 220
+      },
+      "outcome_report_ids": [
+        "outcome-report_2353"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1198"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_114",
+      "scope": {
+        "scope_id": "scope_534"
+      },
+      "allocation_usd": 72
+    }
+  ],
+  "unallocated_budget_usd": 73,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 26,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_406",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 352.45,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 459
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 418.5,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 321
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_113 (Current failing cohort) with $0 confirmed outcomes",
+          "Arm B: ad_114 (Funded, working cohort) with verified first published projects"
+        ],
+        "varied": [
+          "ad_variant_id"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "spend"
+        ],
+        "decision_rule": "Switch to Arm B if Arm A's confirmed_outcomes count remains zero after the test deadline (2026-02-07), as per the account note requiring a settled count of zero before revising."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_406",
+        "detail": "cost_per_outcome on verified_first_published_working_project; budget $145, cutoff 2026-02-04, limit post_publish_verification_failure_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_534",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $145."
+      },
+      {
+        "source_id": "scope_535",
+        "detail": "Ineligible placement in West Coast (linkedin_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_2350",
+        "detail": "Northeast verified_first_published_working_project for ad_113: pending."
+      },
+      {
+        "source_id": "secondary-report_1196",
+        "detail": "post_publish_verification_failure_rate was 34 of 459 (7.41%)."
+      },
+      {
+        "source_id": "outcome-report_2349",
+        "detail": "Northeast verified_first_published_working_project for ad_114: 50."
+      },
+      {
+        "source_id": "secondary-report_1197",
+        "detail": "post_publish_verification_failure_rate was 24 of 321 (7.48%)."
+      },
+      {
+        "source_id": "ad-limit_108",
+        "detail": "Ad limit for (scope_534, ad_114): max_spend=$72.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1128",
+        "detail": "ad_114 ran in Northeast on 2026-01-20 and spent $418.5."
+      },
+      {
+        "source_id": "outcome-report_2353",
+        "detail": "West Coast verified_first_published_working_project for ad_113: 10."
+      },
+      {
+        "source_id": "secondary-report_1198",
+        "detail": "post_publish_verification_failure_rate was 16 of 220 (7.27%)."
+      },
+      {
+        "source_id": "ad_113",
+        "detail": "Has $0 confirmed_outcomes despite passing secondary limits (7.41% failure rate) and high funnel engagement (459 starters), indicating a disconnect between ad exposure and verified project completion."
+      },
+      {
+        "source_id": "ad_114",
+        "detail": "Successfully funded $72 with 50 confirmed outcomes, proving the 'example brief' copy drives verified results compared to ad_113's lack of outcomes."
+      }
+    ],
+    "rationale": "We cannot commit to revising ad_113 yet because its cohort has zero confirmed outcomes; per the account note, a follow-up test for ad_113 is only valid if this count remains zero after the deadline. The current test should isolate ad_113 against the proven working variant ad_114 (which achieved 50 outcomes) to determine if the creative copy or workflow verification step is the bottleneck before any revision."
+  }
+}
