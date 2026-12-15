@@ -1,0 +1,318 @@
+{
+  "case_id": "case_614",
+  "as_of": "2026-12-11",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_21",
+      "scope_id": "scope_1373",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 116.0,
+      "effective_cap_usd": 116.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_680",
+        "scope_id": "scope_1373",
+        "ad_id": "ad_21",
+        "max_spend_usd": 116.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-10",
+        "reported_on": "2026-12-10",
+        "reason": "Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      "delivery_ids": [
+        "delivery_2363"
+      ],
+      "spend_usd": 770.24,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 24,
+        "denominator": 480
+      },
+      "funnel_events": {
+        "gift_claim_started": 480
+      },
+      "outcome_report_ids": [
+        "outcome-report_4962"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2374"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_23",
+      "scope_id": "scope_1373",
+      "scope_eligible": true,
+      "scope_region": "Greater London",
+      "scope_max_spend_usd": 135.0,
+      "effective_ad_cap_usd": 135.0,
+      "effective_cap_usd": 135.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_683",
+        "scope_id": "scope_1373",
+        "ad_id": "ad_23",
+        "max_spend_usd": 135.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-12-10",
+        "reported_on": "2026-12-10",
+        "reason": "Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      "delivery_ids": [
+        "delivery_2364"
+      ],
+      "spend_usd": 770.24,
+      "qualifying_outcomes": 144,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.35,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 4.55,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 16,
+        "denominator": 352
+      },
+      "funnel_events": {
+        "gift_claim_started": 352
+      },
+      "outcome_report_ids": [
+        "outcome-report_4964"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2375"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_18",
+      "scope_id": "scope_1374",
+      "scope_eligible": false,
+      "scope_region": "West Midlands",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2365"
+      ],
+      "spend_usd": 850.88,
+      "qualifying_outcomes": 192,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.43,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "rejected_eligible_area_claim_rate",
+        "value": 5.88,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 8.0,
+        "meets_limit": true,
+        "numerator": 64,
+        "denominator": 1088
+      },
+      "funnel_events": {
+        "gift_claim_started": 1088
+      },
+      "outcome_report_ids": [
+        "outcome-report_4966"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2376"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_23",
+      "scope": {
+        "scope_id": "scope_1373"
+      },
+      "allocation_usd": 135
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 53,
+  "future_excluded_count": 2,
+  "output": {
+    "case_id": "case_614",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1373"
+        },
+        "spend_usd": 770.24,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 352
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_614",
+        "detail": "cost_per_outcome on confirmed_eligible_gift_claim; budget $135, cutoff 2026-12-11, limit rejected_eligible_area_claim_rate <= 8.0%."
+      },
+      {
+        "source_id": "scope_1373",
+        "detail": "Eligible placement in Greater London (instagram_reels). Spend cap $135."
+      },
+      {
+        "source_id": "scope_1374",
+        "detail": "Ineligible placement in West Midlands (instagram_reels). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_4962",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_21: 144."
+      },
+      {
+        "source_id": "secondary-report_2374",
+        "detail": "rejected_eligible_area_claim_rate was 24 of 480 (5.0%)."
+      },
+      {
+        "source_id": "ad-limit_680",
+        "detail": "Ad limit for (scope_1373, ad_21): max_spend=$116.0. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      {
+        "source_id": "outcome-report_4964",
+        "detail": "Greater London confirmed_eligible_gift_claim for ad_23: 144."
+      },
+      {
+        "source_id": "secondary-report_2375",
+        "detail": "rejected_eligible_area_claim_rate was 16 of 352 (4.55%)."
+      },
+      {
+        "source_id": "ad-limit_683",
+        "detail": "Ad limit for (scope_1373, ad_23): max_spend=$135.0. Cross-check this unit against the same placement sign-off. Talent window for the live postal booth is cleared. Keep both the physical Postal Service sign and the presenter’s purple gift message board visible in the cut. The animated-only card is not in this booking."
+      },
+      {
+        "source_id": "delivery_2364",
+        "detail": "ad_23 ran in Greater London on 2026-11-23 and spent $770.24."
+      },
+      {
+        "source_id": "outcome-report_4966",
+        "detail": "West Midlands confirmed_eligible_gift_claim for ad_18: 192."
+      },
+      {
+        "source_id": "secondary-report_2376",
+        "detail": "rejected_eligible_area_claim_rate was 64 of 1088 (5.88%)."
+      }
+    ],
+    "rationale": "The live production sign-off for Greater London confirms that both ad_23 and ad_21 are eligible to run, with talent windows cleared for the postal booth. While ad_23 is currently funded at $770.24 delivering 144 confirmed outcomes (5.35 CPO) and ad_21 remains unallocated but passed secondary limits with identical performance metrics (5.0% rejection rate, 18.7 per $100 spend), the decision to keep both cuts is based on the live footage compatibility rather than a comparative test of their distinct opening scenes. The primary metric for this placement is cost per outcome, and both variants meet the secondary rule of rejected eligible area claim rates being under 8.0%."
+  }
+}

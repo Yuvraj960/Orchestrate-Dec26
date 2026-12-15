@@ -1,0 +1,297 @@
+{
+  "case_id": "case_637",
+  "as_of": "2026-11-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 25.0,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_328",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 120.0,
+      "effective_cap_usd": 120.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_70",
+        "scope_id": "scope_328",
+        "ad_id": "ad_139",
+        "max_spend_usd": 120.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-22",
+        "reported_on": "2026-11-22",
+        "reason": "Signed Northeast rollout clearance for the workflow-led ad."
+      },
+      "delivery_ids": [
+        "delivery_812"
+      ],
+      "spend_usd": 80.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "copilot_app_installed": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_1624"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_881"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_328",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_813"
+      ],
+      "spend_usd": 80.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 2,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "copilot_app_installed": 57
+      },
+      "outcome_report_ids": [
+        "outcome-report_1626"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_882"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_328"
+      },
+      "allocation_usd": 120
+    }
+  ],
+  "unallocated_budget_usd": 30,
+  "test_feasibility": {
+    "estimated_cost_usd": 50,
+    "available_for_test_usd": 30,
+    "fits_budget": false
+  },
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 19,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_637",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_328"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 2,
+          "denominator": 24
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_142",
+        "element": "video opening scene",
+        "reference": "00:00-00:03, tagline 'Put repetitive work on auto-repeat.'",
+        "proposed_change": "Replace the current title card with a dynamic, colorful background featuring the text 'GITHUB COPILOT APP' and the tagline 'A single change, scaled across the stack.'",
+        "reason": "The ad currently failing the secondary limit (8.33% failure rate) uses a static opening that likely lacks engagement; switching to the high-performing visual style of ad_140/ad_139 is recommended.",
+        "source_id": "ad_142"
+      },
+      {
+        "ad_variant_id": "ad_139",
+        "element": "video opening scene",
+        "reference": "00:00-00:03, tagline 'Put repetitive work on auto-repeat.'",
+        "proposed_change": "Replace the current title card with a dynamic, colorful background featuring the text 'GITHUB COPILOT APP' and the tagline 'A single change, scaled across the stack.'",
+        "reason": "This variant has a successful secondary limit pass (5.0%) and lower cost per outcome ($4.21 vs $3.64), suggesting its visual hook drives better verification compliance.",
+        "source_id": "ad_139"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Northeast Copilot rollout with the high-compliance creative (dynamic background, 'A single change, scaled across the stack.')",
+          "Arm B: Northeast Copilot rollout with the current failing creative (static title card, 'Put repetitive work on auto-repeat.')"
+        ],
+        "varied": [
+          "creative asset visual style and opening tagline"
+        ],
+        "held_fixed": [
+          "audience (Northeast)",
+          "placement (Facebook Feed)",
+          "offer",
+          "CTA",
+          "spend cap ($150 total)"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 30,
+        "fits_budget": false,
+        "decision_rule": "Switch to Arm A if Arm A's secondary failure rate <= 6.0% and Arm B's secondary failure rate > 6.0%, otherwise maintain current allocation."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_637",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $150, cutoff 2026-11-22, limit workflow_verification_failure_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_328",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_1624",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: 19."
+      },
+      {
+        "source_id": "secondary-report_881",
+        "detail": "workflow_verification_failure_rate was 1 of 20 (5.0%)."
+      },
+      {
+        "source_id": "ad-limit_70",
+        "detail": "Ad limit for (scope_328, ad_139): max_spend=$120.0. Signed Northeast rollout clearance for the workflow-led ad."
+      },
+      {
+        "source_id": "delivery_812",
+        "detail": "ad_139 ran in Northeast on 2026-11-13 and spent $80."
+      },
+      {
+        "source_id": "outcome-report_1626",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_142: 22."
+      },
+      {
+        "source_id": "secondary-report_882",
+        "detail": "workflow_verification_failure_rate was 2 of 24 (8.33%)."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Verified 19 outcomes at $4.21 CPO with 5.0% secondary failure rate (PASS)."
+      },
+      {
+        "source_id": "ad_142",
+        "detail": "Failed verification limit with 8.33% failure rate and 27.5 per $100 spend."
+      }
+    ],
+    "rationale": "The Northeast rollout is fully booked at the signed cap of $120 with ad_139 passing the 6.0% verification limit, while ad_142 failed due to an 8.33% failure rate. To protect this limit and optimize spend, we recommend testing a two-arm experiment comparing the high-compliance dynamic opening of ad_139 against the failing static opening of ad_142, as the current balance ($30) is insufficient for the $50 estimated test cost."
+  }
+}

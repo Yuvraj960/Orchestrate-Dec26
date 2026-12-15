@@ -1,0 +1,265 @@
+{
+  "case_id": "case_622",
+  "as_of": "2026-10-15",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope_id": "scope_1070",
+      "scope_eligible": true,
+      "scope_region": "Colorado",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 130.0,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_476",
+        "scope_id": "scope_1070",
+        "ad_id": "ad_97",
+        "max_spend_usd": 130.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1945"
+      ],
+      "spend_usd": 1642.35,
+      "qualifying_outcomes": 315,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.12,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 45,
+        "denominator": 735
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 735
+      },
+      "outcome_report_ids": [
+        "outcome-report_4089"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2014"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_98",
+      "scope_id": "scope_1071",
+      "scope_eligible": true,
+      "scope_region": "Texas",
+      "scope_max_spend_usd": 115.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_478",
+        "scope_id": "scope_1071",
+        "ad_id": "ad_98",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-10-14",
+        "reported_on": "2026-10-14",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1946"
+      ],
+      "spend_usd": 1642.35,
+      "qualifying_outcomes": 225,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.3,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "seven_day_uninstall_rate",
+        "value": 6.45,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 60,
+        "denominator": 930
+      },
+      "funnel_events": {
+        "attributed_new_app_install": 930
+      },
+      "outcome_report_ids": [
+        "outcome-report_4091"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2015"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_97",
+      "scope": {
+        "scope_id": "scope_1070"
+      },
+      "allocation_usd": 130
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 20,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_622",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1070"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 315,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 735
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1071"
+        },
+        "spend_usd": 1642.35,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 930
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_622",
+        "detail": "cost_per_outcome on fulfilled_first_app_order_from_new_install; budget $130, cutoff 2026-10-15, limit seven_day_uninstall_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1070",
+        "detail": "Eligible placement in Colorado (google_display). Spend cap $130."
+      },
+      {
+        "source_id": "scope_1071",
+        "detail": "Eligible placement in Texas (google_display). Spend cap $115."
+      },
+      {
+        "source_id": "outcome-report_4089",
+        "detail": "Colorado fulfilled_first_app_order_from_new_install for ad_97: 315."
+      },
+      {
+        "source_id": "secondary-report_2014",
+        "detail": "seven_day_uninstall_rate was 45 of 735 (6.12%)."
+      },
+      {
+        "source_id": "ad-limit_476",
+        "detail": "Ad limit for (scope_1070, ad_97): max_spend=$130.0. Updated operations approval for eligible first-order stock while drop is live. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "delivery_1945",
+        "detail": "ad_97 ran in Colorado on 2026-07-08 and spent $1642.35."
+      },
+      {
+        "source_id": "outcome-report_4091",
+        "detail": "Texas fulfilled_first_app_order_from_new_install for ad_98: 225."
+      },
+      {
+        "source_id": "secondary-report_2015",
+        "detail": "seven_day_uninstall_rate was 60 of 930 (6.45%)."
+      },
+      {
+        "source_id": "ad-limit_478",
+        "detail": "Ad limit for (scope_1071, ad_98): max_spend=$65.0. Approved local backup capacity."
+      }
+    ],
+    "rationale": "You have $0 unallocated budget remaining; the entire $130 cap is already spent on ad_97 in Colorado. The only additional spend available before the next operating cutoff is the difference between your total cap ($130) and the amount currently funded ($1642.35), which equals -$1,512.35 (a deficit). Since you are over your cap by $1,512.35, no further spend can be used for fulfilled first app orders until the next cycle or budget adjustment."
+  }
+}

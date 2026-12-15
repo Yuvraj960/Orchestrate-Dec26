@@ -1,0 +1,315 @@
+{
+  "case_id": "case_639",
+  "as_of": "2026-05-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": true,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": true,
+    "required_location_check": "Panchvati, Nashik",
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_71",
+      "scope_id": "scope_1455",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2472"
+      ],
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 16,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 7.23,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 9.17,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 109
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 202
+      },
+      "outcome_report_ids": [
+        "outcome-report_5180"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2483"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_188",
+      "scope_id": "scope_1455",
+      "scope_eligible": true,
+      "scope_region": "Nashik",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2473",
+        "delivery_2475"
+      ],
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 27,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.28,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 9,
+        "denominator": 107
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 275
+      },
+      "outcome_report_ids": [
+        "outcome-report_5182",
+        "outcome-report_5186"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2484",
+        "secondary-report_2486"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_72",
+      "scope_id": "scope_1456",
+      "scope_eligible": false,
+      "scope_region": "Parbhani",
+      "scope_max_spend_usd": null,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": null,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_2474"
+      ],
+      "spend_usd": 98.27,
+      "qualifying_outcomes": 32,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.07,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "invalid_campaign_code_rate",
+        "value": 8.87,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 124
+      },
+      "funnel_events": {
+        "parlour_directions_tap": 363
+      },
+      "outcome_report_ids": [
+        "outcome-report_5184"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2485"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [],
+  "unallocated_budget_usd": 150,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 28,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_639",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        }
+      },
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "Ad copy language (English vs. Marathi)"
+        ],
+        "held_fixed": [
+          "Audience, placement (Facebook Feed), media asset, offer, destination, CTA label, and total spend ($115.62)"
+        ],
+        "finding": "The Marathi treatment (ad_188) outperformed the English control (ad_71) with 27 confirmed outcomes vs. 16, achieving a $4.28 CPO compared to $7.23, while both arms passed their secondary limits (9.17% and 8.41% respectively). The test confirms that translating the copy to Marathi significantly improved conversion efficiency without compromising outcome quality."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_639",
+        "detail": "cost_per_outcome on verified_eligible_in_store_purchase; budget $150, cutoff 2026-05-22, limit invalid_campaign_code_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible placement in Nashik (facebook_feed). Spend cap $150."
+      },
+      {
+        "source_id": "scope_1456",
+        "detail": "Ineligible placement in Parbhani (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "scope_1457",
+        "detail": "Ineligible placement in Nashik (facebook_feed). No scope cap."
+      },
+      {
+        "source_id": "outcome-report_5180",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_71: 16."
+      },
+      {
+        "source_id": "secondary-report_2483",
+        "detail": "invalid_campaign_code_rate was 10 of 109 (9.17%)."
+      },
+      {
+        "source_id": "outcome-report_5182",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_188: 27."
+      },
+      {
+        "source_id": "outcome-report_5186",
+        "detail": "Nashik verified_eligible_in_store_purchase for ad_188: 27."
+      },
+      {
+        "source_id": "secondary-report_2484",
+        "detail": "invalid_campaign_code_rate was 9 of 107 (8.41%)."
+      },
+      {
+        "source_id": "secondary-report_2486",
+        "detail": "invalid_campaign_code_rate was 9 of 107 (8.41%)."
+      },
+      {
+        "source_id": "outcome-report_5184",
+        "detail": "Parbhani verified_eligible_in_store_purchase for ad_72: 32."
+      },
+      {
+        "source_id": "secondary-report_2485",
+        "detail": "invalid_campaign_code_rate was 11 of 124 (8.87%)."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "Completed comparison with 2 arms reported on 2026-05-20."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Blocked for Nashik due to mismatched storefront address in creative asset despite correct copy; full image does not match location."
+      },
+      {
+        "source_id": "ad_188",
+        "detail": "Blocked for Nashik due to mismatched storefront address in creative asset despite correct Marathi copy; full image does not match location."
+      }
+    ],
+    "rationale": "No placements can go live today because both active ads (ad_71 and ad_188) are blocked by the vision check system for displaying an incorrect storefront address, violating the production rule that requires the creative to show the correct Panchvati location or no other address. The historical test isolated that switching the copy language from English to Marathi improved outcomes by 70% (27 vs. 16) and lowered CPO from $7.23 to $4.28, but this performance gain is irrelevant as the creative assets are currently ineligible for spend."
+  }
+}

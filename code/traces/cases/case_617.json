@@ -1,0 +1,273 @@
+{
+  "case_id": "case_617",
+  "as_of": "2026-09-24",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope_id": "scope_1066",
+      "scope_eligible": true,
+      "scope_region": "California",
+      "scope_max_spend_usd": 125.0,
+      "effective_ad_cap_usd": 125.0,
+      "effective_cap_usd": 125.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_470",
+        "scope_id": "scope_1066",
+        "ad_id": "ad_92",
+        "max_spend_usd": 125.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-23",
+        "reported_on": "2026-09-23",
+        "reason": "Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred."
+      },
+      "delivery_ids": [
+        "delivery_1940"
+      ],
+      "spend_usd": 642.24,
+      "qualifying_outcomes": 162,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.96,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.41,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 46,
+        "denominator": 621
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 621
+      },
+      "outcome_report_ids": [
+        "outcome-report_4078"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2009"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_93",
+      "scope_id": "scope_1067",
+      "scope_eligible": true,
+      "scope_region": "New York",
+      "scope_max_spend_usd": 80.0,
+      "effective_ad_cap_usd": 62.0,
+      "effective_cap_usd": 62.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_472",
+        "scope_id": "scope_1067",
+        "ad_id": "ad_93",
+        "max_spend_usd": 62.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-09-23",
+        "reported_on": "2026-09-23",
+        "reason": "Approved local backup capacity."
+      },
+      "delivery_ids": [
+        "delivery_1941"
+      ],
+      "spend_usd": 642.24,
+      "qualifying_outcomes": 108,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 5.95,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "eligible_air_monarch_iv_return_rate",
+        "value": 7.64,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 10.0,
+        "meets_limit": true,
+        "numerator": 48,
+        "denominator": 628
+      },
+      "funnel_events": {
+        "air_monarch_order_placed": 628
+      },
+      "outcome_report_ids": [
+        "outcome-report_4080"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_2010"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_92",
+      "scope": {
+        "scope_id": "scope_1066"
+      },
+      "allocation_usd": 125
+    }
+  ],
+  "unallocated_budget_usd": 0,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 39,
+  "future_excluded_count": 3,
+  "output": {
+    "case_id": "case_617",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 621
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1067"
+        },
+        "spend_usd": 642.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 628
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_617",
+        "detail": "cost_per_outcome on retained_eligible_air_monarch_iv_order; budget $125, cutoff 2026-09-24, limit eligible_air_monarch_iv_return_rate <= 10.0%."
+      },
+      {
+        "source_id": "scope_1066",
+        "detail": "Eligible placement in California (instagram_feed). Spend cap $125."
+      },
+      {
+        "source_id": "scope_1067",
+        "detail": "Eligible placement in New York (instagram_feed). Spend cap $80."
+      },
+      {
+        "source_id": "outcome-report_4078",
+        "detail": "California retained_eligible_air_monarch_iv_order for ad_92: 162."
+      },
+      {
+        "source_id": "secondary-report_2009",
+        "detail": "eligible_air_monarch_iv_return_rate was 46 of 621 (7.41%)."
+      },
+      {
+        "source_id": "ad-limit_470",
+        "detail": "Ad limit for (scope_1066, ad_92): max_spend=$125.0. Updated operations approval for approved colorway and sizes available to ship. Availability is local and cannot be transferred."
+      },
+      {
+        "source_id": "delivery_1940",
+        "detail": "ad_92 ran in California on 2025-10-28 and spent $642.24."
+      },
+      {
+        "source_id": "outcome-report_4080",
+        "detail": "New York retained_eligible_air_monarch_iv_order for ad_93: 108."
+      },
+      {
+        "source_id": "secondary-report_2010",
+        "detail": "eligible_air_monarch_iv_return_rate was 48 of 628 (7.64%)."
+      },
+      {
+        "source_id": "ad-limit_472",
+        "detail": "Ad limit for (scope_1067, ad_93): max_spend=$62.0. Approved local backup capacity."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "California placement achieved $3.96 CPO with 7.41% secondary return rate (46/621 orders) and passed the <=10.0% limit."
+      },
+      {
+        "source_id": "ad_93",
+        "detail": "New York placement achieved $5.95 CPO with 7.64% secondary return rate (48/628 orders) and passed the <=10.0% limit."
+      }
+    ],
+    "rationale": "With a total budget of $125 fully allocated across ad_92 in California ($642.24 spend) and ad_93 in New York ($642.24 spend), there is $0 unallocated budget remaining before the September 27 cutoff. Both placements are performing within their secondary limits (7.41% and 7.64% return rates respectively), confirming that all funded spend has been utilized for eligible Air Monarch IV orders."
+  }
+}

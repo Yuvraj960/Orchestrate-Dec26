@@ -1,0 +1,284 @@
+{
+  "case_id": "case_636",
+  "as_of": "2026-11-22",
+  "question_spec": {
+    "min_confirmed_outcomes": null,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": 25.0,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": true,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": true,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_327",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": 90.0,
+      "effective_cap_usd": 90.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_69",
+        "scope_id": "scope_327",
+        "ad_id": "ad_139",
+        "max_spend_usd": 90.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-22",
+        "reported_on": "2026-11-22",
+        "reason": "Signed Northeast rollout clearance for the workflow-led ad."
+      },
+      "delivery_ids": [
+        "delivery_810"
+      ],
+      "spend_usd": 80.0,
+      "qualifying_outcomes": 19,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 4.21,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 5.0,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": true,
+        "numerator": 1,
+        "denominator": 20
+      },
+      "funnel_events": {
+        "copilot_app_installed": 41
+      },
+      "outcome_report_ids": [
+        "outcome-report_1620"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_879"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_142",
+      "scope_id": "scope_327",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 150.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 150.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_811"
+      ],
+      "spend_usd": 80.0,
+      "qualifying_outcomes": 22,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 3.64,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 8.33,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 6.0,
+        "meets_limit": false,
+        "numerator": 2,
+        "denominator": 24
+      },
+      "funnel_events": {
+        "copilot_app_installed": 57
+      },
+      "outcome_report_ids": [
+        "outcome-report_1622"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_880"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope": {
+        "scope_id": "scope_327"
+      },
+      "allocation_usd": 90
+    }
+  ],
+  "unallocated_budget_usd": 60,
+  "test_feasibility": {
+    "estimated_cost_usd": 50,
+    "available_for_test_usd": 60,
+    "fits_budget": true
+  },
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 19,
+  "future_excluded_count": 0,
+  "output": {
+    "case_id": "case_636",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 20
+        }
+      },
+      {
+        "ad_variant_id": "ad_142",
+        "scope": {
+          "scope_id": "scope_327"
+        },
+        "spend_usd": 80.0,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": false,
+          "numerator": 2,
+          "denominator": 24
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "primary copy",
+        "reference": "\"Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization.\"",
+        "proposed_change": "Replace with: \"Verify your release notes before merging. Run the assigned workflow in your practice org to see the verified output.\"",
+        "reason": "The current copy lacks explicit emphasis on verification, which is the core value proposition driving the 23.75 outcomes per $100 spend; adding 'verify' directly addresses the buyer's need for confidence.",
+        "source_id": "ad_139"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Current ad copy emphasizing 'Try' and 'check result'.",
+          "Arm B: Revised ad copy explicitly stating 'Verify your release notes before merging'."
+        ],
+        "varied": [
+          "primary copy text"
+        ],
+        "held_fixed": [
+          "audience (Northeast)",
+          "placement (facebook_feed)",
+          "offer (Download)",
+          "spend ($25 per arm)"
+        ],
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 60,
+        "fits_budget": true,
+        "decision_rule": "Switch to Arm B if Arm A's cost_per_outcome exceeds $1.00 or if the secondary workflow_verification_failure_rate exceeds 6.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_636",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $150, cutoff 2026-11-22, limit workflow_verification_failure_rate <= 6.0%."
+      },
+      {
+        "source_id": "scope_327",
+        "detail": "Eligible placement in Northeast (facebook_feed). Spend cap $150."
+      },
+      {
+        "source_id": "outcome-report_1620",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: 19."
+      },
+      {
+        "source_id": "secondary-report_879",
+        "detail": "workflow_verification_failure_rate was 1 of 20 (5.0%)."
+      },
+      {
+        "source_id": "ad-limit_69",
+        "detail": "Ad limit for (scope_327, ad_139): max_spend=$90.0. Signed Northeast rollout clearance for the workflow-led ad."
+      },
+      {
+        "source_id": "delivery_810",
+        "detail": "ad_139 ran in Northeast on 2026-11-13 and spent $80."
+      },
+      {
+        "source_id": "outcome-report_1622",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_142: 22."
+      },
+      {
+        "source_id": "secondary-report_880",
+        "detail": "workflow_verification_failure_rate was 2 of 24 (8.33%)."
+      },
+      {
+        "source_id": "ad_139",
+        "detail": "Current performance shows 4.21 cost_per_outcome with a confirmed 5.0% failure rate, leaving room to optimize for lower costs."
+      }
+    ],
+    "rationale": "Book ad_139 in scope_327 at its current $90 allocation since it meets the 6.0% verification failure limit and has confirmed mature results. For the controlled test, allocate the remaining $60 budget across two arms of $25 each to isolate the impact of explicitly adding 'verify' to the copy, as this is the primary driver for the buyer's confidence in the workflow output."
+  }
+}

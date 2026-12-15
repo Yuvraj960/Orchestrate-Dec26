@@ -1,0 +1,248 @@
+{
+  "case_id": "case_609",
+  "as_of": "2026-11-11",
+  "question_spec": {
+    "min_confirmed_outcomes": 10,
+    "per_ad_unit_value_usd": {},
+    "shared_caps": [],
+    "mutually_exclusive_full_budget": false,
+    "projected_reservation_mode": false,
+    "per_arm_test_cost_usd": null,
+    "one_time_test_fee_usd": 0.0,
+    "test_deadline": null,
+    "test_duration_days": null,
+    "requires_creative_rec": false,
+    "requires_new_creative_brief": false,
+    "requires_proposed_test": false,
+    "requires_analyzed_test": false,
+    "requires_video_segment_analysis": false,
+    "requires_peer_analysis": false,
+    "image_crop_top_pct": null,
+    "image_locked_full": false,
+    "required_location_check": null,
+    "placement_approval_requirement": null,
+    "fixed_bundle_mode": false,
+    "per_market_secondary_limit_pct": null,
+    "excluded_ad_ids": [],
+    "excluded_scope_ids": [],
+    "sub_questions": []
+  },
+  "cohorts": [
+    {
+      "ad_variant_id": "ad_139",
+      "scope_id": "scope_646",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": null,
+      "effective_cap_usd": 130.0,
+      "ad_limit_record": null,
+      "delivery_ids": [
+        "delivery_1298"
+      ],
+      "spend_usd": 106.09,
+      "qualifying_outcomes": null,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": null,
+        "unit": "USD",
+        "status": "pending"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 10.53,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 10,
+        "denominator": 95
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 95
+      },
+      "outcome_report_ids": [
+        "outcome-report_2732"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1367"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": "2026-11-15",
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    },
+    {
+      "ad_variant_id": "ad_140",
+      "scope_id": "scope_646",
+      "scope_eligible": true,
+      "scope_region": "Northeast",
+      "scope_max_spend_usd": 130.0,
+      "effective_ad_cap_usd": 65.0,
+      "effective_cap_usd": 65.0,
+      "ad_limit_record": {
+        "limit_id": "ad-limit_126",
+        "scope_id": "scope_646",
+        "ad_id": "ad_140",
+        "max_spend_usd": 65.0,
+        "remaining_capacity": null,
+        "effective_on": "2026-11-10",
+        "reported_on": "2026-11-10",
+        "reason": "Current approved ceiling for this delivery line."
+      },
+      "delivery_ids": [
+        "delivery_1299"
+      ],
+      "spend_usd": 106.09,
+      "qualifying_outcomes": 12,
+      "primary": {
+        "name": "cost_per_outcome",
+        "value": 8.84,
+        "unit": "USD",
+        "status": "confirmed"
+      },
+      "secondary": {
+        "name": "workflow_verification_failure_rate",
+        "value": 9.82,
+        "unit": "percent",
+        "status": "confirmed",
+        "operator": "<=",
+        "limit": 12.0,
+        "meets_limit": true,
+        "numerator": 11,
+        "denominator": 112
+      },
+      "funnel_events": {
+        "attributed_new_copilot_app_install": 112
+      },
+      "outcome_report_ids": [
+        "outcome-report_2731"
+      ],
+      "secondary_report_ids": [
+        "secondary-report_1368"
+      ],
+      "partial_window_notes": [],
+      "pending_settles_on": null,
+      "unit_value_usd": null,
+      "incentive_cost_usd": 0.0
+    }
+  ],
+  "allocations": [
+    {
+      "ad_variant_id": "ad_140",
+      "scope": {
+        "scope_id": "scope_646"
+      },
+      "allocation_usd": 65
+    }
+  ],
+  "unallocated_budget_usd": 65,
+  "test_feasibility": {},
+  "verifier_errors": [],
+  "repair_attempts": 0,
+  "valid_source_ids_count": 19,
+  "future_excluded_count": 1,
+  "output": {
+    "case_id": "case_609",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 65,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 95
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "spend_usd": 106.09,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 112
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_609",
+        "detail": "cost_per_outcome on first_verified_assigned_workflow_after_install; budget $130, cutoff 2026-11-11, limit workflow_verification_failure_rate <= 12.0%."
+      },
+      {
+        "source_id": "scope_646",
+        "detail": "Eligible placement in Northeast (linkedin_feed). Spend cap $130."
+      },
+      {
+        "source_id": "outcome-report_2732",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_139: pending."
+      },
+      {
+        "source_id": "secondary-report_1367",
+        "detail": "workflow_verification_failure_rate was 10 of 95 (10.53%)."
+      },
+      {
+        "source_id": "outcome-report_2731",
+        "detail": "Northeast first_verified_assigned_workflow_after_install for ad_140: 12."
+      },
+      {
+        "source_id": "secondary-report_1368",
+        "detail": "workflow_verification_failure_rate was 11 of 112 (9.82%)."
+      },
+      {
+        "source_id": "ad-limit_126",
+        "detail": "Ad limit for (scope_646, ad_140): max_spend=$65.0. Current approved ceiling for this delivery line."
+      },
+      {
+        "source_id": "delivery_1299",
+        "detail": "ad_140 ran in Northeast on 2026-10-31 and spent $106.09."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $65 today because ad_140 has already hit its $65 cap and exceeded the secondary limit threshold (9.82% failure rate vs. 12.0% max), while ad_139 remains unallocated with zero confirmed outcomes despite passing its secondary check. The client's requirement for at least 10 verified assigned workflows after install is not met by any active placement, as the only funded ad (ad_140) has 12 outcomes but failed the workflow verification constraint, and the pending ad (ad_139) has no confirmed data yet."
+  }
+}
