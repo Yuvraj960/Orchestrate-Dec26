@@ -1,0 +1,28 @@
+# Generated submission artifacts & transcripts (keep out of version control per AGENTS.md / SUBMISSION.md)
+log.txt
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+agent-trace/
+submission-stage/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local runtime caches / intermediate outputs
+.cache/
+tmp/
+llm_cache/
